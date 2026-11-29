@@ -39,13 +39,14 @@
       <button class="mode-btn on" data-mode="build" role="tab" aria-selected="true" onclick="location.href='../../index.html#build'">Build</button>
       <span class="mode-pill" aria-hidden="true"></span>
     </div>
+    <button id="theme-toggle" aria-label="Toggle theme"></button>
     <a class="cta" href="https://github.com/Till3005/build-with-devin/blob/main/guides/pt/dynamic-workflows.md">GitHub</a>
   </div>
 </div></nav>
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guias</a> · <a data-lang-link="en" href="../dynamic-workflows.html">English</a> · <a data-lang-link="ja" href="../ja/dynamic-workflows.html">日本語</a> · <a data-lang-link="zh" href="../zh/dynamic-workflows.html">中文</a></p>
-<p class="guide-meta">Atualizado 2026-11-26</p>
+<div class="guide-meta"><span class="meta-chip">Avançado</span><span class="meta-chip">Atualizado 2026-11-26</span></div>
 <details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#quando-usar">Quando usar</a></li><li class="d2"><a href="#modelo-mental">Modelo mental</a></li><li class="d2"><a href="#contrato-de-autoria">Contrato de autoria</a></li><li class="d2"><a href="#determinismo-é-o-preço-do-resume">Determinismo é o preço do resume</a></li><li class="d2"><a href="#onde-os-agents-rodam">Onde os agents rodam</a></li><li class="d2"><a href="#construa-sua-primeira-workflow-segura">Construa sua primeira workflow segura</a></li><li class="d3"><a href="#0-escolha-uma-unidade-estreita">0. Escolha uma unidade estreita</a></li><li class="d3"><a href="#1-escreva-o-resultado-não-o-script">1. Escreva o resultado, não o script</a></li><li class="d3"><a href="#2-revise-o-script-gerado-antes-de-aprovar">2. Revise o script gerado antes de aprovar</a></li><li class="d3"><a href="#3-execute-observe-e-pare-corretamente">3. Execute, observe e pare corretamente</a></li><li class="d3"><a href="#4-retome-somente-preservando-determinismo">4. Retome somente preservando determinismo</a></li><li class="d3"><a href="#5-salve-a-workflow-comprovada">5. Salve a workflow comprovada</a></li><li class="d2"><a href="#controle-de-custo">Controle de custo</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#exercícios">Exercícios</a></li><li class="d2"><a href="#capstone">Capstone</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#fontes">Fontes</a></li><li class="d2"><a href="#changelog">Changelog</a></li></ol></details>
 <h1>Guia 20 — Dynamic Workflows</h1>
 <p><strong>Objetivo:</strong> orquestrar muitas sessões Devin com um script Python determinístico — distribuir trabalho independente, passar resultados estruturados entre estágios, retomar runs interrompidas e manter o custo em ACUs visível.
@@ -230,13 +231,13 @@ skipped items, and anything needing human review.
 <h2 id="verify-it">Verify it<a class="hlink" href="#verify-it" aria-hidden="true">#</a></h2>
 <p>Uma primeira reprodução só é válida se todas estas condições forem verdadeiras:</p>
 <ul>
-<li>[ ] A workflow rodou em uma fatia limitada de 3–5 unidades, não no repo inteiro.</li>
-<li>[ ] O painel mostrou fases e status individual dos agents.</li>
-<li>[ ] Pelo menos um prompt downstream consumiu visivelmente output estruturado de um agent upstream.</li>
-<li>[ ] Uma sessão de agent foi aberta e inspecionada.</li>
-<li>[ ] O rollup final separou resultados verificados, itens pulados, falhas e itens para revisão humana.</li>
-<li>[ ] O uso de ACU foi registrado por agent e para a run.</li>
-<li>[ ] Se interrompida ou parada intencionalmente, a run retomou corretamente ou o motivo da falha foi documentado.</li>
+<li><label><input type="checkbox"> A workflow rodou em uma fatia limitada de 3–5 unidades, não no repo inteiro.</label></li>
+<li><label><input type="checkbox"> O painel mostrou fases e status individual dos agents.</label></li>
+<li><label><input type="checkbox"> Pelo menos um prompt downstream consumiu visivelmente output estruturado de um agent upstream.</label></li>
+<li><label><input type="checkbox"> Uma sessão de agent foi aberta e inspecionada.</label></li>
+<li><label><input type="checkbox"> O rollup final separou resultados verificados, itens pulados, falhas e itens para revisão humana.</label></li>
+<li><label><input type="checkbox"> O uso de ACU foi registrado por agent e para a run.</label></li>
+<li><label><input type="checkbox"> Se interrompida ou parada intencionalmente, a run retomou corretamente ou o motivo da falha foi documentado.</label></li>
 </ul>
 <h2 id="armadilhas">Armadilhas<a class="hlink" href="#armadilhas" aria-hidden="true">#</a></h2>
 <ul>
@@ -283,5 +284,6 @@ skipped items, and anything needing human review.
 <script src="../../assets/theme.js"></script>
 <script src="../../assets/i18n.js"></script>
 <script src="../../assets/i18n-runtime.js"></script>
+<script src="../../assets/guides.js"></script>
 </body>
 </html>
