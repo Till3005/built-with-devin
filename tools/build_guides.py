@@ -263,7 +263,9 @@ def render(md_path: Path, out_path: Path, rel: str, lang: str, alt: str, mdsrc: 
     def checkbox_item(match, checked: bool = False) -> str:
         inner = match.group(1)
         plain = re.sub(r"<[^>]+>", "", inner).strip()
-        optional = ' data-optional="true"' if re.match(r"\((optional|opcional|可选|オプション)\)", plain, re.I) else ""
+        optional = ' data-optional="true"' if re.match(
+            r"(?:[\(（](?:optional|opcional|可选|任意|オプション|enterprise|企业版)[\)）]|if\b|如果|se\b|中断または意図的停止後)",
+            plain, re.I) else ""
         state = " checked" if checked else ""
         return f'<li><label><input type="checkbox"{state}{optional}> {inner}</label></li>'
 
