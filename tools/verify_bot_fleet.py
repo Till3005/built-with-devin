@@ -27,6 +27,13 @@ EXPECTED_BOTS = {
     "bwd-registry": {REGISTRY_REPO},
     "bwd-growth": {REGISTRY_REPO, CURRICULUM_REPO},
 }
+EXPECTED_PROMPTS = {
+    "bwd-editor": "prompts/editor-in-chief.md",
+    "bwd-scout": "prompts/source-scout.md",
+    "bwd-registry": "prompts/registry-maintainer.md",
+    "bwd-growth": "prompts/growth-ops.md",
+}
+MAX_SCOUT_RUNS_PER_WEEK = 3
 
 
 def validate(data):
@@ -71,6 +78,8 @@ def validate(data):
             normalized_prompt = posixpath.normpath(prompt)
             if posixpath.isabs(prompt) or ".." in prompt.split("/"):
                 errors.append(f"{label}: prompt must stay inside ops/bot-fleet: {prompt}")
+            elif normalized_prompt != EXPECTED_PROMPTS.get(label):
+                errors.append(f"{label}: prompt must be {EXPECTED_PROMPTS.get(label)}")
             elif not (FLEET / normalized_prompt).exists():
                 errors.append(f"{label}: missing prompt file {prompt}")
             else:
@@ -103,6 +112,8 @@ def validate(data):
     scout_budget = budget.get("scout_runs_per_week")
     if not isinstance(scout_budget, int) or scout_budget < 1:
         errors.append("budget.scout_runs_per_week must be a positive integer")
+    elif scout_budget > MAX_SCOUT_RUNS_PER_WEEK:
+        errors.append(f"budget.scout_runs_per_week must not exceed {MAX_SCOUT_RUNS_PER_WEEK}")
     scout = next((bot for bot in bots if isinstance(bot, dict) and bot.get("id") == "bwd-scout"), None)
     if scout:
         cadence = scout.get("cadence")
