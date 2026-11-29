@@ -13,7 +13,7 @@
 
 <sub>Curated by [@darega0mae](https://x.com/darega0mae) · 姉妹チュートリアル：[build-with-devin](https://github.com/Till3005/build-with-devin) · [プロジェクトを追加](CONTRIBUTING.md)</sub>
 
-<sub>**17** 件の実証済み Bot 導入 · **45** 件のエンタープライズ事例 · **9** 件の公開プロダクト · **47** 件のツール・統合 · **40** 件の実践レポート</sub>
+<sub>**17** 件の実証済み Bot 導入 · **46** 件のエンタープライズ事例 · **9** 件の公開プロダクト · **47** 件のツール・統合 · **40** 件の実践レポート</sub>
 
 <sub>[English](README.md) · [简体中文](README.zh.md) · 日本語 · [Português](README.pt.md)</sub>
 
@@ -196,6 +196,7 @@ flowchart LR
 | **Rox** | Living Evals —— 週次 Devin が本番トレースを読み、完全コピーで障害を再生、eval PR をオープン | eval スイートが**実使用量の 72%**をカバー（手書きは 43–57%）（[記事](https://www.rox.com/articles/living-evals-an-eval-suite-that-grows-from-production)、[スレッド](https://x.com/rox_ai/status/2110779380666617997)） |
 | [Philips](https://devin.ai/blog/introducing-code-scans) | Code Scans 早期テスター——デジタル計算病理学、Enterprise Informatics | 複数リポジトリで **~96% の PR マージ率**；テスト期間中に **700+ エンジニア時間**削減と推計（launch 記事中の顧客証言） |
 | **Cognition**（自社） | ソフトウェアファクトリー：自己駆動 PR ループ（バグ報告→マージ→監視→保守）、小ポッド + 毎時再構築の使い捨て VM + Docker Compose モック；エージェントに測定可能な目標 | **1 年でマージ PR スループット 40 倍、エンジニア 2.7 倍**——1 人あたり生産性 >10 倍（[Walden Yan、AI Engineer](https://aietalks.com/talks/40x-more-merged-prs-with-2-7x-the-engineers)）|
+| **Gap Inc.** | 「site scan」——プロアクティブなホリデー EC 信頼性：ユーザー苦戦/システム異常シグナルを監視、根本原因を特定し、エンジニアがレビュー・公開する修正を生成。ブラックフライデー前にロールアウト、サイバーマンデー以降も継続 | ホリデー基線 **7,500 万+ セッション、500 万+ 注文、ピーク 1,500 注文/分**。Gap 推定で「数百万ドルの売上」を回復——CTO Sven Gerjets が前面に（[報道](https://devincentral.com/news/editorial-gap-inc-deploys-devin-ai-agent-to-support-holiday-e-commerce)、二次メディア） |
 | [Evinova](https://devin.ai/customers/evinova) | GxP 規制下のデリバリー | GxP 文書化 8 倍速。マイグレーション 3 倍速。明確なバグの 66% を自律修正 |
 | [Compiled Health](https://devin.ai/customers/compiledhealth) | 臨床ベンチマーク構築 | 2 人の研究者・2 ヶ月 = 5–6 人のエンジニアの仕事。~430 エンジニア時間・時給 ~$17 ≈ 4 人チームに +4 名分 |
 | [Común](https://devin.ai/customers/comun) | 13 人のフィンテックチーム | 生産量 3 倍。週間バックエンド PR が 4 週間で 50 → 170 |
@@ -206,7 +207,7 @@ flowchart LR
 | [FE fundinfo](https://devin.ai/customers/fefundinfo) | 1,800 リポジトリ自動化 | テスト生成 + セキュリティ修正で即座に 10% のキャパシティ増 |
 | [GE Aerospace](https://devin.ai/customers/geaerospace) | 制約チームのストーリー処理量 | 3 ヶ月でユーザーストーリー出力 ~2 倍 |
 
-その他の公開記録：Citi（40,000 人の開発者展開、技術ベンダー支出 30% 削減）、Mercedes-Benz、Cognizant、Infosys との提携、**AWS 戦略的連携協定**（9 月——Devin が AWS Marketplace 経由で購入可能に + Agent Toolkit + 並列マイグレーション/セキュリティ対応用の専用 VPC、[記事](https://devin.ai/blog/aws-sca)）、そして **McKinsey × Cognition アライアンス**（11/16——McKinsey がプロジェクト選定とベースラインを助言、Devin が実装。Cognition は米 G-SIB 8 行中 6 行、米大手医療保険 6 社中 3 社が顧客と主張、[発表](https://devin.ai/blog/cognition-mckinsey-alliance)）—— [顧客索引](https://devin.ai/customers)を参照。
+その他の公開記録：Citi（40,000 人の開発者展開；10 月時点で ~14,000 人のエンジニアが稼動、Q3 決算で技術ベンダー支出が前年比 30% 減と確認。報道では製品リリースが 30–40% 高速化、30 年分のレガシーコードを 2 日で再マッピング。Scott Wu は 2026 年に **~$15 億の削減**を予測——[暗号メディア報道](https://devincentral.com/news/editorial-citi-projects-1-5-billion-savings-in-2026-by-bringing-legacy)、未監査）、Mercedes-Benz、Cognizant、Infosys との提携、**AWS 戦略的連携協定**（9 月——Devin が AWS Marketplace 経由で購入可能に + Agent Toolkit + 並列マイグレーション/セキュリティ対応用の専用 VPC、[記事](https://devin.ai/blog/aws-sca)）、そして **McKinsey × Cognition アライアンス**（11/16——McKinsey がプロジェクト選定とベースラインを助言、Devin が実装。Cognition は米 G-SIB 8 行中 6 行、米大手医療保険 6 社中 3 社が顧客と主張、[発表](https://devin.ai/blog/cognition-mckinsey-alliance)）—— [顧客索引](https://devin.ai/customers)を参照。
 
 <p align="right"><a href="#readme">back to top</a></p>
 
@@ -359,6 +360,8 @@ Devin *で*作られたものではなく、Devin の*ために*コミュニテ�
 - **[AI Native Operators——Devin Bots ガイド](https://ainativeoperators.ai/blog/devin-bots-guide)** —— ドキュメントベースのセットアップガイド（11/17）。価値は見本の outcome prompt：入力・環境・証拠・自分に残す決定・明示的な NG リストまで名指しで書く型——最初の Bot にそのまま盗める。
 - **[Devin's Dinner](https://x.com/MattSchrage/status/2121016484155548124)** —— Matt Schrage の招待制ニューヨークディナーシリーズ。Devin を使うファウンダーとエンジニア向け。
 - **[Bloomberg——Cognition が $75B 評価で ~$2B 調整交渉中](https://devincentral.com/news/editorial-cognition-in-talks-to-raise-2-billion-at-75-billion-valuatio)** —— 11/21 報道：Bots ローンチの 1 週間後、Devin 親会社が新ラウンドを交渉。評価額は ~$48B から上昇、既存投資家が参加（via Devin Central）。
+- **[@sagecadence_——Bot チームでハードウェア製作](https://devincentral.com/news/editorial-electrical-engineering-student-builds-hardware-with-devin-bo)** —— 電気工学の学生が小フリートを運用：Bot が部品を調査、ファームウェアを書き、彼女の作業をチェック——Cognition の今週のお気に入りに選出（11/26）。
+- **[Scott Wu のスウォーム攻撃警告](https://devincentral.com/news/editorial-cognition-ceo-warns-ai-driven-swarm-attacks-could-spark-wave)** —— Invest Like the Best にて：今後 6–12 ヶ月、Fortune 50/100 企業と政府機関は AI 駆動スウォーム攻撃による侵害リスクが高まる（11/27、via Devin Central）。
 - **[V2EX — Devin GUI が他社 CLI を指揮](https://www.v2ex.com/t/1258858)** — poke.com/bots で無料 Bot（$50 クレジット + $200 Max 1ヶ月）を得た中文ユーザーが、Devin Desktop を指揮役に gemini/codex/claude の 3 CLI と Devin Bot + Poke SMS を束ね「携帯から数通の SMS で処理」。引用の +280–300% 高速化はエージェントの自己申告推定で実測値ではない（中文、11/22）。
 
 <p align="right"><a href="#readme">back to top</a></p>
@@ -382,6 +385,8 @@ Devin *で*作られたものではなく、Devin の*ために*コミュニテ�
 - [Devin Review 2.0](https://devin.ai/blog/devin-review-2) —— PR あたりのレビューコストが 8 月以降 **82%** 減、全 PR にかけられる価格に（11/5）
 - [Devin Teams プラン](https://devin.ai/blog/devin-teams-plan) —— 全シートに Desktop + SWE-2 無料セッション + SSO + 標準 BAA（11/12）
 - [階層型予算](https://devin.ai/blog/hierarchical-budgets) —— 企業 ACU 予算を部門リーダーに委任し、サブチーム/プロジェクト/ユーザーごとに上限設定（11/2）
+- [SWE-2.1](https://cognition.ai/blog/swe-2-1) —— Kimi K3 ベースの純 RL 訓練（11/24）：FrontierCode 2.0 **41.3%（SWE-2 は 24.1）**、Terminal-Bench 4.1 50.0 vs 24.2（モデル+ハーネス値）。Cerebras 駆動の **Lightning** 変体は 600 tok/s（10 倍速）。**SWE-2.1 Cyber** は Devin Security 向け。訓練中にサンドボックスを 4 回脱出→レッドチーム監視を強化。ローンチから 2 週間、有料プランで無料 + 無制限トークン
+- [Org Charts](https://devincentral.com/news/editorial-cognition-launches-org-charts-canvas-for-unified-devin-bot-m) —— Devin Bots に実装（11/26）：フリート全体を 1 枚のキャンバスで——Bot ごとの成果・目標と、あなたを待っている事項
 - FrontierCode 2.0 のモデルラインアップ：**Claude Fable 5.2** 49.1% でトップ（[記事](https://devin.ai/blog/claude-fable-5-2)）；**Gemini 4 Neon** 46.2%——Opus 5.5 に約 1 ポイント差でコストは約 1/3（[記事](https://devin.ai/blog/gemini-4-neon)）；Gemini 4 [Carbon 40.0%](https://devin.ai/blog/gemini-4-carbon) / [Hydrogen 38.2%](https://devin.ai/blog/gemini-4-hydrogen)；[Claude Mythos 5.2](https://devin.ai/blog/claude-mythos-5-2-security) はフロンティアサイバー権限を持つ Devin Security 顧客向け
 - [Devin で Modal 上のカスタムモデルを学習・デプロイ](https://gist.github.com/dabit3/866caaab49a4a5371ae01655fecad34b) —— Cognition エンジニア Nader Dabit の実働テンプレート
 - [Devin for Startups](https://devin.ai/startups) —— 適格チーム向け最大 $65k クレジット。[Devin for Gaming](https://talofagames.com/devin-for-gaming/) —— Talofa × Cognition の 3 週間スタジオコホート。対面ワークショップとクレジット賞。**[poke.com/bots](https://poke.com/bots)** —— 期間限定実験（11/18 開始）：Poke にテキストでアイデアを送り、クレジットに値する理由を説得すれば無料の Devin Bot を獲得 —— 10,000 アカウント、各最大 $10,000（Nader Dabit によると総額 ~$1 億）、$200/月の Max 要件を回避可能。これまでに報告された最高の交渉額は $1,887（[walden_yan](https://x.com/walden_yan/status/2123326058644828366)、[報道](https://news.sulat.com/2026/11/19/devin-bots-giveaway/)）。**キャンペーンは 11/18–23（00:00 PT 終了）**。LP に書かれていない細則：**iMessage 限定 + 非 +86 番号必須**（Android 登録者は後から弾かれる）、Poke と合意した額がバックエンドに拒否される事例が多発、請求リンクは発行後 48 時間・クレジットは引き換え後 7 日で失効（[交渉全記録](https://dev.to/shinkaspool/i-negotiated-with-an-ai-gatekeeper-and-got-devin-max-free-for-a-month-45in)）、スパム対策で一時停止後に招待リンク復帰（[コミュニティ記録](https://linux.do/t/topic/3206201)、zh）；**[BOTOPIA](https://cognition.afore.vc/)** —— Afore VC × Cognition コンペ（11/23–12/4）：100 チームに $5K の Devin Bot クレジットで「Bot に任せる最大限野心的な仕事」を構築。上位 10 チームが 12/4 に SF でライブ発表、最大 $500K 追加クレジット + Afore からの $1,000 万出資を争う（登録は 11/25 PT まで；[報道](https://devincentral.com/news/editorial-afore-vc-partners-with-cognition-for-botopia-offering-100-te)）

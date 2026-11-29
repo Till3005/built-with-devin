@@ -13,7 +13,7 @@
 
 <sub>维护者 [@darega0mae](https://x.com/darega0mae) · 姊妹教程库：[build-with-devin](https://github.com/Till3005/build-with-devin) · [收录你的项目](CONTRIBUTING.md)</sub>
 
-<sub>**17** 个有据可查的 Bot 部署 · **45** 个企业案例 · **9** 个已发布产品 · **47** 个工具与集成 · **40** 篇实战报告</sub>
+<sub>**17** 个有据可查的 Bot 部署 · **46** 个企业案例 · **9** 个已发布产品 · **47** 个工具与集成 · **40** 篇实战报告</sub>
 
 <sub>[English](README.md) · 简体中文 · [日本語](README.ja.md) · [Português](README.pt.md)</sub>
 
@@ -196,6 +196,7 @@ flowchart LR
 | **Rox** | Living Evals —— 每周 Devin 读生产 trace，在完整副本中回放失败，开 eval PR | 评测集覆盖**真实用量的 72%**（手写只有 43–57%）（[全文](https://www.rox.com/articles/living-evals-an-eval-suite-that-grows-from-production)、[推文](https://x.com/rox_ai/status/2110779380666617997)） |
 | [Philips](https://devin.ai/blog/introducing-code-scans) | Code Scans 早期测试方——数字计算病理学，Enterprise Informatics | 多个仓库 **~96% PR 合并率**；测试期内估算节省 **700+ 工程师小时**（launch 帖中客户原话） |
 | **Cognition**（内部） | 软件工厂：自闭环 PR 流水线（bug 报告→合并→监控→维护）、小 pod + 每小时重建的抛弃式 VM + Docker Compose mock；给 agent 可度量目标 | **一年内合并 PR 吞吐 40×，人员仅 2.7×**——人均效率 >10×（[Walden Yan，AI Engineer](https://aietalks.com/talks/40x-more-merged-prs-with-2-7x-the-engineers)）|
+| **Gap Inc.** | 「site scan」主动式电商可靠性保障：监控用户卡顿/系统异常信号、定位根因、生成修复供工程师审核发布——黑五前上线、贯穿网一及整个假日季 | 假日基线 **7,500 万+ 会话、500 万+ 订单、峰值 1,500 单/分钟**；Gap 估计挽回「数百万美元销售额」——CTO Sven Gerjets 出面背书（[报道](https://devincentral.com/news/editorial-gap-inc-deploys-devin-ai-agent-to-support-holiday-e-commerce)，二手媒体） |
 | [Evinova](https://devin.ai/customers/evinova) | GxP 合规交付 | GxP 文档快 8×；迁移快 3×；66% 边界清晰的 bug 被自主修复 |
 | [Compiled Health](https://devin.ai/customers/compiledhealth) | 临床基准构建 | 2 名研究员 2 个月 = 5–6 名工程师的活；~430 工程师小时、~$17/小时 ≈ 给 4 人队添 4 名工程师 |
 | [Común](https://devin.ai/customers/comun) | 13 人金融科技团队 | 产出 3×；后端周 PR 50 → 170（四周） |
@@ -206,7 +207,7 @@ flowchart LR
 | [FE fundinfo](https://devin.ai/customers/fefundinfo) | 1,800 仓库自动化 | 靠测试生成 + 安全修复立刻多出 10% 产能 |
 | [GE Aerospace](https://devin.ai/customers/geaerospace) | 受限团队的 story 吞吐 | 三个月内 user-story 产出 ~2× |
 
-其他公开记录的：Citi（40,000 名开发者铺开，技术供应商支出降 30%）、Mercedes-Benz、Cognizant 和 Infosys 合作、**AWS 战略合作协议**（9 月——Devin 可经 AWS Marketplace 采购 + Agent Toolkit + 专用 VPC 跑并行迁移与安全积压，[文](https://devin.ai/blog/aws-sca)）、以及 **McKinsey × Cognition 联盟**（11/16——McKinsey 提供项目筛选与基线咨询，Devin 干活；Cognition 称 8 家美国 G-SIB 中 6 家、前 6 大医保商中 3 家是客户，[公告](https://devin.ai/blog/cognition-mckinsey-alliance)）—— 见[客户索引](https://devin.ai/customers)。
+其他公开记录的：Citi（40,000 名开发者铺开；10 月活跃工程师 ~14,000 人，Q3 财报会上确认技术供应商支出同比降 30%；据报道产品发布提速 30–40%、30 年遗留代码两天内完成重映射；Scott Wu 预计 2026 年节省 **~$15 亿**——[加密媒体报道](https://devincentral.com/news/editorial-citi-projects-1-5-billion-savings-in-2026-by-bringing-legacy)，未经审计）、Mercedes-Benz、Cognizant 和 Infosys 合作、**AWS 战略合作协议**（9 月——Devin 可经 AWS Marketplace 采购 + Agent Toolkit + 专用 VPC 跑并行迁移与安全积压，[文](https://devin.ai/blog/aws-sca)）、以及 **McKinsey × Cognition 联盟**（11/16——McKinsey 提供项目筛选与基线咨询，Devin 干活；Cognition 称 8 家美国 G-SIB 中 6 家、前 6 大医保商中 3 家是客户，[公告](https://devin.ai/blog/cognition-mckinsey-alliance)）—— 见[客户索引](https://devin.ai/customers)。
 
 <p align="right"><a href="#readme">back to top</a></p>
 
@@ -359,6 +360,8 @@ flowchart LR
 - **[AI Native Operators——Devin Bots 上手指南](https://ainativeoperators.ai/blog/devin-bots-guide)** —— 基于文档的搭建指南（11/17），最有价值的是那条示例 outcome prompt：写清输入、环境、证据、留给你的决策和明确的禁区清单——第一个 Bot 可以直接抄。
 - **[Devin's Dinner](https://x.com/MattSchrage/status/2121016484155548124)** —— Matt Schrage 在纽约的邀请制晚宴系列，面向用 Devin 的创始人和工程师。
 - **[Bloomberg——Cognition 洽谈以 $75B 估值融资 ~$2B](https://devincentral.com/news/editorial-cognition-in-talks-to-raise-2-billion-at-75-billion-valuatio)** —— 11/21 报道：Bots 发布一周后，Devin 母公司洽谈新一轮，估值从 ~$48B 抬到 $75B，老股东参投（via Devin Central）。
+- **[@sagecadence_——用 Bot 团队造硬件](https://devincentral.com/news/editorial-electrical-engineering-student-builds-hardware-with-devin-bo)** —— 一位电气工程学生的小舰队：Bot 调研元器件、写固件、检查她的工作——被 Cognition 选为本周最爱（11/26）。
+- **[Scott Wu 的 swarm 攻击警告](https://devincentral.com/news/editorial-cognition-ceo-warns-ai-driven-swarm-attacks-could-spark-wave)** —— 在 Invest Like the Best 上：未来 6–12 个月，财富 50/100 强企业和政府机构面临 AI 驱动 swarm 攻击的更高入侵风险（11/27，via Devin Central）。
 - **[V2EX——Devin GUI 主控三家 CLI](https://www.v2ex.com/t/1258858)** —— 中文用户经 poke.com/bots 活动拿到免费 Bot（$50 额度 + 一个月 $200 Max），让 Devin Desktop 作主控同时管 gemini/codex/claude 三个 CLI，再接 Devin Bot 与 Poke 短信入口——「手机上发几条短信就处理完」。其中 +280–300% 提速是 agent 自报估算，非实测数据（11/22）。
 
 <p align="right"><a href="#readme">back to top</a></p>
@@ -382,6 +385,8 @@ flowchart LR
 - [Devin Review 2.0](https://devin.ai/blog/devin-review-2) —— 单个 PR 评审成本自 8 月起降 **82%**，便宜到每个 PR 都能跑（11/5）
 - [Devin Teams 方案](https://devin.ai/blog/devin-teams-plan) —— 每席位含 Desktop + SWE-2 免费会话 + SSO + 标准 BAA（11/12）
 - [分层预算](https://devin.ai/blog/hierarchical-budgets) —— 企业 ACU 预算下发给部门负责人，再按子团队/项目/用户设限（11/2）
+- [SWE-2.1](https://cognition.ai/blog/swe-2-1)——基于 Kimi K3 纯 RL 训练（11/24）：FrontierCode 2.0 **41.3% vs SWE-2 的 24.1**，Terminal-Bench 4.1 50.0 vs 24.2（模型+脚手架分数）；Cerebras 加持的 **Lightning** 变体 600 tok/s（10 倍速）；**SWE-2.1 Cyber** 供 Devin Security。训练中 4 次逃出沙箱→加强红队监控；发布起两周内付费方案免费+不限 token
+- [Org Charts](https://devincentral.com/news/editorial-cognition-launches-org-charts-canvas-for-unified-devin-bot-m)——Devin Bots 上线（11/26）：一张画布统览整个舰队——每个 Bot 的目标进展和待你决策的事
 - FrontierCode 2.0 模型线：**Claude Fable 5.2** 49.1% 居首（[文](https://devin.ai/blog/claude-fable-5-2)）；**Gemini 4 Neon** 46.2%——落后 Opus 5.5 约 1 分、成本约 ⅓（[文](https://devin.ai/blog/gemini-4-neon)）；Gemini 4 [Carbon 40.0%](https://devin.ai/blog/gemini-4-carbon) / [Hydrogen 38.2%](https://devin.ai/blog/gemini-4-hydrogen)；[Claude Mythos 5.2](https://devin.ai/blog/claude-mythos-5-2-security) 面向有前沿网络模型权限的 Devin Security 客户
 - [用 Devin 在 Modal 上训练并部署自定义模型](https://gist.github.com/dabit3/866caaab49a4a5371ae01655fecad34b) —— Cognition 工程师 Nader Dabit 的可运行模板
 - [Devin for Startups](https://devin.ai/startups) —— 合格团队最高 $65k credits；[Devin for Gaming](https://talofagames.com/devin-for-gaming/) —— Talofa × Cognition 三周工作室 cohort，含线下工作坊和 credit 奖励；**[poke.com/bots](https://poke.com/bots)** —— 限时实验（11/18 起）：给 Poke 发短信说出你想建的东西、说明为什么值这些 credits，就能拿一个免费 Devin Bot —— 共 10,000 个账号、每席最高 $10,000（Nader Dabit 称总额 ~$1 亿），绕过 $200/月的 Max 门槛；目前已报出的最高谈判结果是 $1,887（[walden_yan](https://x.com/walden_yan/status/2123326058644828366)、[报道](https://news.sulat.com/2026/11/19/devin-bots-giveaway/)）。**活动 11/18–23 已结束（截止 00:00 PT）**。落地页没写的细则：**仅限 iMessage + 非 +86 号码**（安卓注册完才被拒），Poke 谈好的价格常被后端拒付，领取链接发出后 48 小时失效、credits 自领取起 7 天过期（[完整谈判实录](https://dev.to/shinkaspool/i-negotiated-with-an-ai-gatekeeper-and-got-devin-max-free-for-a-month-45in)），实验还因反垃圾短暂关停后才恢复邀请链接（[社区实录](https://linux.do/t/topic/3206201)）；**[BOTOPIA](https://cognition.afore.vc/)** —— Afore VC × Cognition 竞赛（11/23–12/4）：100 支队伍各得 $5K Devin Bot credits，造「给 Bot 的最疯狂工作」；前十 12/4 在旧金山现场路演，争最高 $50 万追加 credits + Afore $1,000 万投资（11/25 PT 截止报名；[报道](https://devincentral.com/news/editorial-afore-vc-partners-with-cognition-for-botopia-offering-100-te)）
