@@ -39,13 +39,14 @@
       <button class="mode-btn on" data-mode="build" role="tab" aria-selected="true" onclick="location.href='../../index.html#build'">Build</button>
       <span class="mode-pill" aria-hidden="true"></span>
     </div>
+    <button id="theme-toggle" aria-label="Toggle theme"></button>
     <a class="cta" href="https://github.com/Till3005/build-with-devin/blob/main/guides/pt/playbooks-and-knowledge.md">GitHub</a>
   </div>
 </div></nav>
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guias</a> · <a data-lang-link="en" href="../playbooks-and-knowledge.html">English</a> · <a data-lang-link="ja" href="../ja/playbooks-and-knowledge.html">日本語</a> · <a data-lang-link="zh" href="../zh/playbooks-and-knowledge.html">中文</a></p>
-<p class="guide-meta">Atualizado 2026-11-26</p>
+<div class="guide-meta"><span class="meta-chip">Intermediário</span><span class="meta-chip">Atualizado 2026-11-26</span></div>
 <details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#por-que-esta-camada-decide-tudo">Por que esta camada decide tudo</a></li><li class="d2"><a href="#passo-1-minere-suas-próprias-correções">Passo 1 — Minere suas próprias correções</a></li><li class="d2"><a href="#passo-2-escreva-entradas-de-knowledge-que-pegam">Passo 2 — Escreva entradas de knowledge que pegam</a></li><li class="d2"><a href="#passo-3-playbooks-para-trabalho-repetível">Passo 3 — Playbooks para trabalho repetível</a></li><li class="d2"><a href="#passo-4-alimentando-bots">Passo 4 — Alimentando Bots</a></li><li class="d2"><a href="#passo-5-o-loop-de-correção">Passo 5 — O loop de correção</a></li><li class="d2"><a href="#memory-dreaming-e-o-loop-de-correção">Memory, Dreaming e o loop de correção</a></li><li class="d2"><a href="#checklist-de-verificação">Checklist de verificação</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#teste-de-conhecimento">Teste de conhecimento</a></li><li class="d2"><a href="#demonstração-conhecimento-que-pega-no-devin-cli-v3000-14-swe-2-flash-medium">Demonstração — conhecimento que pega, no Devin CLI v3000.14 (swe-2-flash-medium)</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
 <h1>Guia 9 — Playbooks &amp; knowledge: codificando as convenções da sua org</h1>
 <p><strong>Objetivo:</strong> tornar sessões e Bots Devin confiáveis em escala de organização, escrevendo o que seus melhores engenheiros presumem — como playbooks (procedimentos repetíveis) e knowledge (contexto permanente).
@@ -152,9 +153,9 @@
 <p>Sessões iniciadas por automações não leem nem escrevem memória pessoal. Memory e Dreaming podem ser desligados em <strong>Customize → Memory</strong>; admins de organização e enterprise também podem travar a disponibilidade nas configurações. Promova lições repetidas da memória pessoal/do Bot para knowledge organizacional somente após revisão humana — memória captura rápido, mas knowledge é a camada governada.</p>
 <h2 id="checklist-de-verificação">Checklist de verificação<a class="hlink" href="#checklist-de-verificação" aria-hidden="true">#</a></h2>
 <ul>
-<li>[ ] Uma sessão nova no seu repo faz zero perguntas que seu knowledge já responde</li>
-<li>[ ] A última correção que você deu a um Bot aparece nos arquivos de memória dele</li>
-<li>[ ] Duas sessões diferentes rodam o mesmo playbook e produzem resultado da mesma forma</li>
+<li><label><input type="checkbox"> Uma sessão nova no seu repo faz zero perguntas que seu knowledge já responde</label></li>
+<li><label><input type="checkbox"> A última correção que você deu a um Bot aparece nos arquivos de memória dele</label></li>
+<li><label><input type="checkbox"> Duas sessões diferentes rodam o mesmo playbook e produzem resultado da mesma forma</label></li>
 </ul>
 <h2 id="armadilhas">Armadilhas<a class="hlink" href="#armadilhas" aria-hidden="true">#</a></h2>
 <ul>
@@ -184,13 +185,14 @@
 <li>Relacionado: <a href="enterprise-playbook.html">Guia 7 — Padrões de rollout enterprise</a> (esta camada é o passo que a maioria dos rollouts pula)</li>
 <li><a href="https://docs.devin.ai/product-guides/memory">Devin Memory and Dreaming</a> — memory drive em Git, Dreaming, exclusão de automações, controles admin</li>
 </ul>
-<section class="related"><h3>Mesmo estágio — Estágio 1 · Operar</h3><p><a href="bot-outcome-prompts.html">Prompts de resultado para Bots, dissecados</a> · <a href="automations-101-event-driven.html">Guia 6 — Automações orientadas a eventos</a> · <a href="skills-and-plugins.html">Guia 17 — Skills e plugins: a camada de empacotamento pós-playbook</a> · <a href="devin-apps.html">Guia 10 — Devin Apps: ferramentas ao vivo a partir de um chat</a> · <a href="design-with-devin.html">Guia 8 — Design &amp; trabalho visual</a></p></section>
-<nav class="guide-pager"><a class="pg-prev" href="automations-101-event-driven.html"><span class="pg-dir">← Anterior</span><span class="pg-t">Guia 6 — Automações orientadas a eventos</span></a><a class="pg-next" href="skills-and-plugins.html"><span class="pg-dir">Próximo →</span><span class="pg-t">Guia 17 — Skills e plugins: a camada de empacotamento pós-playbook</span></a></nav>
+<section class="related"><h3>Mesmo estágio — Estágio 1 · Operar</h3><p><a href="bot-outcome-prompts.html">Prompts de resultado para Bots, dissecados</a> · <a href="automations-101-event-driven.html">Guia 6 — Automações orientadas a eventos</a> · <a href="skills-and-plugins.html">Guia 16 — Skills e plugins: a camada de empacotamento pós-playbook</a> · <a href="devin-apps.html">Guia 10 — Devin Apps: ferramentas ao vivo a partir de um chat</a> · <a href="design-with-devin.html">Guia 8 — Design &amp; trabalho visual</a></p></section>
+<nav class="guide-pager"><a class="pg-prev" href="automations-101-event-driven.html"><span class="pg-dir">← Anterior</span><span class="pg-t">Guia 6 — Automações orientadas a eventos</span></a><a class="pg-next" href="skills-and-plugins.html"><span class="pg-dir">Próximo →</span><span class="pg-t">Guia 16 — Skills e plugins: a camada de empacotamento pós-playbook</span></a></nav>
 </article>
 <footer><div class="wrap foot-base"><span data-i18n="foot.note">Projeto comunitário não oficial — sem afiliação com a Cognition AI.</span><span><a href="../../index.html">built-with-devin</a> · <a href="https://github.com/Till3005/build-with-devin">build-with-devin</a></span></div></footer>
 </main>
 <script src="../../assets/theme.js"></script>
 <script src="../../assets/i18n.js"></script>
 <script src="../../assets/i18n-runtime.js"></script>
+<script src="../../assets/guides.js"></script>
 </body>
 </html>

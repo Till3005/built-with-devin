@@ -39,13 +39,14 @@
       <button class="mode-btn on" data-mode="build" role="tab" aria-selected="true" onclick="location.href='../../index.html#build'">Build</button>
       <span class="mode-pill" aria-hidden="true"></span>
     </div>
+    <button id="theme-toggle" aria-label="Toggle theme"></button>
     <a class="cta" href="https://github.com/Till3005/build-with-devin/blob/main/guides/pt/security-profiles-cloud-oidc.md">GitHub</a>
   </div>
 </div></nav>
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guias</a> · <a data-lang-link="en" href="../security-profiles-cloud-oidc.html">English</a> · <a data-lang-link="ja" href="../ja/security-profiles-cloud-oidc.html">日本語</a> · <a data-lang-link="zh" href="../zh/security-profiles-cloud-oidc.html">中文</a></p>
-<p class="guide-meta">Atualizado 2026-11-26</p>
+<div class="guide-meta"><span class="meta-chip">Avançado/admin</span><span class="meta-chip">Atualizado 2026-11-26</span></div>
 <details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#modelo-mental-de-duas-camadas">Modelo mental de duas camadas</a></li><li class="d2"><a href="#o-que-um-security-profile-pode-restringir">O que um Security Profile pode restringir</a></li><li class="d2"><a href="#onde-profiles-são-vinculados">Onde profiles são vinculados</a></li><li class="d2"><a href="#recommended-vs-mandatory">Recommended vs mandatory</a></li><li class="d2"><a href="#o-que-cloud-oidc-muda">O que Cloud OIDC muda</a></li><li class="d2"><a href="#desenhe-o-modelo-de-acesso-primeiro">Desenhe o modelo de acesso primeiro</a></li><li class="d2"><a href="#construa-um-primeiro-security-profile">Construa um primeiro Security Profile</a></li><li class="d3"><a href="#testes-positivos-e-negativos">Testes positivos e negativos</a></li><li class="d2"><a href="#automations-e-snapshot-builds">Automations e snapshot builds</a></li><li class="d2"><a href="#aviso-sobre-outposts">Aviso sobre Outposts</a></li><li class="d2"><a href="#configure-cloud-oidc">Configure Cloud OIDC</a></li><li class="d2"><a href="#escreva-trust-policies-de-menor-privilégio">Escreva trust policies de menor privilégio</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#exercícios">Exercícios</a></li><li class="d2"><a href="#capstone">Capstone</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#fontes">Fontes</a></li><li class="d2"><a href="#changelog">Changelog</a></li></ol></details>
 <h1>Guia 21 — Security Profiles e Cloud OIDC</h1>
 <p><strong>Objetivo:</strong> dar à Devin acesso de menor privilégio em duas camadas: Security Profiles reutilizáveis que limitam o que sessões podem alcançar e operar, e Cloud OIDC que substitui credenciais cloud de longa duração por workload identity de curta duração.
@@ -302,19 +303,19 @@
 <h2 id="verify-it">Verify it<a class="hlink" href="#verify-it" aria-hidden="true">#</a></h2>
 <p>Checks no lado Devin:</p>
 <ul>
-<li>[ ] Uma sessão de teste resolve o profile pretendido.</li>
-<li>[ ] Operações permitidas de network, MCP, git e Devin MCP ainda funcionam.</li>
-<li>[ ] Pelo menos uma operação não permitida em cada categoria configurada falha.</li>
-<li>[ ] Foi confirmado que edição de profile/binding afeta sessões novas ou retomadas, não uma sessão já em execução.</li>
-<li>[ ] Sessões disparadas por automation herdam a interseção esperada das restrições da automation e do profile.</li>
+<li><label><input type="checkbox"> Uma sessão de teste resolve o profile pretendido.</label></li>
+<li><label><input type="checkbox"> Operações permitidas de network, MCP, git e Devin MCP ainda funcionam.</label></li>
+<li><label><input type="checkbox"> Pelo menos uma operação não permitida em cada categoria configurada falha.</label></li>
+<li><label><input type="checkbox"> Foi confirmado que edição de profile/binding afeta sessões novas ou retomadas, não uma sessão já em execução.</label></li>
+<li><label><input type="checkbox"> Sessões disparadas por automation herdam a interseção esperada das restrições da automation e do profile.</label></li>
 </ul>
 <p>Checks no lado cloud, quando você controla o provedor:</p>
 <ul>
-<li>[ ] <code>aws sts get-caller-identity</code> ou comando equivalente funciona sem key armazenada.</li>
-<li>[ ] A identity assumida é a role/service account de menor privilégio pretendida.</li>
-<li>[ ] Cloud audit logs mostram os claims de sessão/usuário Devin esperados.</li>
-<li>[ ] Um token com audience ou trust subject errado é rejeitado.</li>
-<li>[ ] Não há credencial cloud de longa duração em secrets ou ambiente da Devin.</li>
+<li><label><input type="checkbox"> <code>aws sts get-caller-identity</code> ou comando equivalente funciona sem key armazenada.</label></li>
+<li><label><input type="checkbox"> A identity assumida é a role/service account de menor privilégio pretendida.</label></li>
+<li><label><input type="checkbox"> Cloud audit logs mostram os claims de sessão/usuário Devin esperados.</label></li>
+<li><label><input type="checkbox"> Um token com audience ou trust subject errado é rejeitado.</label></li>
+<li><label><input type="checkbox"> Não há credencial cloud de longa duração em secrets ou ambiente da Devin.</label></li>
 </ul>
 <h2 id="armadilhas">Armadilhas<a class="hlink" href="#armadilhas" aria-hidden="true">#</a></h2>
 <ul>
@@ -363,5 +364,6 @@
 <script src="../../assets/theme.js"></script>
 <script src="../../assets/i18n.js"></script>
 <script src="../../assets/i18n-runtime.js"></script>
+<script src="../../assets/guides.js"></script>
 </body>
 </html>
