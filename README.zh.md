@@ -13,7 +13,7 @@
 
 <sub>维护者 [@darega0mae](https://x.com/darega0mae) · 姊妹教程库：[build-with-devin](https://github.com/Till3005/build-with-devin) · [收录你的项目](CONTRIBUTING.md)</sub>
 
-<sub>**17** 个有据可查的 Bot 部署 · **46** 个企业案例 · **9** 个已发布产品 · **47** 个工具与集成 · **40** 篇实战报告</sub>
+<sub>**17** 个有据可查的 Bot 部署 · **46** 个企业案例 · **9** 个已发布产品 · **47** 个工具与集成 · **41** 篇实战报告</sub>
 
 <sub>[English](README.md) · 简体中文 · [日本語](README.ja.md) · [Português](README.pt.md)</sub>
 
@@ -325,6 +325,7 @@ flowchart LR
 - **[linux.do——poke.com/bots 活动亲历记](https://linux.do/t/topic/3206201)** —— 20 楼社区实录，记下这场免费 Bot 实验的失败模式：Poke 砍价（$45→$20→$5）后后端照样拒发；仅限 iMessage/Apple Messages，安卓用户注册完才被弹回；「玩不起可以不出这个活动」。官网没写的细则，群众给凑齐了。
 - **[与 Poke 守门员谈判——完整实录](https://dev.to/shinkaspool/i-negotiated-with-an-ai-gatekeeper-and-got-devin-max-free-for-a-month-45in)** —— 一次真实 poke.com/bots 谈判的逐段记录：可信度盘问（「人人都说自己点子好」）→ 首次出价 $22 + 一个月免费 Max → 要求 repo 证明真实存在 → 最终 $42 + 一个月。落地页没有的细则：领取链接发出后 48 小时失效、credits 自领取起 7 天过期、需非 +86 号码（11/22）。
 - **[「软件工厂已死」——第一天舰队实录](https://www.ricklopez.io/software-factories-are-dead-im-building-a-team/)** —— 前 Apple 工程师用 Devin Bots 的头 24 小时：产品经理 Bot Pam、技术写作 Bot Ada、还有「代码死神」Grim（专清死代码和过期 feature flag——「每个团队都需要一个喜欢删代码的」）。更值钱的是他提的「agent 演戏」检验：能不能记住决定、恢复中断的活、拿出发布证据——热闹的 swarm 演示不等于劳动力（11/19）。
+- **[SWE-2.1 独立实测——纸面变快，坐着嫌慢](https://www.youtube.com/watch?v=LL1j496VhXM)** —— AI Coding Daily 的上手视频（11/26）：榜单分 72→76，但仍落后 frontier（83+）；真正的问题是速度——**平均每个 prompt 21.5 分钟**，10 倍速的 Lightning 变体**不免费**（$5/百万 input token）。免费窗口到 12/9。少见的实测对照，给 launch 数字泼了冷水。
 - **[掘金——Devin 估值 470 亿，但我的踩坑史](https://juejin.cn/post/7680768670986092544)** —— 一篇怀疑论实测：把「Go 微服务加 Redis 缓存」这种手写 30 分钟的活交给 Devin，看自主能力在哪里漏。给企业案例数字当配重。
 - **[独立创始人月烧 $20k 的 Devin 运营](https://www.lennysnewsletter.com/p/i-spent-20000-on-devin-in-a-month)** —— Ryan Carson（Untangle）同时跑 ~15 个 Devin agent：不用仪表盘，靠文件夹系统 + 纸上 P0 清单调度；「Watchdog」playbook 顶替整个客户成功团队盯每个律所账号，「LAN PR」skill 每天合 ~40 个 PR、无 QA 审阅人（Lenny's 播客）。
 - **[Cognition 如何在 EC2 Mac 上跑 Devin](https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/)** —— AWS 架构博客 × Cognition 工程师联署：Devin iOS 会话背后的 macOS 舰队设计——六周内近 1,000 个组织启用、每会话 1 分钟内开出新 macOS VM（六区域）、比自建 Mac 主机快 15–20 倍；每台裸机跑 2 个隔离工作区（Dedicated Host 最短 24 小时），空闲会话靠磁盘快照续命。

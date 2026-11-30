@@ -13,7 +13,7 @@
 
 <sub>Curated by [@darega0mae](https://x.com/darega0mae) · 姉妹チュートリアル：[build-with-devin](https://github.com/Till3005/build-with-devin) · [プロジェクトを追加](CONTRIBUTING.md)</sub>
 
-<sub>**17** 件の実証済み Bot 導入 · **46** 件のエンタープライズ事例 · **9** 件の公開プロダクト · **47** 件のツール・統合 · **40** 件の実践レポート</sub>
+<sub>**17** 件の実証済み Bot 導入 · **46** 件のエンタープライズ事例 · **9** 件の公開プロダクト · **47** 件のツール・統合 · **41** 件の実践レポート</sub>
 
 <sub>[English](README.md) · [简体中文](README.zh.md) · 日本語 · [Português](README.pt.md)</sub>
 
@@ -325,6 +325,7 @@ Devin *で*作られたものではなく、Devin の*ために*コミュニテ�
 - **[linux.do——poke.com/bots プロモ実録](https://linux.do/t/topic/3206201)**（zh）—— 無料 Bot 実験の失敗モードを集めた 20 ポストのコミュニティ記録：Poke が値切った額（$45→$20→$5）をバックエンドが拒否、iMessage/Apple Messages 限定で Android 登録者は後から弾かれる——「玩不起可以不出这个活动」。LP に書かれない細則を群衆が補完。
 - **[Poke ゲートキーパーとの交渉——全記録](https://dev.to/shinkaspool/i-negotiated-with-an-ai-gatekeeper-and-got-devin-max-free-for-a-month-45in)** —— poke.com/bots の実際の交渉を逐段で記録：信用チェック（「みんな名案を語る」）→ 初回提示 $22 + Max 1ヶ月無料 → repo の実在証明要求 → 最終 $42 + 1ヶ月。LP にない細則：請求リンクは発行後 48 時間で失効、クレジットは引き換えから 7 日で失効、非 +86 番号必須（11/22）。
 - **[「ソフトウェア工場は死んだ」——初日フリート記録](https://www.ricklopez.io/software-factories-are-dead-im-building-a-team/)** —— 元 Apple エンジニアの Devin Bots 最初の 24 時間：プロダクトオーナー Bot「Pam」、テクニカルライター Bot「Ada」、デッドコードと古い feature flag を削る「Grim the Code Reaper」（「どのチームにもコードを消すのが好きな者が必要」）。さらに鋭いのは「agent シアター」の検査基準：決定を保持し、中断作業を復帰し、リリースの証拠を出せるか——賑やかな swarm デモは労働力ではない（11/19）。
+- **[SWE-2.1 独立テスト——数字は向上、体験は低速](https://www.youtube.com/watch?v=LL1j496VhXM)** —— AI Coding Daily のハンズオン（11/26）：リーダーボード 72→76 点だが frontier（83+）には届かず。問題は速度——**1 プロンプト平均 21.5 分**。10 倍速の Lightning 変体は無料ではない（$5/100 万 input token）。無料期間は 12/9 まで。ローンチ数字への珍しい実測カウンター。
 - **[掘金——Devin 時価 470 億、でも私の失敗談](https://juejin.cn/post/7680768670986092544)**（zh）—— 懐疑的な実ユーザーの記録：手で 30 分の「Go マイクロサービス + Redis キャッシュ」タスクを Devin に渡し、自律性がどこで漏れるかを追う。ケーススタディの数字へのバラスト。
 - **[月 $20k を Devin に使うソロファウンダーのオペレーション](https://www.lennysnewsletter.com/p/i-spent-20000-on-devin-in-a-month)** —— Ryan Carson（Untangle）は ~15 台の Devin エージェントを同時稼働。ダッシュボードではなくフォルダシステム + 紙の P0 リストで統制；「Watchdog」playbook が全法律事務所アカウントの CS を一手に担い、「LAN PR」スキルが QA レビュアーなしで ~40 PR/日を締める（Lenny's ポッドキャスト）。
 - **[Cognition が EC2 Mac で Devin を動かす仕組み](https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/)** —— AWS アーキテクチャブログ × Cognition エンジニア：Devin の iOS セッションを支える macOS フリート設計——ローンチ 6 週で約 1,000 組織、セッションごとに 1 分未満で新規 macOS VM（6 リージョン）、自前 Mac ホスト比 15–20 倍速；ベアメタル 1 台に 2 ワークスペース（Dedicated Host 最低 24 時間）、アイドルセッションはディスクスナップショットで維持。
