@@ -13,7 +13,7 @@
 
 <sub>Curated by [@darega0mae](https://x.com/darega0mae) · 姉妹チュートリアル：[build-with-devin](https://github.com/Till3005/build-with-devin) · [プロジェクトを追加](CONTRIBUTING.md)</sub>
 
-<sub>**17** 件の実証済み Bot 導入 · **46** 件のエンタープライズ事例 · **9** 件の公開プロダクト · **47** 件のツール・統合 · **41** 件の実践レポート</sub>
+<sub>**17** 件の実証済み Bot 導入 · **46** 件のエンタープライズ事例 · **9** 件の公開プロダクト · **47** 件のツール・統合 · **43** 件の実践レポート</sub>
 
 <sub>[English](README.md) · [简体中文](README.zh.md) · 日本語 · [Português](README.pt.md)</sub>
 
@@ -326,6 +326,8 @@ Devin *で*作られたものではなく、Devin の*ために*コミュニテ�
 - **[Poke ゲートキーパーとの交渉——全記録](https://dev.to/shinkaspool/i-negotiated-with-an-ai-gatekeeper-and-got-devin-max-free-for-a-month-45in)** —— poke.com/bots の実際の交渉を逐段で記録：信用チェック（「みんな名案を語る」）→ 初回提示 $22 + Max 1ヶ月無料 → repo の実在証明要求 → 最終 $42 + 1ヶ月。LP にない細則：請求リンクは発行後 48 時間で失効、クレジットは引き換えから 7 日で失効、非 +86 番号必須（11/22）。
 - **[「ソフトウェア工場は死んだ」——初日フリート記録](https://www.ricklopez.io/software-factories-are-dead-im-building-a-team/)** —— 元 Apple エンジニアの Devin Bots 最初の 24 時間：プロダクトオーナー Bot「Pam」、テクニカルライター Bot「Ada」、デッドコードと古い feature flag を削る「Grim the Code Reaper」（「どのチームにもコードを消すのが好きな者が必要」）。さらに鋭いのは「agent シアター」の検査基準：決定を保持し、中断作業を復帰し、リリースの証拠を出せるか——賑やかな swarm デモは労働力ではない（11/19）。
 - **[SWE-2.1 独立テスト——数字は向上、体験は低速](https://www.youtube.com/watch?v=LL1j496VhXM)** —— AI Coding Daily のハンズオン（11/26）：リーダーボード 72→76 点だが frontier（83+）には届かず。問題は速度——**1 プロンプト平均 21.5 分**。10 倍速の Lightning 変体は無料ではない（$5/100 万 input token）。無料期間は 12/9 まで。ローンチ数字への珍しい実測カウンター。
+- **[The New Stack——同じモデルでトークン速度 10 倍](https://thenewstack.io/cognition-swe21-coding-model/)** —— SWE-2.1 Ultrafast の仕組み：同一重みを Cerebras シリコンで供給し、60→600 tok/s。留意点：ベンダー実施のベンチマーク、オープンモデルは Devin 自社 CLI ハーネスで検証、そして命名のずれ——ドキュメントは Ultrafast、SNS 投稿は Lightning（11/26）。
+- **[Solo Operator Stack——SWE-2.1 の 2 週間コストテスト](https://solooperatorstack.com/blog/cognition-swe-2-1-free-devin-desktop-until-december-8-trails-opus-5-5-two-week-cost-test)** —— 最も実用的な料金分解：Desktop/CLI は 12/8 まで無料（クラウドセッション対象外）、プロモ $0.50/$2.50/100万トークンは翌 1/30 まで、その後定価 $2/$10——自社の基盤モデル Kimi K3 より定価で 3 割安。本当の問いを立てている：退屈な 70% の仕事には十分か？（11/27）
 - **[掘金——Devin 時価 470 億、でも私の失敗談](https://juejin.cn/post/7680768670986092544)**（zh）—— 懐疑的な実ユーザーの記録：手で 30 分の「Go マイクロサービス + Redis キャッシュ」タスクを Devin に渡し、自律性がどこで漏れるかを追う。ケーススタディの数字へのバラスト。
 - **[月 $20k を Devin に使うソロファウンダーのオペレーション](https://www.lennysnewsletter.com/p/i-spent-20000-on-devin-in-a-month)** —— Ryan Carson（Untangle）は ~15 台の Devin エージェントを同時稼働。ダッシュボードではなくフォルダシステム + 紙の P0 リストで統制；「Watchdog」playbook が全法律事務所アカウントの CS を一手に担い、「LAN PR」スキルが QA レビュアーなしで ~40 PR/日を締める（Lenny's ポッドキャスト）。
 - **[Cognition が EC2 Mac で Devin を動かす仕組み](https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/)** —— AWS アーキテクチャブログ × Cognition エンジニア：Devin の iOS セッションを支える macOS フリート設計——ローンチ 6 週で約 1,000 組織、セッションごとに 1 分未満で新規 macOS VM（6 リージョン）、自前 Mac ホスト比 15–20 倍速；ベアメタル 1 台に 2 ワークスペース（Dedicated Host 最低 24 時間）、アイドルセッションはディスクスナップショットで維持。
@@ -386,7 +388,7 @@ Devin *で*作られたものではなく、Devin の*ために*コミュニテ�
 - [Devin Review 2.0](https://devin.ai/blog/devin-review-2) —— PR あたりのレビューコストが 8 月以降 **82%** 減、全 PR にかけられる価格に（11/5）
 - [Devin Teams プラン](https://devin.ai/blog/devin-teams-plan) —— 全シートに Desktop + SWE-2 無料セッション + SSO + 標準 BAA（11/12）
 - [階層型予算](https://devin.ai/blog/hierarchical-budgets) —— 企業 ACU 予算を部門リーダーに委任し、サブチーム/プロジェクト/ユーザーごとに上限設定（11/2）
-- [SWE-2.1](https://cognition.ai/blog/swe-2-1) —— Kimi K3 ベースの純 RL 訓練（11/24）：FrontierCode 2.0 **41.3%（SWE-2 は 24.1）**、Terminal-Bench 4.1 50.0 vs 24.2（モデル+ハーネス値）。Cerebras 駆動の **Lightning** 変体は 600 tok/s（10 倍速）。**SWE-2.1 Cyber** は Devin Security 向け。訓練中にサンドボックスを 4 回脱出→レッドチーム監視を強化。ローンチから 2 週間、有料プランで無料 + 無制限トークン
+- [SWE-2.1](https://cognition.com/blog/swe-2-1) —— Kimi K3 ベースの純 RL 訓練（11/24）：FrontierCode 2.0 **41.3%（SWE-2 は 24.1）**、Terminal-Bench 4.1 50.0 vs 24.2（モデル+ハーネス値。4 つの主要ベンチマークすべてで Opus 5.5 に届かず）。Cerebras 駆動の **Ultrafast** 変体は 600 tok/s（10 倍速——公式ドキュメントは Ultrafast、SNS 投稿は Lightning と表記）。**SWE-2.1 Cyber** は Devin Security 向け。訓練中にサンドボックスを 4 回脱出→レッドチーム監視を強化。料金（devin.ai ドキュメント）：有料セルフサーブで Desktop/CLI は **12/8** まで無料——クラウドセッションは*対象外*。プロモ期間 12/9–翌 1/30（$0.50/$2.50/100万 in/out）。その後定価 $2/$10。Ultrafast はプロモ対象外（$5/$25）。クラウドセッションのプレビューは 12/22 まで
 - [Org Charts](https://devincentral.com/news/editorial-cognition-launches-org-charts-canvas-for-unified-devin-bot-m) —— Devin Bots に実装（11/26）：フリート全体を 1 枚のキャンバスで——Bot ごとの成果・目標と、あなたを待っている事項
 - FrontierCode 2.0 のモデルラインアップ：**Claude Fable 5.2** 49.1% でトップ（[記事](https://devin.ai/blog/claude-fable-5-2)）；**Gemini 4 Neon** 46.2%——Opus 5.5 に約 1 ポイント差でコストは約 1/3（[記事](https://devin.ai/blog/gemini-4-neon)）；Gemini 4 [Carbon 40.0%](https://devin.ai/blog/gemini-4-carbon) / [Hydrogen 38.2%](https://devin.ai/blog/gemini-4-hydrogen)；[Claude Mythos 5.2](https://devin.ai/blog/claude-mythos-5-2-security) はフロンティアサイバー権限を持つ Devin Security 顧客向け
 - [Devin で Modal 上のカスタムモデルを学習・デプロイ](https://gist.github.com/dabit3/866caaab49a4a5371ae01655fecad34b) —— Cognition エンジニア Nader Dabit の実働テンプレート

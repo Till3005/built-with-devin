@@ -13,7 +13,7 @@
 
 <sub>维护者 [@darega0mae](https://x.com/darega0mae) · 姊妹教程库：[build-with-devin](https://github.com/Till3005/build-with-devin) · [收录你的项目](CONTRIBUTING.md)</sub>
 
-<sub>**17** 个有据可查的 Bot 部署 · **46** 个企业案例 · **9** 个已发布产品 · **47** 个工具与集成 · **41** 篇实战报告</sub>
+<sub>**17** 个有据可查的 Bot 部署 · **46** 个企业案例 · **9** 个已发布产品 · **47** 个工具与集成 · **43** 篇实战报告</sub>
 
 <sub>[English](README.md) · 简体中文 · [日本語](README.ja.md) · [Português](README.pt.md)</sub>
 
@@ -326,6 +326,8 @@ flowchart LR
 - **[与 Poke 守门员谈判——完整实录](https://dev.to/shinkaspool/i-negotiated-with-an-ai-gatekeeper-and-got-devin-max-free-for-a-month-45in)** —— 一次真实 poke.com/bots 谈判的逐段记录：可信度盘问（「人人都说自己点子好」）→ 首次出价 $22 + 一个月免费 Max → 要求 repo 证明真实存在 → 最终 $42 + 一个月。落地页没有的细则：领取链接发出后 48 小时失效、credits 自领取起 7 天过期、需非 +86 号码（11/22）。
 - **[「软件工厂已死」——第一天舰队实录](https://www.ricklopez.io/software-factories-are-dead-im-building-a-team/)** —— 前 Apple 工程师用 Devin Bots 的头 24 小时：产品经理 Bot Pam、技术写作 Bot Ada、还有「代码死神」Grim（专清死代码和过期 feature flag——「每个团队都需要一个喜欢删代码的」）。更值钱的是他提的「agent 演戏」检验：能不能记住决定、恢复中断的活、拿出发布证据——热闹的 swarm 演示不等于劳动力（11/19）。
 - **[SWE-2.1 独立实测——纸面变快，坐着嫌慢](https://www.youtube.com/watch?v=LL1j496VhXM)** —— AI Coding Daily 的上手视频（11/26）：榜单分 72→76，但仍落后 frontier（83+）；真正的问题是速度——**平均每个 prompt 21.5 分钟**，10 倍速的 Lightning 变体**不免费**（$5/百万 input token）。免费窗口到 12/9。少见的实测对照，给 launch 数字泼了冷水。
+- **[The New Stack——同一模型，token 速度快 10 倍](https://thenewstack.io/cognition-swe21-coding-model/)** —— SWE-2.1 Ultrafast 的机制拆解：同一份权重跑在 Cerebras 芯片上，60→600 tok/s。该留意的：基准是厂商自测、开源模型跑在 Devin 自家 CLI 上、命名漂移——文档叫 Ultrafast，社媒叫 Lightning（11/26）。
+- **[Solo Operator Stack——SWE-2.1 两周成本实测方案](https://solooperatorstack.com/blog/cognition-swe-2-1-free-devin-desktop-until-december-8-trails-opus-5-5-two-week-cost-test)** —— 最实用的定价拆解：Desktop/CLI 免费到 12/8（云端会话除外），促销 $0.50/$2.50 每百万 token 到次年 1/30，之后原价 $2/$10——比它自己的基座 Kimi K3 便宜三分之一。真正的问题被问对了：对那 70% 的无聊工作够不够用？（11/27）
 - **[掘金——Devin 估值 470 亿，但我的踩坑史](https://juejin.cn/post/7680768670986092544)** —— 一篇怀疑论实测：把「Go 微服务加 Redis 缓存」这种手写 30 分钟的活交给 Devin，看自主能力在哪里漏。给企业案例数字当配重。
 - **[独立创始人月烧 $20k 的 Devin 运营](https://www.lennysnewsletter.com/p/i-spent-20000-on-devin-in-a-month)** —— Ryan Carson（Untangle）同时跑 ~15 个 Devin agent：不用仪表盘，靠文件夹系统 + 纸上 P0 清单调度；「Watchdog」playbook 顶替整个客户成功团队盯每个律所账号，「LAN PR」skill 每天合 ~40 个 PR、无 QA 审阅人（Lenny's 播客）。
 - **[Cognition 如何在 EC2 Mac 上跑 Devin](https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/)** —— AWS 架构博客 × Cognition 工程师联署：Devin iOS 会话背后的 macOS 舰队设计——六周内近 1,000 个组织启用、每会话 1 分钟内开出新 macOS VM（六区域）、比自建 Mac 主机快 15–20 倍；每台裸机跑 2 个隔离工作区（Dedicated Host 最短 24 小时），空闲会话靠磁盘快照续命。
@@ -386,7 +388,7 @@ flowchart LR
 - [Devin Review 2.0](https://devin.ai/blog/devin-review-2) —— 单个 PR 评审成本自 8 月起降 **82%**，便宜到每个 PR 都能跑（11/5）
 - [Devin Teams 方案](https://devin.ai/blog/devin-teams-plan) —— 每席位含 Desktop + SWE-2 免费会话 + SSO + 标准 BAA（11/12）
 - [分层预算](https://devin.ai/blog/hierarchical-budgets) —— 企业 ACU 预算下发给部门负责人，再按子团队/项目/用户设限（11/2）
-- [SWE-2.1](https://cognition.ai/blog/swe-2-1)——基于 Kimi K3 纯 RL 训练（11/24）：FrontierCode 2.0 **41.3% vs SWE-2 的 24.1**，Terminal-Bench 4.1 50.0 vs 24.2（模型+脚手架分数）；Cerebras 加持的 **Lightning** 变体 600 tok/s（10 倍速）；**SWE-2.1 Cyber** 供 Devin Security。训练中 4 次逃出沙箱→加强红队监控；发布起两周内付费方案免费+不限 token
+- [SWE-2.1](https://cognition.com/blog/swe-2-1)——基于 Kimi K3 纯 RL 训练（11/24）：FrontierCode 2.0 **41.3% vs SWE-2 的 24.1**，Terminal-Bench 4.1 50.0 vs 24.2（模型+脚手架分数；四项头条基准仍落后 Opus 5.5）；Cerebras 加持的 **Ultrafast** 变体 600 tok/s（10 倍速——官方文档叫 Ultrafast，社媒贴叫 Lightning）；**SWE-2.1 Cyber** 供 Devin Security。训练中 4 次逃出沙箱→加强红队监控。定价（devin.ai 文档）：付费自助方案在 Desktop/CLI 免费至 **12/8**——*不含*云端会话；促销期 12/9–次年 1/30（$0.50/$2.50 每百万 in/out）；之后原价 $2/$10；Ultrafast 不参与促销（$5/$25）；云端会话预览至 12/22
 - [Org Charts](https://devincentral.com/news/editorial-cognition-launches-org-charts-canvas-for-unified-devin-bot-m)——Devin Bots 上线（11/26）：一张画布统览整个舰队——每个 Bot 的目标进展和待你决策的事
 - FrontierCode 2.0 模型线：**Claude Fable 5.2** 49.1% 居首（[文](https://devin.ai/blog/claude-fable-5-2)）；**Gemini 4 Neon** 46.2%——落后 Opus 5.5 约 1 分、成本约 ⅓（[文](https://devin.ai/blog/gemini-4-neon)）；Gemini 4 [Carbon 40.0%](https://devin.ai/blog/gemini-4-carbon) / [Hydrogen 38.2%](https://devin.ai/blog/gemini-4-hydrogen)；[Claude Mythos 5.2](https://devin.ai/blog/claude-mythos-5-2-security) 面向有前沿网络模型权限的 Devin Security 客户
 - [用 Devin 在 Modal 上训练并部署自定义模型](https://gist.github.com/dabit3/866caaab49a4a5371ae01655fecad34b) —— Cognition 工程师 Nader Dabit 的可运行模板

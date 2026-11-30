@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide 22 — Automating Devin through the API — build-with-devin guides</title>
+<meta name="description" content="create, steer, and observe Devin sessions from code — provision a least-privilege service user, drive the v3 REST API, manage org knowledge, and schedule recurr">
+<link rel="canonical" href="https://till3005.github.io/built-with-devin/guides/api-automation.html">
+<link rel="alternate" hreflang="en" href="https://till3005.github.io/built-with-devin/guides/api-automation.html">
+<link rel="alternate" hreflang="ja" href="https://till3005.github.io/built-with-devin/guides/ja/api-automation.html">
+<link rel="alternate" hreflang="pt" href="https://till3005.github.io/built-with-devin/guides/pt/api-automation.html">
+<link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/api-automation.html">
+<link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/api-automation.html">
+<link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guide 22 — Automating Devin through the API", "description": "create, steer, and observe Devin sessions from code — provision a least-privilege service user, drive the v3 REST API, manage org knowledge, and schedule recurr", "inLanguage": "en", "url": "https://till3005.github.io/built-with-devin/guides/api-automation.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}}</script>
+<link rel="icon" href="../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/guides.css">
+
+<meta property="og:title" content="Guide 22 — Automating Devin through the API">
+<meta property="og:description" content="create, steer, and observe Devin sessions from code — provision a least-privilege service user, drive the v3 REST API, manage org knowledge, and schedule recurr">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://till3005.github.io/built-with-devin/guides/api-automation.html">
+<meta property="og:image" content="https://till3005.github.io/built-with-devin/assets/img/og-build.png?v=3">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://till3005.github.io/built-with-devin/assets/img/og-build.png?v=3">
+</head>
+<body>
+<a class="skip" href="#guide">Skip to content</a>
+<nav><div class="wrap nav-inner">
+  <div class="nav-left">
+    <a class="brand" href="../index.html" aria-label="Built with Devin">
+      <span class="brand-text">built<strong>-with-</strong></span><img class="brand-mark" src="../assets/brand/Devin_Primary_Logo.svg" alt="Devin" height="16"><span class="unofficial-chip">unofficial</span>
+    </a>
+  </div>
+  <div class="nav-side">
+    <div class="mode-toggle" role="tablist" aria-label="Site section">
+      <button class="mode-btn" data-mode="built" role="tab" aria-selected="false" onclick="location.href='../index.html'">Built</button>
+      <button class="mode-btn on" data-mode="build" role="tab" aria-selected="true" onclick="location.href='../index.html#build'">Build</button>
+      <span class="mode-pill" aria-hidden="true"></span>
+    </div>
+    <button id="theme-toggle" aria-label="Toggle theme"></button>
+    <a class="cta" href="https://github.com/Till3005/build-with-devin/blob/main/guides/api-automation.md">GitHub</a>
+  </div>
+</div></nav>
+<main>
+<article class="guide wrap" id="guide">
+  <p class="guide-crumb"><a href="index.html">← Guides</a> · <a data-lang-link="ja" href="ja/api-automation.html">日本語</a> · <a data-lang-link="pt" href="pt/api-automation.html">Português</a> · <a data-lang-link="zh" href="zh/api-automation.html">中文</a></p>
+<div class="guide-meta"><span class="meta-chip">Intermediate</span></div>
+<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#when-to-use-it">When to use it</a></li><li class="d2"><a href="#the-mental-model">The mental model</a></li><li class="d2"><a href="#step-1-provision-a-least-privilege-service-user">Step 1 — Provision a least-privilege service user</a></li><li class="d2"><a href="#step-2-first-session">Step 2 — First session</a></li><li class="d2"><a href="#step-3-poll-and-retrieve-output">Step 3 — Poll and retrieve output</a></li><li class="d2"><a href="#step-4-knowledge-and-context-as-code">Step 4 — Knowledge and context as code</a></li><li class="d2"><a href="#step-5-recurring-sessions-via-automations">Step 5 — Recurring sessions via automations</a></li><li class="d2"><a href="#the-deprecated-surface-do-not-build-on-it">The deprecated surface — do not build on it</a></li><li class="d2"><a href="#session-attribution">Session attribution</a></li><li class="d2"><a href="#the-sdk-alternative">The SDK alternative</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li><li class="d2"><a href="#changelog">Changelog</a></li></ol></details>
+<h1>Guide 22 — Automating Devin through the API</h1>
+<p><strong>Goal:</strong> create, steer, and observe Devin sessions from code — provision a least-privilege service user, drive the v3 REST API, manage org knowledge, and schedule recurring sessions.
+<strong>Level:</strong> intermediate · <strong>Time:</strong> ~40 minutes to first scripted session
+<strong>Source:</strong> <a href="https://docs.devin.ai/api-reference/overview">API reference</a> + <a href="https://docs.devin.ai/api-reference/getting-started/teams-quickstart">Teams quick start</a> + <a href="https://docs.devin.ai/api-reference/common-flows">Common flows</a> · official docs verified November 30, 2026</p>
+<blockquote>
+<p><strong>Evidence status:</strong> source-backed operating guide from official documentation. Every endpoint below is quoted from the v3 API reference; run costs are your plan's normal session ACUs.</p>
+</blockquote>
+<h2 id="when-to-use-it">When to use it<a class="hlink" href="#when-to-use-it" aria-hidden="true">#</a></h2>
+<p>Use the API when the caller is a <em>system</em>, not a person:</p>
+<ul>
+<li><strong>Fleet automation</strong> — a scheduler or queue that opens sessions on events your integrations don't cover (Guide 6 covers built-in triggers; the API covers everything else).</li>
+<li><strong>External orchestration</strong> — your own tooling decides what runs, when, and with what prompt; Devin is the execution layer (the V2EX operator's Devin-over-CLIs pattern, in reverse).</li>
+<li><strong>Resource-as-code</strong> — knowledge notes, automations, and secrets provisioned by script across orgs instead of clicked through the UI.</li>
+<li><strong>Session analytics</strong> — pull session status, messages, and attachments into your own dashboards.</li>
+</ul>
+<p>Do <strong>not</strong> use it when an automation (Guide 6) or a Bot (Guides 1–4) already covers the trigger — the API is the layer of last resort, and every session it opens bills like a manual one.</p>
+<h2 id="the-mental-model">The mental model<a class="hlink" href="#the-mental-model" aria-hidden="true">#</a></h2>
+<pre><code class="language-text">service user (API identity, Member role)
+        ↓
+cog_ API key  +  org id
+        ↓
+v3 REST calls  →  sessions / messages / knowledge / automations
+        ↓
+sessions run exactly like UI-started ones — same ACUs, same workspace
+</code></pre>
+<p>A service user is a non-human org member with an API key. Its sessions appear in the org like anyone else's; attribution defaults to the service user unless you impersonate a real user (Admin only).</p>
+<h2 id="step-1-provision-a-least-privilege-service-user">Step 1 — Provision a least-privilege service user<a class="hlink" href="#step-1-provision-a-least-privilege-service-user" aria-hidden="true">#</a></h2>
+<p>In <strong>Settings → Devin API → Service users</strong>:</p>
+<ol>
+<li><strong>Provision service user</strong> with a descriptive name (<code>ci-pipeline</code>, <code>monitoring-bot</code>).</li>
+<li>Pick the role — there are no per-permission checkboxes, only roles:</li>
+<li><strong>Member</strong> — create/manage sessions and most org resources (knowledge, secrets). <em>Use this for almost everything.</em></li>
+<li><strong>Admin</strong> — adds org settings, membership, and <code>ImpersonateOrgSessions</code>. Only when you must manage settings or attribute sessions to real users.</li>
+<li><strong>Expiration</strong> defaults to 30 days (7 / 90 / Never where allowed). A shorter expiration bounds how long a leaked key stays useful — prefer 30 or 90 and calendar the rotation.</li>
+</ol>
+<p>Copy the <code>cog_…</code> key immediately — it is shown once. Store it as an env var or in your secrets manager; never in the repo.</p>
+<h2 id="step-2-first-session">Step 2 — First session<a class="hlink" href="#step-2-first-session" aria-hidden="true">#</a></h2>
+<pre><code class="language-bash">export DEVIN_API_KEY=&quot;cog_your_key_here&quot;
+export DEVIN_ORG_ID=&quot;your_org_id&quot;   # top of Settings → Devin API
+
+curl -X POST &quot;https://api.devin.ai/v3/organizations/$DEVIN_ORG_ID/sessions&quot; \
+  -H &quot;Authorization: Bearer $DEVIN_API_KEY&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d '{&quot;prompt&quot;: &quot;Create a simple Python script that prints Hello World&quot;}'
+</code></pre>
+<p>The response carries <code>session_id</code> and a <code>url</code> you can open in the web app — the session is real, visible, and billable like any other.</p>
+<pre><code class="language-bash"># Steer it
+curl -X POST &quot;.../sessions/$SESSION_ID/messages&quot; \
+  -H &quot;Authorization: Bearer $DEVIN_API_KEY&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d '{&quot;message&quot;: &quot;Please also add unit tests&quot;}'
+</code></pre>
+<h2 id="step-3-poll-and-retrieve-output">Step 3 — Poll and retrieve output<a class="hlink" href="#step-3-poll-and-retrieve-output" aria-hidden="true">#</a></h2>
+<p>Poll <code>GET .../sessions/$SESSION_ID</code> until <code>status</code> reaches <code>exit</code>, <code>error</code>, or <code>suspended</code>. For produced files, list <code>GET .../sessions/$SESSION_ID/attachments</code>, then download each via the attachment endpoint — it returns a <code>307</code> to a short-lived URL:</p>
+<pre><code class="language-bash">curl -L &quot;.../organizations/$DEVIN_ORG_ID/attachments/$ATTACHMENT_ID/$ENCODED_NAME&quot; \
+  -H &quot;Authorization: Bearer $DEVIN_API_KEY&quot; -o &quot;$ATTACHMENT_NAME&quot;
+</code></pre>
+<p>The <code>url</code> field in the attachment listing is a <em>web-app</em> URL — it needs a browser sign-in, not your API key. The download endpoint is the scriptable path.</p>
+<h2 id="step-4-knowledge-and-context-as-code">Step 4 — Knowledge and context as code<a class="hlink" href="#step-4-knowledge-and-context-as-code" aria-hidden="true">#</a></h2>
+<pre><code class="language-bash">curl -X POST &quot;.../organizations/$DEVIN_ORG_ID/knowledge/notes&quot; \
+  -H &quot;Authorization: Bearer $DEVIN_API_KEY&quot; -H &quot;Content-Type: application/json&quot; \
+  -d '{&quot;name&quot;: &quot;Coding standards&quot;, &quot;trigger&quot;: &quot;When writing code&quot;,
+       &quot;body&quot;: &quot;Use TypeScript strict mode. Run lint before committing.&quot;}'
+</code></pre>
+<p>Notes support list/get/update/delete — treat them like infrastructure: version them in a repo, apply them via CI. This is how fleets keep conventions synchronized without hand-editing every org.</p>
+<h2 id="step-5-recurring-sessions-via-automations">Step 5 — Recurring sessions via automations<a class="hlink" href="#step-5-recurring-sessions-via-automations" aria-hidden="true">#</a></h2>
+<p>The API path for cron is the <strong>automations</strong> endpoint with a <code>schedule:recurring</code> trigger taking an iCalendar <code>RRULE</code> (evaluated in UTC):</p>
+<pre><code class="language-bash"># Weekdays 13:00 UTC ≈ 9 AM Eastern (DST)
+'{&quot;trigger&quot;: &quot;schedule:recurring&quot;, &quot;rrule&quot;: &quot;FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=13;BYMINUTE=0&quot;, ...}'
+</code></pre>
+<p>Requires the <code>ManageOrgAutomations</code> permission (Member does not have it — this one needs Admin or a custom enterprise role).</p>
+<h2 id="the-deprecated-surface-do-not-build-on-it">The deprecated surface — do not build on it<a class="hlink" href="#the-deprecated-surface-do-not-build-on-it" aria-hidden="true">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Endpoint</th>
+<th>Status</th>
+<th>Use instead</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>POST /playbooks</code></td>
+<td><code>410</code> on accounts created after Oct 24, 2026 with no playbooks; writes migrate to Skills</td>
+<td><a href="skills-and-plugins.html">Skills</a></td>
+</tr>
+<tr>
+<td><code>POST /schedules</code></td>
+<td><code>403</code> since Sep 24, 2026 on migrated orgs</td>
+<td><code>/automations</code> with <code>schedule:recurring</code></td>
+</tr>
+<tr>
+<td>Attachment <code>url</code> field</td>
+<td>web-app sign-in required</td>
+<td><code>GET /attachments/{id}/{name}</code> download endpoint</td>
+</tr>
+</tbody>
+</table>
+<h2 id="session-attribution">Session attribution<a class="hlink" href="#session-attribution" aria-hidden="true">#</a></h2>
+<p>API-created sessions belong to the service user — they will not appear in your personal session list. To run as a real user, pass <code>"create_as_user_id": "user_…"</code> in the create body; it needs the Admin role's <code>ImpersonateOrgSessions</code> permission. Audit trail note: impersonated sessions are still traceable to the service user that created them.</p>
+<h2 id="the-sdk-alternative">The SDK alternative<a class="hlink" href="#the-sdk-alternative" aria-hidden="true">#</a></h2>
+<p>For TypeScript, prefer the official <strong><code>@cognition-ai/sdk</code></strong> (beta): one <code>createDevin</code> session API that drives both cloud and local CLI sessions, plus a typed <code>devin.api</code> REST client — you get types and retries instead of hand-rolled fetch. Companion packages exist for Cloudflare Agents and AI SDK integrations. The REST layer in this guide is what the SDK wraps; know both.</p>
+<h2 id="verify-it">Verify it<a class="hlink" href="#verify-it" aria-hidden="true">#</a></h2>
+<ul>
+<li><label><input type="checkbox"> Service user exists with <strong>Member</strong> role and an expiration ≤90 days</label></li>
+<li><label><input type="checkbox"> <code>GET /v3/self</code> returns your service user identity</label></li>
+<li><label><input type="checkbox"> A script-created session appears in the org's session list and returns <code>status</code></label></li>
+<li><label><input type="checkbox"> A follow-up API message lands in the same session (visible in the web app)</label></li>
+<li><label><input type="checkbox"> An attachment downloads via the <code>307</code> endpoint, not the <code>url</code> field</label></li>
+<li><label><input type="checkbox"> The <code>cog_</code> key is in a secrets manager, not a repo or CI log</label></li>
+</ul>
+<h2 id="pitfalls">Pitfalls<a class="hlink" href="#pitfalls" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>Defaulting to Admin.</strong> Member covers sessions + knowledge + secrets. Admin adds org settings and impersonation — a bigger blast radius for a leaked key.</li>
+<li><strong>Ignoring expiration.</strong> The key silently dies at 30 days by default; production cron jobs that don't calendar rotation will fail on a random Tuesday.</li>
+<li><strong>Using the attachment <code>url</code>.</strong> It 401s/redirects to sign-in for API keys — only the download endpoint works headlessly.</li>
+<li><strong>Building on <code>/playbooks</code> or <code>/schedules</code>.</strong> Both are deprecated surfaces returning <code>410</code>/<code>403</code> on modern orgs.</li>
+<li><strong>Expecting sessions in your own list.</strong> They belong to the service user; use <code>create_as_user_id</code> (Admin) if a human needs to see them as theirs.</li>
+<li><strong>Treating the API as free orchestration.</strong> Every session it opens is a full Devin session on your plan — a buggy retry loop can burn a weekly quota unattended.</li>
+</ul>
+<h2 id="knowledge-check">Knowledge check<a class="hlink" href="#knowledge-check" aria-hidden="true">#</a></h2>
+<ol>
+<li>Why prefer Member over Admin for a CI service user? <em>(Member can create sessions and manage resources — Admin adds org settings and user impersonation, which widens what a leaked key can do for zero benefit in CI.)</em></li>
+<li>Your cron job worked for a month then started returning 401s. First suspect? <em>(Service-user key expiration — default is 30 days.)</em></li>
+<li>Why does downloading <code>attachment.url</code> with your API key fail? <em>(That URL requires a web-app session, not Bearer auth — the <code>GET /attachments/{id}/{name}</code> endpoint exists for scripts and redirects 307 to a signed URL.)</em></li>
+<li>When is the API the wrong tool? <em>(When a built-in trigger exists — automations and Bots already cover schedules, Slack/GitHub/Linear events, and ongoing ownership; the API is for everything else.)</em></li>
+</ol>
+<h2 id="sources">Sources<a class="hlink" href="#sources" aria-hidden="true">#</a></h2>
+<ul>
+<li><a href="https://docs.devin.ai/api-reference/getting-started/teams-quickstart">Teams quick start</a> — service users, roles, first session</li>
+<li><a href="https://docs.devin.ai/api-reference/common-flows">Common flows</a> — auth → session → attachments → knowledge → automations, with Python</li>
+<li><a href="https://docs.devin.ai/api-reference/overview">API overview</a> — session attribution and <code>create_as_user_id</code></li>
+<li><a href="https://docs.devin.ai/api-reference/v3/automations/post-organizations-automations">Automations endpoint</a> — <code>schedule:recurring</code> + RRULE semantics</li>
+<li><a href="https://docs.devin.ai/api-reference/release-notes">API release notes</a> — <code>/schedules</code> and <code>/playbooks</code> deprecation dates</li>
+<li><a href="https://docs.devin.ai/sdk">@cognition-ai/sdk</a> — official TypeScript SDK (beta) wrapping this surface</li>
+</ul>
+<h2 id="changelog">Changelog<a class="hlink" href="#changelog" aria-hidden="true">#</a></h2>
+<ul>
+<li>2026-11-30 — Initial guide from official API documentation (v3). Independent reproduction evidence pending; the curl paths are quoted verbatim from the docs.</li>
+</ul>
+<section class="related"><h3>Same stage — Stage 2 · Scale</h3><p><a href="bots-201-product-owner.html">Guide 2 — Product-owner Bot</a> · <a href="bots-202-scheduled-sentinel.html">Guide 3 — Scheduled-sentinel Bot</a> · <a href="bots-203-multi-bot-org.html">Guide 4 — Multi-Bot organization</a> · <a href="bots-204-reference-grounded-swarm.html">Guide 5 — Reference-grounded swarm</a> · <a href="migrations-at-scale.html">Guide 11 — Migrations at scale</a> · <a href="living-evals.html">Guide 15 — Living evals from production traces</a> · <a href="enterprise-playbook.html">Guide 7 — Enterprise rollout patterns</a> · <a href="dynamic-workflows.html">Guide 20 — Dynamic Workflows</a> · <a href="security-profiles-cloud-oidc.html">Guide 21 — Security Profiles &amp; Cloud OIDC</a></p></section>
+<nav class="guide-pager"><a class="pg-prev" href="security-profiles-cloud-oidc.html"><span class="pg-dir">← Previous</span><span class="pg-t">Guide 21 — Security Profiles &amp; Cloud OIDC</span></a><a class="pg-next" href="community-field-reports.html"><span class="pg-dir">Next →</span><span class="pg-t">Guide 14 — Community field reports</span></a></nav>
+</article>
+<footer><div class="wrap foot-base"><span data-i18n="foot.note">Unofficial community project — not affiliated with Cognition AI.</span><span><a href="../index.html">built-with-devin</a> · <a href="https://github.com/Till3005/build-with-devin">build-with-devin</a></span></div></footer>
+</main>
+<script src="../assets/theme.js"></script>
+<script src="../assets/i18n.js"></script>
+<script src="../assets/i18n-runtime.js"></script>
+<script src="../assets/guides.js"></script>
+</body>
+</html>

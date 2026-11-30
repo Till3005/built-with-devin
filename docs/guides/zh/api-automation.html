@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>指南 22 — 用 API 自动化 Devin — build-with-devin guides</title>
+<meta name="description" content="从代码里创建、驱动、观察 Devin 会话——开通一个最小权限的 service user、调 v3 REST API、管理组织知识、排程周期会话。">
+<link rel="canonical" href="https://till3005.github.io/built-with-devin/guides/zh/api-automation.html">
+<link rel="alternate" hreflang="en" href="https://till3005.github.io/built-with-devin/guides/api-automation.html">
+<link rel="alternate" hreflang="ja" href="https://till3005.github.io/built-with-devin/guides/ja/api-automation.html">
+<link rel="alternate" hreflang="pt" href="https://till3005.github.io/built-with-devin/guides/pt/api-automation.html">
+<link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/api-automation.html">
+<link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/api-automation.html">
+<link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "指南 22 — 用 API 自动化 Devin", "description": "从代码里创建、驱动、观察 Devin 会话——开通一个最小权限的 service user、调 v3 REST API、管理组织知识、排程周期会话。", "inLanguage": "zh", "url": "https://till3005.github.io/built-with-devin/guides/zh/api-automation.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}}</script>
+<link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/guides.css">
+
+<meta property="og:title" content="指南 22 — 用 API 自动化 Devin">
+<meta property="og:description" content="从代码里创建、驱动、观察 Devin 会话——开通一个最小权限的 service user、调 v3 REST API、管理组织知识、排程周期会话。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://till3005.github.io/built-with-devin/guides/zh/api-automation.html">
+<meta property="og:image" content="https://till3005.github.io/built-with-devin/assets/img/og-build.png?v=3">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://till3005.github.io/built-with-devin/assets/img/og-build.png?v=3">
+</head>
+<body>
+<a class="skip" href="#guide">Skip to content</a>
+<nav><div class="wrap nav-inner">
+  <div class="nav-left">
+    <a class="brand" href="../../index.html" aria-label="Built with Devin">
+      <span class="brand-text">built<strong>-with-</strong></span><img class="brand-mark" src="../../assets/brand/Devin_Primary_Logo.svg" alt="Devin" height="16"><span class="unofficial-chip">unofficial</span>
+    </a>
+  </div>
+  <div class="nav-side">
+    <div class="mode-toggle" role="tablist" aria-label="Site section">
+      <button class="mode-btn" data-mode="built" role="tab" aria-selected="false" onclick="location.href='../../index.html'">Built</button>
+      <button class="mode-btn on" data-mode="build" role="tab" aria-selected="true" onclick="location.href='../../index.html#build'">Build</button>
+      <span class="mode-pill" aria-hidden="true"></span>
+    </div>
+    <button id="theme-toggle" aria-label="Toggle theme"></button>
+    <a class="cta" href="https://github.com/Till3005/build-with-devin/blob/main/guides/zh/api-automation.md">GitHub</a>
+  </div>
+</div></nav>
+<main>
+<article class="guide wrap" id="guide">
+  <p class="guide-crumb"><a href="index.html">← 指南</a> · <a data-lang-link="en" href="../api-automation.html">English</a> · <a data-lang-link="ja" href="../ja/api-automation.html">日本語</a> · <a data-lang-link="pt" href="../pt/api-automation.html">Português</a></p>
+<div class="guide-meta"><span class="meta-chip">中级</span></div>
+<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#什么时候用">什么时候用</a></li><li class="d2"><a href="#心智模型">心智模型</a></li><li class="d2"><a href="#第-1-步-开通最小权限-service-user">第 1 步 — 开通最小权限 service user</a></li><li class="d2"><a href="#第-2-步-第一个会话">第 2 步 — 第一个会话</a></li><li class="d2"><a href="#第-3-步-轮询与取回产物">第 3 步 — 轮询与取回产物</a></li><li class="d2"><a href="#第-4-步-知识与上下文即代码">第 4 步 — 知识与上下文即代码</a></li><li class="d2"><a href="#第-5-步-用-automations-排周期会话">第 5 步 — 用 automations 排周期会话</a></li><li class="d2"><a href="#已弃用面-别在上面建东西">已弃用面——别在上面建东西</a></li><li class="d2"><a href="#会话归属">会话归属</a></li><li class="d2"><a href="#sdk-替代方案">SDK 替代方案</a></li><li class="d2"><a href="#验证">验证</a></li><li class="d2"><a href="#坑">坑</a></li><li class="d2"><a href="#知识检查">知识检查</a></li><li class="d2"><a href="#来源">来源</a></li><li class="d2"><a href="#变更记录">变更记录</a></li></ol></details>
+<h1>指南 22 — 用 API 自动化 Devin</h1>
+<p><strong>目标：</strong> 从代码里创建、驱动、观察 Devin 会话——开通一个最小权限的 service user、调 v3 REST API、管理组织知识、排程周期会话。
+<strong>级别：</strong> 中级 · <strong>时间：</strong> ~40 分钟到第一个脚本化会话
+<strong>来源：</strong> <a href="https://docs.devin.ai/api-reference/overview">API reference</a> + <a href="https://docs.devin.ai/api-reference/getting-started/teams-quickstart">Teams quick start</a> + <a href="https://docs.devin.ai/api-reference/common-flows">Common flows</a> · 官方文档核验于 2026-11-30</p>
+<blockquote>
+<p><strong>证据状态：</strong> 基于官方文档的来源支撑操作指南。下文每个 endpoint 都引自 v3 API 参考；运行成本即套餐的常规会话 ACU。</p>
+</blockquote>
+<h2 id="什么时候用">什么时候用<a class="hlink" href="#什么时候用" aria-hidden="true">#</a></h2>
+<p>调用方是<em>系统</em>而不是人时用 API：</p>
+<ul>
+<li><strong>舰队自动化</strong>——内置集成覆盖不到的事件，用调度器或队列开会话（指南 6 讲内置触发器；API 覆盖其余一切）。</li>
+<li><strong>外部编排</strong>——你自己的工具决定跑什么、何时跑、用什么 prompt，Devin 只做执行层（V2EX 那位「Devin 管三个 CLI」的反向版）。</li>
+<li><strong>资源即代码</strong>——知识、automation、密钥用脚本在组织间下发，而不是 UI 里逐个点。</li>
+<li><strong>会话分析</strong>——把会话状态、消息、附件拉进你自己的仪表盘。</li>
+</ul>
+<p>如果 automation（指南 6）或 Bot（指南 1–4）已覆盖这个触发器就<strong>别</strong>用 API——它是兜底层，而且它开的每个会话都按手动会话正常计费。</p>
+<h2 id="心智模型">心智模型<a class="hlink" href="#心智模型" aria-hidden="true">#</a></h2>
+<pre><code class="language-text">service user（API 身份，Member 角色）
+        ↓
+cog_ API key  +  org id
+        ↓
+v3 REST 调用  →  sessions / messages / knowledge / automations
+        ↓
+会话与 UI 手动开的完全一样——同样的 ACU、同样的工作区
+</code></pre>
+<p>service user 是带 API key 的非人类组织成员。它开的会话和别人一样出现在组织里；除非你以真实用户身份开（仅 Admin），否则归属默认是 service user。</p>
+<h2 id="第-1-步-开通最小权限-service-user">第 1 步 — 开通最小权限 service user<a class="hlink" href="#第-1-步-开通最小权限-service-user" aria-hidden="true">#</a></h2>
+<p><strong>Settings → Devin API → Service users</strong>：</p>
+<ol>
+<li><strong>Provision service user</strong>，起个见名知意的名字（<code>ci-pipeline</code>、<code>monitoring-bot</code>）。</li>
+<li>选角色——没有逐项权限勾选，只有角色：</li>
+<li><strong>Member</strong>——创建/管理会话和大部分组织资源（知识、密钥）。<em>几乎所有场景用它。</em></li>
+<li><strong>Admin</strong>——加组织设置、成员管理和 <code>ImpersonateOrgSessions</code>。只有必须管设置或要把会话归到真人名下时才用。</li>
+<li><strong>Expiration</strong> 默认 30 天（可选 7 / 90 / Never，视账号而定）。有效期越短，key 泄露后可被利用的窗口越小——选 30 或 90 天并在日历上记轮换。</li>
+</ol>
+<p><code>cog_…</code> key 立刻复制——只显示一次。存进环境变量或密钥管理器，永远不进 repo。</p>
+<h2 id="第-2-步-第一个会话">第 2 步 — 第一个会话<a class="hlink" href="#第-2-步-第一个会话" aria-hidden="true">#</a></h2>
+<pre><code class="language-bash">export DEVIN_API_KEY=&quot;cog_your_key_here&quot;
+export DEVIN_ORG_ID=&quot;your_org_id&quot;   # Settings → Devin API 页面顶部
+
+curl -X POST &quot;https://api.devin.ai/v3/organizations/$DEVIN_ORG_ID/sessions&quot; \
+  -H &quot;Authorization: Bearer $DEVIN_API_KEY&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d '{&quot;prompt&quot;: &quot;Create a simple Python script that prints Hello World&quot;}'
+</code></pre>
+<p>响应里带 <code>session_id</code> 和可直接在 web app 打开的 <code>url</code>——这是个真实的、可见的、正常计费的会话。</p>
+<pre><code class="language-bash"># 继续驱动它
+curl -X POST &quot;.../sessions/$SESSION_ID/messages&quot; \
+  -H &quot;Authorization: Bearer $DEVIN_API_KEY&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d '{&quot;message&quot;: &quot;Please also add unit tests&quot;}'
+</code></pre>
+<h2 id="第-3-步-轮询与取回产物">第 3 步 — 轮询与取回产物<a class="hlink" href="#第-3-步-轮询与取回产物" aria-hidden="true">#</a></h2>
+<p>轮询 <code>GET .../sessions/$SESSION_ID</code> 直到 <code>status</code> 变成 <code>exit</code>、<code>error</code> 或 <code>suspended</code>。取产出文件：先 <code>GET .../sessions/$SESSION_ID/attachments</code> 列清单，再逐个走附件下载 endpoint——它返回 <code>307</code> 跳转到短时效 URL：</p>
+<pre><code class="language-bash">curl -L &quot;.../organizations/$DEVIN_ORG_ID/attachments/$ATTACHMENT_ID/$ENCODED_NAME&quot; \
+  -H &quot;Authorization: Bearer $DEVIN_API_KEY&quot; -o &quot;$ATTACHMENT_NAME&quot;
+</code></pre>
+<p>附件列表里的 <code>url</code> 字段是 <em>web app</em> 地址——要浏览器登录态，不认 API key。下载 endpoint 才是脚本通道。</p>
+<h2 id="第-4-步-知识与上下文即代码">第 4 步 — 知识与上下文即代码<a class="hlink" href="#第-4-步-知识与上下文即代码" aria-hidden="true">#</a></h2>
+<pre><code class="language-bash">curl -X POST &quot;.../organizations/$DEVIN_ORG_ID/knowledge/notes&quot; \
+  -H &quot;Authorization: Bearer $DEVIN_API_KEY&quot; -H &quot;Content-Type: application/json&quot; \
+  -d '{&quot;name&quot;: &quot;Coding standards&quot;, &quot;trigger&quot;: &quot;When writing code&quot;,
+       &quot;body&quot;: &quot;Use TypeScript strict mode. Run lint before committing.&quot;}'
+</code></pre>
+<p>note 支持增删改查——当基础设施对待：在 repo 里版本化，用 CI 下发。舰队保持各组织规范一致就靠这个，而不是手工改每个组织。</p>
+<h2 id="第-5-步-用-automations-排周期会话">第 5 步 — 用 automations 排周期会话<a class="hlink" href="#第-5-步-用-automations-排周期会话" aria-hidden="true">#</a></h2>
+<p>API 里的 cron 走 <strong>automations</strong> endpoint，<code>schedule:recurring</code> 触发器接受 iCalendar <code>RRULE</code>（按 UTC 求值）：</p>
+<pre><code class="language-bash"># 工作日 13:00 UTC ≈ 美东夏令时 9 AM
+'{&quot;trigger&quot;: &quot;schedule:recurring&quot;, &quot;rrule&quot;: &quot;FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=13;BYMINUTE=0&quot;, ...}'
+</code></pre>
+<p>需要 <code>ManageOrgAutomations</code> 权限（Member 没有——这个要 Admin 或企业自定义角色）。</p>
+<h2 id="已弃用面-别在上面建东西">已弃用面——别在上面建东西<a class="hlink" href="#已弃用面-别在上面建东西" aria-hidden="true">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Endpoint</th>
+<th>状态</th>
+<th>改用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>POST /playbooks</code></td>
+<td>2026-10-24 后创建且无 playbook 的账号返回 <code>410</code>；写入迁移到 Skills</td>
+<td><a href="skills-and-plugins.html">Skills</a></td>
+</tr>
+<tr>
+<td><code>POST /schedules</code></td>
+<td>2026-09-24 起迁移过的组织返回 <code>403</code></td>
+<td><code>/automations</code> + <code>schedule:recurring</code></td>
+</tr>
+<tr>
+<td>附件 <code>url</code> 字段</td>
+<td>要 web app 登录态</td>
+<td><code>GET /attachments/{id}/{name}</code> 下载 endpoint</td>
+</tr>
+</tbody>
+</table>
+<h2 id="会话归属">会话归属<a class="hlink" href="#会话归属" aria-hidden="true">#</a></h2>
+<p>API 创建的会话属于 service user——不会出现在你个人的会话列表里。要以真人身份运行，在创建 body 里加 <code>"create_as_user_id": "user_…"</code>；需要 Admin 角色的 <code>ImpersonateOrgSessions</code> 权限。审计提示：代开的会话仍可追溯到创建它的 service user。</p>
+<h2 id="sdk-替代方案">SDK 替代方案<a class="hlink" href="#sdk-替代方案" aria-hidden="true">#</a></h2>
+<p>TypeScript 优先用官方 <strong><code>@cognition-ai/sdk</code></strong>（beta）：一个 <code>createDevin</code> 会话 API 同时驱动云端和本地 CLI 会话，外加类型化的 <code>devin.api</code> REST 客户端——类型和重试开箱即有，不用手写 fetch。还有 Cloudflare Agents、AI SDK 的配套包。本指南的 REST 层就是 SDK 封装的东西；两层都该懂。</p>
+<h2 id="验证">验证<a class="hlink" href="#验证" aria-hidden="true">#</a></h2>
+<ul>
+<li><label><input type="checkbox"> service user 已建，角色 <strong>Member</strong>，有效期 ≤90 天</label></li>
+<li><label><input type="checkbox"> <code>GET /v3/self</code> 返回你的 service user 身份</label></li>
+<li><label><input type="checkbox"> 脚本创建的会话出现在组织会话列表且能查到 <code>status</code></label></li>
+<li><label><input type="checkbox"> 后续 API 消息落在同一会话里（web app 可见）</label></li>
+<li><label><input type="checkbox"> 附件通过 <code>307</code> endpoint 下载成功，而不是 <code>url</code> 字段</label></li>
+<li><label><input type="checkbox"> <code>cog_</code> key 在密钥管理器里，不在 repo 或 CI 日志里</label></li>
+</ul>
+<h2 id="坑">坑<a class="hlink" href="#坑" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>默认上 Admin。</strong> Member 已覆盖会话+知识+密钥。Admin 多出组织设置和身份代开——key 泄露时爆炸半径大得多。</li>
+<li><strong>忘记有效期。</strong> key 默认 30 天静默失效；不记轮换的生产 cron 会在某个周二随机挂掉。</li>
+<li><strong>用附件 <code>url</code> 下载。</strong> API key 走那条 URL 会 401/跳登录——只有下载 endpoint 能无头工作。</li>
+<li><strong>在 <code>/playbooks</code> 或 <code>/schedules</code> 上搭东西。</strong> 两个都是弃用面，现代组织上返回 <code>410</code>/<code>403</code>。</li>
+<li><strong>期待会话进自己的列表。</strong> 会话属于 service user；要让人看到是自己的会话，用 <code>create_as_user_id</code>（Admin）。</li>
+<li><strong>把 API 当免费编排。</strong> 它开的每个会话都是套餐里的完整会话——写坏的 retry 循环会无人值守地烧光周额度。</li>
+</ul>
+<h2 id="知识检查">知识检查<a class="hlink" href="#知识检查" aria-hidden="true">#</a></h2>
+<ol>
+<li>为什么 CI 的 service user 选 Member 不选 Admin？<em>（Member 已能建会话和管资源——Admin 多出组织设置和身份代开，key 泄露时危害大得多而 CI 完全用不到。）</em></li>
+<li>cron 跑了一个月突然全 401。第一嫌疑？<em>（service user key 过期——默认就 30 天。）</em></li>
+<li>为什么拿 API key 下载 <code>attachment.url</code> 会失败？<em>（那个 URL 要 web app 会话态，不认 Bearer——脚本该走 <code>GET /attachments/{id}/{name}</code>，它 307 到签名 URL。）</em></li>
+<li>什么时候 API 是错误工具？<em>（有内置触发器可用时——automation 和 Bot 已覆盖定时、Slack/GitHub/Linear 事件和持续 ownership；API 是给其余场景的。）</em></li>
+</ol>
+<h2 id="来源">来源<a class="hlink" href="#来源" aria-hidden="true">#</a></h2>
+<ul>
+<li><a href="https://docs.devin.ai/api-reference/getting-started/teams-quickstart">Teams quick start</a> — service user、角色、第一个会话</li>
+<li><a href="https://docs.devin.ai/api-reference/common-flows">Common flows</a> — auth → session → attachments → knowledge → automations 全流程含 Python</li>
+<li><a href="https://docs.devin.ai/api-reference/overview">API overview</a> — 会话归属与 <code>create_as_user_id</code></li>
+<li><a href="https://docs.devin.ai/api-reference/v3/automations/post-organizations-automations">Automations endpoint</a> — <code>schedule:recurring</code> 与 RRULE 语义</li>
+<li><a href="https://docs.devin.ai/api-reference/release-notes">API release notes</a> — <code>/schedules</code>、<code>/playbooks</code> 弃用时间</li>
+<li><a href="https://docs.devin.ai/sdk">@cognition-ai/sdk</a> — 官方 TypeScript SDK（beta），封装以上全部</li>
+</ul>
+<h2 id="变更记录">变更记录<a class="hlink" href="#变更记录" aria-hidden="true">#</a></h2>
+<ul>
+<li>2026-11-30 — 依据官方 v3 API 文档初版。独立复现证据待补；curl 路径均逐字引自文档。</li>
+</ul>
+<section class="related"><h3>同阶段 — 二阶 · 规模化</h3><p><a href="bots-201-product-owner.html">指南 2 — 产品所有制 Bot</a> · <a href="bots-202-scheduled-sentinel.html">指南 3 — 定时哨兵 Bot</a> · <a href="bots-203-multi-bot-org.html">指南 4 — 多 Bot 组织</a> · <a href="bots-204-reference-grounded-swarm.html">指南 5 — 参考基准锚定的 swarm</a> · <a href="migrations-at-scale.html">指南 11 — 规模化迁移</a> · <a href="living-evals.html">指南 15 — 生产 trace 驱动的&quot;活&quot;评测集</a> · <a href="enterprise-playbook.html">指南 7 — 企业级铺开模式</a> · <a href="dynamic-workflows.html">指南 20 — Dynamic Workflows</a> · <a href="security-profiles-cloud-oidc.html">指南 21 — Security Profiles 与 Cloud OIDC</a></p></section>
+<nav class="guide-pager"><a class="pg-prev" href="security-profiles-cloud-oidc.html"><span class="pg-dir">← 上一篇</span><span class="pg-t">指南 21 — Security Profiles 与 Cloud OIDC</span></a><a class="pg-next" href="community-field-reports.html"><span class="pg-dir">下一篇 →</span><span class="pg-t">指南 14 — 社区实战报告</span></a></nav>
+</article>
+<footer><div class="wrap foot-base"><span data-i18n="foot.note">非官方社区项目——与 Cognition AI 无关。</span><span><a href="../../index.html">built-with-devin</a> · <a href="https://github.com/Till3005/build-with-devin">build-with-devin</a></span></div></footer>
+</main>
+<script src="../../assets/theme.js"></script>
+<script src="../../assets/i18n.js"></script>
+<script src="../../assets/i18n-runtime.js"></script>
+<script src="../../assets/guides.js"></script>
+</body>
+</html>
