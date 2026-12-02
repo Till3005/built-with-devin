@@ -47,7 +47,7 @@
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guias</a> · <a data-lang-link="en" href="../the-session-loop.html">English</a> · <a data-lang-link="ja" href="../ja/the-session-loop.html">日本語</a> · <a data-lang-link="zh" href="../zh/the-session-loop.html">中文</a></p>
 <div class="guide-meta"><span class="meta-chip">Comece aqui</span><span class="meta-chip">Atualizado 2026-12-03</span></div>
-<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#o-loop-que-a-maioria-só-roda-pela-metade">O loop que a maioria só roda pela metade</a></li><li class="d2"><a href="#entender-deepwiki-e-ask-devin-antes-de-gastar-o-primeiro-acu">Entender: DeepWiki e Ask Devin antes de gastar o primeiro ACU</a></li><li class="d2"><a href="#delegar-o-passo-que-você-já-conhece">Delegar — o passo que você já conhece</a></li><li class="d2"><a href="#escolha-a-superfície-de-delegação">Escolha a superfície de delegação</a></li><li class="d2"><a href="#revisar-um-segundo-agente-em-todo-pr">Revisar: um segundo agente em todo PR</a></li><li class="d2"><a href="#aprender-session-insights-e-o-medidor-de-acu">Aprender: Session Insights e o medidor de ACU</a></li><li class="d2"><a href="#deixe-a-próxima-sessão-mais-barata-o-loop-oficial-de-boas-práticas">Deixe a próxima sessão mais barata — o loop oficial de boas práticas</a></li><li class="d2"><a href="#exercício-prático-do-loop-uma-tarefa-quatro-artefatos">Exercício prático do loop — uma tarefa, quatro artefatos</a></li><li class="d2"><a href="#checklist-de-verificação">Checklist de verificação</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#teste-de-conhecimento">Teste de conhecimento</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
+<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#o-loop-que-a-maioria-só-roda-pela-metade">O loop que a maioria só roda pela metade</a></li><li class="d2"><a href="#entender-deepwiki-e-ask-devin-antes-de-gastar-o-primeiro-acu">Entender: DeepWiki e Ask Devin antes de gastar o primeiro ACU</a></li><li class="d2"><a href="#delegar-o-passo-que-você-já-conhece">Delegar — o passo que você já conhece</a></li><li class="d2"><a href="#escolha-a-superfície-de-delegação">Escolha a superfície de delegação</a></li><li class="d2"><a href="#revisar-um-segundo-agente-em-todo-pr">Revisar: um segundo agente em todo PR</a></li><li class="d2"><a href="#aprender-session-insights-e-o-medidor-de-acu">Aprender: Session Insights e o medidor de ACU</a></li><li class="d2"><a href="#deixe-a-próxima-sessão-mais-barata-o-loop-oficial-de-boas-práticas">Deixe a próxima sessão mais barata — o loop oficial de boas práticas</a></li><li class="d2"><a href="#controles-de-eficiência-escolha-de-modelo-e-paralelismo">Controles de eficiência — escolha de modelo e paralelismo</a></li><li class="d2"><a href="#exercício-prático-do-loop-uma-tarefa-quatro-artefatos">Exercício prático do loop — uma tarefa, quatro artefatos</a></li><li class="d2"><a href="#checklist-de-verificação">Checklist de verificação</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#teste-de-conhecimento">Teste de conhecimento</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
 <h1>Guia 19 — O loop completo da sessão: pesquisar, delegar, revisar — e quanto custa</h1>
 <p><strong>Objetivo:</strong> Rodar o loop completo do Devin de ponta a ponta — entender a codebase via índice antes de escrever o brief, delegar uma sessão com escopo, passar uma revisão independente no PR e ler o Session Insights para o próximo loop sair mais barato.
 <strong>Nível:</strong> Inicial (par do <a href="talking-to-devin.html">Guia 18</a>)
@@ -108,6 +108,35 @@
 <li>Se as sessões caírem repetidamente em L/XL, divida o trabalho em sessões menores e focadas antes de ajustar qualquer outra coisa.</li>
 </ol>
 <p>Os relatos da comunidade apontam as mesmas restrições no lado das frotas. A frota solo de Ryan Carson escalou com playbooks nomeados e uma lista P0 em papel porque o gargalo era a <em>atenção humana</em>, não a vazão dos agentes. O operador do 100 Days aprendeu o lado do custo: a configuração inicial dos Bots queimou um terço da cota semanal em dois dias. A regra combinada: antes de escalar agentes, decida onde decisões se acumulam, onde custo é revisto e qual aprendizado repetido vira Skill.</p>
+<h2 id="controles-de-eficiência-escolha-de-modelo-e-paralelismo">Controles de eficiência — escolha de modelo e paralelismo<a class="hlink" href="#controles-de-eficiência-escolha-de-modelo-e-paralelismo" aria-hidden="true">#</a></h2>
+<p>Escolha de modelo é uma decisão de custo, não um menu de preferências:</p>
+<table>
+<thead>
+<tr>
+<th>Modo</th>
+<th>Use quando</th>
+<th>Limite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adaptive</td>
+<td>Trabalho rotineiro misto em que o roteamento automático deve escolher o modelo eficiente</td>
+<td>Em CLI/Desktop pode exigir habilitação enterprise; não use quando precisa de um modelo fixo para comparação ou compliance</td>
+</tr>
+<tr>
+<td>Fusion</td>
+<td>Trabalho complexo que precisa de planejamento frontier, mas tem bastante implementação mecânica</td>
+<td>Recurso pago de CLI/Desktop; lead e sidekick cobram nas próprias tarifas; indisponível em planos legacy/credit</td>
+</tr>
+<tr>
+<td>Modelo fixo</td>
+<td>Benchmarks, fluxos regulados ou reprodução de resultado anterior</td>
+<td>Você assume explicitamente o tradeoff custo/qualidade</td>
+</tr>
+</tbody>
+</table>
+<p>Paralelismo também é decisão de design. Use sessões paralelas só quando o trabalho se divide limpo: módulos, jobs, arquivos ou serviços independentes, cada lane com verificação própria. Antes de lançar, escreva uma pequena tabela de lanes — input, sessão responsável, artifact de saída, comando de verificação, ordem de merge. Se duas lanes podem editar o mesmo arquivo ou a ordem da migração importa, serialize ou crie uma lane integradora. Os exemplos oficiais de migração combinam sessões paralelas com Skills para que todas as lanes apliquem as mesmas regras de conversão.</p>
 <h2 id="exercício-prático-do-loop-uma-tarefa-quatro-artefatos">Exercício prático do loop — uma tarefa, quatro artefatos<a class="hlink" href="#exercício-prático-do-loop-uma-tarefa-quatro-artefatos" aria-hidden="true">#</a></h2>
 <p>Execute este exercício antes de delegar trabalho maior. Escolha uma tarefa real, mas delimitada, que deveria caber numa sessão XS/S.</p>
 <table>
@@ -171,6 +200,7 @@
 <li>Próximo: <a href="talking-to-devin.html">Guia 18 — Falando com o Devin</a> se ainda não leu · <a href="playbooks-and-knowledge.html">Guia 9 — Playbooks</a> para fixar o brief melhorado</li>
 <li><a href="https://docs.devin.ai/work-with-devin/stacked-prs">Stacked PRs docs</a> — stacks GitHub bottom-up, merge atômico, limitações</li>
 <li><a href="https://docs.devin.ai/release-notes/overview">Release notes — 23 nov 2026</a> — <code>Run now</code> em automações e aviso de dependência de secret em Preflight</li>
+<li><a href="https://docs.devin.ai/cli/adaptive.md">Adaptive</a> + <a href="https://docs.devin.ai/cli/fusion.md">Fusion</a> + <a href="https://docs.devin.ai/use-cases/examples/java-upgrades.md">exemplo de upgrade Java com sessões paralelas</a> — roteamento de modelo, formato de custo lead/sidekick e desenho de lanes</li>
 </ul>
 <section class="related"><h3>Mesmo estágio — Estágio 0 · Fundamentos</h3><p><a href="talking-to-devin.html">Guia 18 — Falando com Devin: a doutrina do prompt</a> · <a href="devin-desktop.html">Guia 17 — Devin Desktop</a> · <a href="devin-cli.html">Guia 12 — Devin CLI &amp; extensibilidade</a> · <a href="bots-101-first-bot.html">Guia 1 — Seu primeiro Bot</a> · <a href="official-cookbook.html">Guia 13 — O cookbook oficial de casos de uso</a></p></section>
 <nav class="guide-pager"><a class="pg-prev" href="talking-to-devin.html"><span class="pg-dir">← Anterior</span><span class="pg-t">Guia 18 — Falando com Devin: a doutrina do prompt</span></a><a class="pg-next" href="devin-desktop.html"><span class="pg-dir">Próximo →</span><span class="pg-t">Guia 17 — Devin Desktop</span></a></nav>

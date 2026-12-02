@@ -75,6 +75,19 @@ Session Insights 不只是事后分析器；官方最佳实践的重点是让它
 社区实战报告从 fleet 侧给出了同一组约束。Ryan Carson 的一人 fleet 靠命名 playbook 和纸质 P0 列表扩展，因为瓶颈是*人的注意力*，不是 agent 吞吐量。100 Days 运营者则学到了成本侧教训：Bot 初始搭建两天就烧掉每周配额三分之一。合并成一条规则：放大 agent 规模前，先决定决策在哪里汇总、成本在哪里复盘、哪条重复经验应该升级成 Skill。
 
 
+## 效率控制——模型选择与并行化
+
+模型选择是成本控制决策，不是偏好菜单：
+
+| 模式 | 什么时候用 | 边界 |
+| --- | --- | --- |
+| Adaptive | 混合型日常任务，希望自动路由到更省的高效模型 | CLI/Desktop 里可能需要企业管理员启用；需要固定模型做对比或合规时不要使用 |
+| Fusion | 复杂任务：需要 frontier 级规划，但大量执行工作较机械 | 付费 CLI/Desktop 功能；lead 和 sidekick 按各自费率计费；legacy/credit 计划不可用 |
+| 固定模型 | benchmark、受监管流程，或复现此前结果 | 成本/质量取舍完全由你显式承担 |
+
+并行化同样是设计决策。只有工作能干净拆分时才用并行 session：模块、job、文件或服务彼此独立，并且每条 lane 有自己的验证。启动前先写一张 lane 表——输入、负责 session、输出 artifact、验证命令、合并顺序。如果两条 lane 会改同一个文件，或者迁移顺序有依赖，就串行执行，或指定一个 integrator lane。官方迁移示例把并行 session 和 Skills 配合使用，确保每条 lane 应用同一套转换规则。
+
+
 ## 实操演练——一个任务，四个产物
 
 在委托更大的工作前先跑这个演练。选一个真实但边界清晰、应该能放进 XS/S session 的任务。
@@ -118,3 +131,4 @@ Session Insights 不只是事后分析器；官方最佳实践的重点是让它
 - 下一条：[指南 18 — 和 Devin 说话](talking-to-devin.md) 如果还没读 · [指南 9 — Playbooks](playbooks-and-knowledge.md) 把改好的简报固化下来
 - [Stacked PRs docs](https://docs.devin.ai/work-with-devin/stacked-prs) — GitHub 自下而上的有序 stack、原子合并、限制
 - [Release notes — 2026-11-23](https://docs.devin.ai/release-notes/overview) — automation `Run now` 与 Preflight secret 依赖警告
+- [Adaptive](https://docs.devin.ai/cli/adaptive.md) + [Fusion](https://docs.devin.ai/cli/fusion.md) + [并行 session 的 Java 升级示例](https://docs.devin.ai/use-cases/examples/java-upgrades.md)——模型路由、lead/sidekick 成本结构和 lane 设计
