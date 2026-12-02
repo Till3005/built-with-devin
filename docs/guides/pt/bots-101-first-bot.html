@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/bots-101-first-bot.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/bots-101-first-bot.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guia 1 — Seu primeiro Bot", "description": "criar um Devin Bot que assume um resultado e aprender as seis mecânicas nas quais todos os guias seguintes se apoiam.", "inLanguage": "pt", "url": "https://till3005.github.io/built-with-devin/guides/pt/bots-101-first-bot.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-29"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guia 1 — Seu primeiro Bot", "description": "criar um Devin Bot que assume um resultado e aprender as seis mecânicas nas quais todos os guias seguintes se apoiam.", "inLanguage": "pt", "url": "https://till3005.github.io/built-with-devin/guides/pt/bots-101-first-bot.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guias</a> · <a data-lang-link="en" href="../bots-101-first-bot.html">English</a> · <a data-lang-link="ja" href="../ja/bots-101-first-bot.html">日本語</a> · <a data-lang-link="zh" href="../zh/bots-101-first-bot.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">Comece aqui</span><span class="meta-chip">Atualizado 2026-11-29</span></div>
-<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#o-que-é-um-bot">O que é um Bot</a></li><li class="d2"><a href="#passo-1-criar">Passo 1 — Criar</a></li><li class="d2"><a href="#passo-2-atribuir-o-resultado">Passo 2 — Atribuir o resultado</a></li><li class="d3"><a href="#uma-primeira-atribuição-limitada">Uma primeira atribuição limitada</a></li><li class="d2"><a href="#passo-3-trabalhar-com-ele">Passo 3 — Trabalhar com ele</a></li><li class="d2"><a href="#passo-4-direcionar-pela-memória-não-por-microgestão">Passo 4 — Direcionar pela memória, não por microgestão</a></li><li class="d2"><a href="#antes-de-compartilhar-acesso-e-uso">Antes de compartilhar — acesso e uso</a></li><li class="d2"><a href="#passo-5-colocar-onde-você-trabalha">Passo 5 — Colocar onde você trabalha</a></li><li class="d2"><a href="#passo-6-agendamentos-e-modos">Passo 6 — Agendamentos e modos</a></li><li class="d2"><a href="#ciclo-de-vida">Ciclo de vida</a></li><li class="d2"><a href="#checklist-de-verificação">Checklist de verificação</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#teste-de-conhecimento">Teste de conhecimento</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">Comece aqui</span><span class="meta-chip">Atualizado 2026-12-03</span></div>
+<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#o-que-é-um-bot">O que é um Bot</a></li><li class="d2"><a href="#passo-1-criar">Passo 1 — Criar</a></li><li class="d2"><a href="#passo-2-atribuir-o-resultado">Passo 2 — Atribuir o resultado</a></li><li class="d3"><a href="#uma-primeira-atribuição-limitada">Uma primeira atribuição limitada</a></li><li class="d2"><a href="#passo-3-trabalhar-com-ele">Passo 3 — Trabalhar com ele</a></li><li class="d2"><a href="#passo-4-direcionar-pela-memória-não-por-microgestão">Passo 4 — Direcionar pela memória, não por microgestão</a></li><li class="d2"><a href="#antes-de-compartilhar-acesso-e-uso">Antes de compartilhar — acesso e uso</a></li><li class="d2"><a href="#passo-5-colocar-onde-você-trabalha">Passo 5 — Colocar onde você trabalha</a></li><li class="d2"><a href="#passo-6-agendamentos-e-modos">Passo 6 — Agendamentos e modos</a></li><li class="d2"><a href="#ciclo-de-vida">Ciclo de vida</a></li><li class="d2"><a href="#exercício-de-governança-pré-compartilhamento-acesso-secrets-e-templates">Exercício de governança pré-compartilhamento — acesso, secrets e templates</a></li><li class="d2"><a href="#checklist-de-verificação">Checklist de verificação</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#teste-de-conhecimento">Teste de conhecimento</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
 <h1>Guia 1 — Seu primeiro Bot</h1>
 <p><strong>Objetivo:</strong> criar um Devin Bot que assume um resultado e aprender as seis mecânicas nas quais todos os guias seguintes se apoiam.
 <strong>Nível:</strong> comece aqui · <strong>Tempo:</strong> ~15 minutos
@@ -231,6 +231,42 @@ and any decision you need from me.
 </tbody>
 </table>
 <p>Apenas o criador e papéis com Manage Bots veem Archive/Delete. Em planos Enterprise, <code>Use Bots</code> / <code>Manage Bots</code> / <code>Manage Bots across the enterprise</code> são permissões separadas em papéis personalizados.</p>
+<h2 id="exercício-de-governança-pré-compartilhamento-acesso-secrets-e-templates">Exercício de governança pré-compartilhamento — acesso, secrets e templates<a class="hlink" href="#exercício-de-governança-pré-compartilhamento-acesso-secrets-e-templates" aria-hidden="true">#</a></h2>
+<p>Execute antes do primeiro colega usar o Bot e repita mensalmente em Bots de produção. O exercício produz três artefatos; se faltar um, o Bot não está pronto para compartilhar.</p>
+<table>
+<thead>
+<tr>
+<th>Artefato</th>
+<th>Ação exata</th>
+<th>Critério de aceite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revisão de acesso</td>
+<td>Abra <strong>Settings → Access</strong> e liste cada repo, sign-in, plugin, secret e grant inter-Bot</td>
+<td>Cada linha tem razão de trabalho ou é revogada; <code>use</code>, <code>configure</code> e <code>share</code> são listas humanas separadas</td>
+</tr>
+<tr>
+<td>Mapa de connections/secrets</td>
+<td>Para cada connection e secret, escreva owner, finalidade, escopo, expiração/rotação e caminho de revogação</td>
+<td>Não existe secret compartilhada “por precaução”; serviços específicos do Bot usam secrets específicas do Bot</td>
+</tr>
+<tr>
+<td>Pacote de template</td>
+<td>Ao compartilhar template, cole o prompt num editor limpo e remova nomes de clientes, URLs internas, nomes de repos que revelem tenancy, credenciais, preferências pessoais e métricas privadas</td>
+<td>Um reviewer fora do time pode ler o template sem aprender nada confidencial</td>
+</tr>
+</tbody>
+</table>
+<p>As regras de governança de templates são estritas porque links públicos embutem o template assinado inteiro na URL:</p>
+<ol>
+<li>Prefira a Template library da organização quando o método for interno.</li>
+<li>Use link público apenas quando o prompt puder ser publicado para sempre; ele não pode ser editado nem revogado.</li>
+<li>Trate o template como snapshot. Registre source Bot e data nas notas operacionais; melhorias no Bot de origem não se propagam.</li>
+<li>Teste criando um Bot descartável a partir do template e pergunte o que ele possui, qual acesso falta e o que ele não deve fazer.</li>
+<li>Apague o Bot descartável depois do teste; nunca teste template contra credenciais de produção.</li>
+</ol>
 <h2 id="checklist-de-verificação">Checklist de verificação<a class="hlink" href="#checklist-de-verificação" aria-hidden="true">#</a></h2>
 <ul>
 <li><label><input type="checkbox"> Bot criado e nomeado; prompt de resultado enviado no chat</label></li>

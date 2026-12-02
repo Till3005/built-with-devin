@@ -128,6 +128,25 @@ Two things the launch posts skip that the docs spell out:
 
 Only the creator and roles with Manage Bots see Archive/Delete. On Enterprise plans, `Use Bots` / `Manage Bots` / `Manage Bots across the enterprise` are separate permissions in custom roles.
 
+## Pre-share governance drill — access, secrets, and templates
+
+Run this before the first teammate uses the Bot, and repeat monthly for production Bots. The drill produces three artifacts; if one is missing, the Bot is not ready to share.
+
+| Artifact | Exact action | Acceptance check |
+| --- | --- | --- |
+| Access review | Open **Settings → Access** and list every repo, sign-in, plugin, secret, and inter-Bot grant | Every row has a job reason or is revoked; `use`, `configure`, and `share` are separate human lists |
+| Connection/secret map | For each connection and secret, write owner, purpose, scope, expiry/rotation path, and revoke path | No shared secret exists “because the Bot might need it”; Bot-specific services use Bot-specific secrets |
+| Template package | If sharing a template, paste the prompt into a clean editor and remove customer names, internal URLs, repo names that reveal tenancy, credentials, personal preferences, and private metrics | A reviewer outside the team can read the template without learning anything confidential |
+
+Template governance rules are strict because public template links embed the whole signed template in the URL:
+
+1. Prefer the organization Template library when the method is internal.
+2. Use a public link only when the prompt is safe to publish forever; it cannot be edited or revoked.
+3. Treat the template as a snapshot. Record its source Bot and date in your ops notes; improvements to the source Bot do not propagate.
+4. Test by creating one throwaway Bot from the template and asking it what it owns, what access is missing, and what it should not do.
+5. Delete the throwaway Bot after the test; never test a template against production credentials.
+
+
 ## Verify it
 
 - [ ] Bot created and named; outcome prompt sent in chat

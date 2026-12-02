@@ -128,6 +128,25 @@ Bot 标记事项时打开 **Needs you**（聊天顶部）：
 
 只有创建者和带 Manage Bots 权限的角色能看到 Archive/Delete。企业版里 `Use Bots` / `Manage Bots` / `Manage Bots across the enterprise` 是自定义角色里的独立权限。
 
+## 共享前治理演练——权限、secrets 与模板
+
+在第一个队友使用 Bot 前执行一次；生产 Bot 每月重复。演练必须产出三个 artifact，缺一个就不能共享。
+
+| 产物 | 具体动作 | 验收标准 |
+| --- | --- | --- |
+| 权限审查 | 打开 **Settings → Access**，列出所有 repo、sign-in、plugin、secret 和 inter-Bot grant | 每行都有工作理由，否则撤销；`use`、`configure`、`share` 是三份独立人员名单 |
+| connection/secret 地图 | 为每个 connection 和 secret 写下 owner、用途、范围、过期/轮换路径、撤销路径 | 不存在“以防万一”的共享 secret；Bot 专属服务使用 Bot-specific secrets |
+| 模板包 | 如果共享模板，把 prompt 粘到干净编辑器，删除客户名、内部 URL、会暴露租户信息的 repo 名、凭证、个人偏好和私有指标 | 团队外 reviewer 读完模板不会学到任何机密 |
+
+模板治理规则必须严格，因为公开模板链接会把完整签名模板嵌入 URL：
+
+1. 内部方法优先使用组织 Template library。
+2. 只有 prompt 可以永久公开时才用公开链接；它不能编辑也不能撤销。
+3. 把模板当作快照。在运维记录里写下 source Bot 和日期；源 Bot 后续改进不会自动传播。
+4. 测试方法：用模板创建一个一次性 Bot，问它拥有什么、缺什么权限、不应该做什么。
+5. 测试后删除一次性 Bot；绝不要用生产凭证测试模板。
+
+
 ## Verify it
 
 - [ ] Bot 已创建并命名；outcome prompt 已在聊天里发出

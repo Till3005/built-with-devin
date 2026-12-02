@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/bots-101-first-bot.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/bots-101-first-bot.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "ガイド 1 — 初めての Bot", "description": "成果（アウトカム）を所有する Devin Bot を作成し、以降のすべてのガイドの基礎となる 6 つの機構を学ぶ。", "inLanguage": "ja", "url": "https://till3005.github.io/built-with-devin/guides/ja/bots-101-first-bot.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-29"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "ガイド 1 — 初めての Bot", "description": "成果（アウトカム）を所有する Devin Bot を作成し、以降のすべてのガイドの基礎となる 6 つの機構を学ぶ。", "inLanguage": "ja", "url": "https://till3005.github.io/built-with-devin/guides/ja/bots-101-first-bot.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← ガイド</a> · <a data-lang-link="en" href="../bots-101-first-bot.html">English</a> · <a data-lang-link="pt" href="../pt/bots-101-first-bot.html">Português</a> · <a data-lang-link="zh" href="../zh/bots-101-first-bot.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">ここから</span><span class="meta-chip">更新 2026-11-29</span></div>
-<details class="toc" open><summary>このページの目次</summary><ol><li class="d2"><a href="#bot-とは">Bot とは</a></li><li class="d2"><a href="#ステップ-1-作成する">ステップ 1 — 作成する</a></li><li class="d2"><a href="#ステップ-2-成果を割り当てる">ステップ 2 — 成果を割り当てる</a></li><li class="d3"><a href="#限定された最初の任務">限定された最初の任務</a></li><li class="d2"><a href="#ステップ-3-一緒に働く">ステップ 3 — 一緒に働く</a></li><li class="d2"><a href="#ステップ-4-マイクロ管理ではなくメモリで操る">ステップ 4 — マイクロ管理ではなくメモリで操る</a></li><li class="d2"><a href="#共有する前に-アクセスと使用量">共有する前に——アクセスと使用量</a></li><li class="d2"><a href="#ステップ-5-働く場所に置く">ステップ 5 — 働く場所に置く</a></li><li class="d2"><a href="#ステップ-6-スケジュールとモード">ステップ 6 — スケジュールとモード</a></li><li class="d2"><a href="#ライフサイクル">ライフサイクル</a></li><li class="d2"><a href="#検証チェックリスト">検証チェックリスト</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#理解度チェック">理解度チェック</a></li><li class="d2"><a href="#出典">出典</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">ここから</span><span class="meta-chip">更新 2026-12-03</span></div>
+<details class="toc" open><summary>このページの目次</summary><ol><li class="d2"><a href="#bot-とは">Bot とは</a></li><li class="d2"><a href="#ステップ-1-作成する">ステップ 1 — 作成する</a></li><li class="d2"><a href="#ステップ-2-成果を割り当てる">ステップ 2 — 成果を割り当てる</a></li><li class="d3"><a href="#限定された最初の任務">限定された最初の任務</a></li><li class="d2"><a href="#ステップ-3-一緒に働く">ステップ 3 — 一緒に働く</a></li><li class="d2"><a href="#ステップ-4-マイクロ管理ではなくメモリで操る">ステップ 4 — マイクロ管理ではなくメモリで操る</a></li><li class="d2"><a href="#共有する前に-アクセスと使用量">共有する前に——アクセスと使用量</a></li><li class="d2"><a href="#ステップ-5-働く場所に置く">ステップ 5 — 働く場所に置く</a></li><li class="d2"><a href="#ステップ-6-スケジュールとモード">ステップ 6 — スケジュールとモード</a></li><li class="d2"><a href="#ライフサイクル">ライフサイクル</a></li><li class="d2"><a href="#共有前ガバナンス演習-アクセス-secrets-テンプレート">共有前ガバナンス演習——アクセス、secrets、テンプレート</a></li><li class="d2"><a href="#検証チェックリスト">検証チェックリスト</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#理解度チェック">理解度チェック</a></li><li class="d2"><a href="#出典">出典</a></li></ol></details>
 <h1>ガイド 1 — 初めての Bot</h1>
 <p><strong>目標：</strong> 成果（アウトカム）を所有する Devin Bot を作成し、以降のすべてのガイドの基礎となる 6 つの機構を学ぶ。
 <strong>レベル：</strong> ここから始める · <strong>所要時間：</strong> 約15分
@@ -231,6 +231,42 @@ and any decision you need from me.
 </tbody>
 </table>
 <p>Archive/Delete を見られるのは作成者と Manage Bots 権限を持つロールのみ。Enterprise プランでは <code>Use Bots</code> / <code>Manage Bots</code> / <code>Manage Bots across the enterprise</code> がカスタムロール内の独立した権限。</p>
+<h2 id="共有前ガバナンス演習-アクセス-secrets-テンプレート">共有前ガバナンス演習——アクセス、secrets、テンプレート<a class="hlink" href="#共有前ガバナンス演習-アクセス-secrets-テンプレート" aria-hidden="true">#</a></h2>
+<p>最初の teammate が Bot を使う前に実行し、production Bot では毎月繰り返します。この演習では 3 つの artifact を作ります。1 つでも欠けていれば共有準備は未完了です。</p>
+<table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>実行すること</th>
+<th>合格条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>アクセスレビュー</td>
+<td><strong>Settings → Access</strong> を開き、すべての repo、sign-in、plugin、secret、inter-Bot grant を一覧化する</td>
+<td>各行に職務上の理由があるか、なければ撤销済み。<code>use</code>、<code>configure</code>、<code>share</code> は別々の人員リスト</td>
+</tr>
+<tr>
+<td>connection/secret マップ</td>
+<td>各 connection/secret について owner、目的、scope、expiry/rotation path、revoke path を書く</td>
+<td>「必要になるかもしれない」共有 secret がない。Bot 専用サービスは Bot-specific secrets を使う</td>
+</tr>
+<tr>
+<td>テンプレートパッケージ</td>
+<td>テンプレートを共有する場合、prompt をクリーンな editor に貼り、顧客名、内部 URL、tenant が分かる repo 名、credential、個人設定、private metric を削除する</td>
+<td>チーム外 reviewer が読んでも機密情報を学ばない</td>
+</tr>
+</tbody>
+</table>
+<p>公開テンプレートリンクは URL に署名済みテンプレート全体を埋め込むため、治理ルールは厳格です。</p>
+<ol>
+<li>内部手法は組織の Template library を優先する。</li>
+<li>prompt を永続的に公開してよい場合だけ public link を使う。編集も撤销もできません。</li>
+<li>テンプレートは snapshot として扱う。運用メモに source Bot と日付を記録する。source Bot の改善は伝播しません。</li>
+<li>テストでは、テンプレートから使い捨て Bot を 1 つ作り、何を所有し、どの access が不足し、何をしてはいけないかを尋ねます。</li>
+<li>テスト後に使い捨て Bot を削除します。 production credential でテンプレートを試さないでください。</li>
+</ol>
 <h2 id="検証チェックリスト">検証チェックリスト<a class="hlink" href="#検証チェックリスト" aria-hidden="true">#</a></h2>
 <ul>
 <li><label><input type="checkbox"> Bot を作成・命名し、チャットで成果プロンプトを送信した</label></li>

@@ -128,6 +128,25 @@ Bot が何かを報告したら **Needs you**（チャット上部）を開く�
 
 Archive/Delete を見られるのは作成者と Manage Bots 権限を持つロールのみ。Enterprise プランでは `Use Bots` / `Manage Bots` / `Manage Bots across the enterprise` がカスタムロール内の独立した権限。
 
+## 共有前ガバナンス演習——アクセス、secrets、テンプレート
+
+最初の teammate が Bot を使う前に実行し、production Bot では毎月繰り返します。この演習では 3 つの artifact を作ります。1 つでも欠けていれば共有準備は未完了です。
+
+| Artifact | 実行すること | 合格条件 |
+| --- | --- | --- |
+| アクセスレビュー | **Settings → Access** を開き、すべての repo、sign-in、plugin、secret、inter-Bot grant を一覧化する | 各行に職務上の理由があるか、なければ撤销済み。`use`、`configure`、`share` は別々の人員リスト |
+| connection/secret マップ | 各 connection/secret について owner、目的、scope、expiry/rotation path、revoke path を書く | 「必要になるかもしれない」共有 secret がない。Bot 専用サービスは Bot-specific secrets を使う |
+| テンプレートパッケージ | テンプレートを共有する場合、prompt をクリーンな editor に貼り、顧客名、内部 URL、tenant が分かる repo 名、credential、個人設定、private metric を削除する | チーム外 reviewer が読んでも機密情報を学ばない |
+
+公開テンプレートリンクは URL に署名済みテンプレート全体を埋め込むため、治理ルールは厳格です。
+
+1. 内部手法は組織の Template library を優先する。
+2. prompt を永続的に公開してよい場合だけ public link を使う。編集も撤销もできません。
+3. テンプレートは snapshot として扱う。運用メモに source Bot と日付を記録する。source Bot の改善は伝播しません。
+4. テストでは、テンプレートから使い捨て Bot を 1 つ作り、何を所有し、どの access が不足し、何をしてはいけないかを尋ねます。
+5. テスト後に使い捨て Bot を削除します。 production credential でテンプレートを試さないでください。
+
+
 ## 検証チェックリスト
 
 - [ ] Bot を作成・命名し、チャットで成果プロンプトを送信した

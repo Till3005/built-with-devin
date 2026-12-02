@@ -108,9 +108,9 @@
         "guides/bots-101-first-bot.md",
         "guides/bot-outcome-prompts.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P1",
-      "notes": "Mechanics are present, but template governance and public-link risk need a sharper operational checklist."
+      "notes": "Guide 1 now includes template governance, public-link risk rules, sanitation requirements, and a throwaway-Bot test procedure."
     },
     {
       "id": "bot-access-security",
@@ -122,9 +122,9 @@
         "guides/bots-101-first-bot.md",
         "guides/bots-203-multi-bot-org.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P0",
-      "notes": "Access levels, grant revocation, PR provenance, and fleet provisioning matrix are now covered in Guide 4; a dedicated admin review exercise remains useful."
+      "notes": "Guides 1 and 4 now provide access review artifacts, separated use/configure/share roles, grant revocation, and production review cadence."
     },
     {
       "id": "bot-connections-secrets",
@@ -137,9 +137,9 @@
       "guides": [
         "guides/bots-101-first-bot.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P1",
-      "notes": "Guide 4 now includes a least-privilege provisioning matrix for connections, secrets, grants, and review cadence."
+      "notes": "Guides 1 and 4 now provide least-privilege connection/secret mapping, ownership, scope, rotation, revocation, and review artifacts."
     },
     {
       "id": "automations-events",

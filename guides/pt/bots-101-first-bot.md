@@ -128,6 +128,25 @@ Duas coisas que os posts de lançamento pulam e a documentação explicita:
 
 Apenas o criador e papéis com Manage Bots veem Archive/Delete. Em planos Enterprise, `Use Bots` / `Manage Bots` / `Manage Bots across the enterprise` são permissões separadas em papéis personalizados.
 
+## Exercício de governança pré-compartilhamento — acesso, secrets e templates
+
+Execute antes do primeiro colega usar o Bot e repita mensalmente em Bots de produção. O exercício produz três artefatos; se faltar um, o Bot não está pronto para compartilhar.
+
+| Artefato | Ação exata | Critério de aceite |
+| --- | --- | --- |
+| Revisão de acesso | Abra **Settings → Access** e liste cada repo, sign-in, plugin, secret e grant inter-Bot | Cada linha tem razão de trabalho ou é revogada; `use`, `configure` e `share` são listas humanas separadas |
+| Mapa de connections/secrets | Para cada connection e secret, escreva owner, finalidade, escopo, expiração/rotação e caminho de revogação | Não existe secret compartilhada “por precaução”; serviços específicos do Bot usam secrets específicas do Bot |
+| Pacote de template | Ao compartilhar template, cole o prompt num editor limpo e remova nomes de clientes, URLs internas, nomes de repos que revelem tenancy, credenciais, preferências pessoais e métricas privadas | Um reviewer fora do time pode ler o template sem aprender nada confidencial |
+
+As regras de governança de templates são estritas porque links públicos embutem o template assinado inteiro na URL:
+
+1. Prefira a Template library da organização quando o método for interno.
+2. Use link público apenas quando o prompt puder ser publicado para sempre; ele não pode ser editado nem revogado.
+3. Trate o template como snapshot. Registre source Bot e data nas notas operacionais; melhorias no Bot de origem não se propagam.
+4. Teste criando um Bot descartável a partir do template e pergunte o que ele possui, qual acesso falta e o que ele não deve fazer.
+5. Apague o Bot descartável depois do teste; nunca teste template contra credenciais de produção.
+
+
 ## Checklist de verificação
 
 - [ ] Bot criado e nomeado; prompt de resultado enviado no chat
