@@ -24,9 +24,12 @@ OUT = ROOT / "docs" / "guides"
 SITE = "https://till3005.github.io/built-with-devin"
 
 try:
-    LEGACY_DATES = json.loads((ROOT / "ops/curriculum/legacy-source-dates.json").read_text(encoding="utf-8")).get("dates", {})
+    LEGACY_SOURCE = json.loads((ROOT / "ops/curriculum/legacy-source-dates.json").read_text(encoding="utf-8"))
+    LEGACY_DATES = LEGACY_SOURCE.get("dates", {})
+    MIGRATION_DATE = LEGACY_SOURCE.get("migration_committed_on", "")
 except Exception:
     LEGACY_DATES = {}
+    MIGRATION_DATE = ""
 
 PAGE = """<!DOCTYPE html>
 <html lang="{lang}">
@@ -177,8 +180,11 @@ def last_updated(md_path: Path) -> str:
         out = subprocess.run(
             ["git", "-C", str(SRC.parent), "log", "-1", "--format=%cs", "--", rel],
             capture_output=True, text=True, timeout=10)
-        dates = [d for d in (out.stdout.strip(), LEGACY_DATES.get(rel, "")) if d]
-        return max(dates) if dates else ""
+        git_date = out.stdout.strip()
+        legacy_date = LEGACY_DATES.get(rel, "")
+        if legacy_date and (not git_date or git_date <= MIGRATION_DATE):
+            return legacy_date
+        return git_date or legacy_date
     except Exception:
         return LEGACY_DATES.get(md_path.relative_to(SRC.parent).as_posix(), "")
 
