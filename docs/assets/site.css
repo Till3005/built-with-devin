@@ -63,7 +63,7 @@ body>nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--bg)}
 @media(max-width:1175px){.navlinks{display:none}}
 main{padding-top:52px}
 [id]{scroll-margin-top:96px}
-@media(max-width:900px){[id]{scroll-margin-top:136px}}
+@media(max-width:998px){[id]{scroll-margin-top:156px}}
 
 /* hero — devin.ai: pt-140, max-w-568 column, h2-scale h1, 16px secondary lede, pill CTAs */
 .hero{padding:100px 0 60px}
@@ -199,8 +199,8 @@ footer{border-top:1px solid var(--line);margin-top:48px}
 .lang-sel{display:none;font:500 12px var(--mono);padding:6px 10px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--fg);margin-right:10px}
 @media(max-width:1175px){.lang-switch{display:none}.lang-sel{display:inline-block}.nav-side .cta{display:none}}
 
-/* mobile nav — two rows: full brand on top, controls below */
-@media(max-width:640px){
+/* compact nav — two rows: full brand on top, controls below */
+@media(max-width:998px){
 .nav-inner{flex-wrap:wrap;row-gap:8px;padding:10px 24px}
 nav .brand-text{font-size:13px}
 nav .brand-mark{height:15px}
@@ -232,7 +232,7 @@ main{padding-top:56px}
 }
 @media(max-width:640px){table{display:block;overflow-x:auto}}
 
-/* mobile section strip — replaces hidden .navlinks under 900px */
+/* compact section strip — replaces hidden .navlinks */
 .nav-strip{display:none}
 @media(max-width:1175px){
 .nav-strip{display:flex;gap:22px;overflow-x:auto;padding:0 24px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
