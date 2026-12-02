@@ -104,7 +104,7 @@ h1{font:500 clamp(2.25rem,4.233vw,4rem)/1 var(--sans);letter-spacing:-.03em;max-
 }
 @media(max-width:640px){
 .hero-media{min-height:0}
-.evidence-card{position:relative;inset:auto;width:100%;margin-top:10px;animation:none}
+.evidence-card{display:block;position:relative;inset:auto;width:100%;margin-top:10px;animation:none}
 }
 @media(prefers-reduced-motion:reduce){.evidence-card{animation:none}}
 
@@ -198,7 +198,7 @@ footer{border-top:1px solid var(--line);margin-top:48px}
 @media(max-width:860px){.lang-switch{display:none}.lang-sel{display:inline-block}}
 
 /* mobile nav — two rows: full brand on top, controls below */
-@media(max-width:640px){
+@media(max-width:860px){
 .nav-inner{flex-wrap:wrap;row-gap:8px;padding:10px 24px}
 nav .brand-text{font-size:13px}
 nav .brand-mark{height:15px}

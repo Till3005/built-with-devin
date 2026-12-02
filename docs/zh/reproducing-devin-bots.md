@@ -1,5 +1,6 @@
 ---
 layout: default
+lang: zh-CN
 title: 复现 Devin Bots — 实战指南 — Built with Devin
 ---
 

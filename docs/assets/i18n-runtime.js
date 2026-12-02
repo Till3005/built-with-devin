@@ -49,6 +49,10 @@
     // point guide links at the localized mirror (guides/<lang>/...)
     document.querySelectorAll('a[href^="guides/"]').forEach(a=>{
       const h=a.getAttribute('href');
+      if(h==='guides/' || h==='guides/index.html' || /^guides\/(?:en|zh|ja|pt)\/(?:index\.html)?$/.test(h)){
+        a.setAttribute('href', lang==='en' ? 'guides/' : `guides/${lang}/`);
+        return;
+      }
       const m=h.match(/^guides\/(?:(?:en|zh|ja|pt)\/)?(.+\.html)$/);
       if(!m) return;
       a.setAttribute('href', lang==='en' ? `guides/${m[1]}` : `guides/${lang}/${m[1]}`);

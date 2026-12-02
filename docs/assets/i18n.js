@@ -95,7 +95,7 @@ ja: {
 'p3.d':'Devin Voice がレビューをスクレイプし、場所別グルメのパレートフロンティアを描画。',
 'p4.d':'赤ちゃん写真 → ゲームスプライト、Mac VM で TestFlight まで出荷。',
 'th.co':'企業','th.dep':'導入内容','th.res':'報告された結果',
-'e1.d':'数百万行規模の ETL 移行プログラム','e2.d':'Devin が主要執筆者','e3.d':'コアリポジトリの Devin','e4.d':'HIPAA 制約のフリート','e5.d':'技術的負債の返済','e6.d':'インシデント対応','e7.d':'ROI 測定済み導入','e9.d':'Devin フリートが PowerPoint インポートとテンプレート工場を再建','e10.d':'Access/VBA → クラウドネイティブ TMS（Cognizant 納品）','e11.d':'Devin Oncall インシデントトリアージ',
+'e1.d':'数百万行規模の ETL 移行プログラム','e2.d':'Devin が主要執筆者','e3.d':'高活発リポジトリ群の Devin','e4.d':'HIPAA 制約のフリート','e5.d':'技術的負債の返済','e6.d':'インシデント対応','e7.d':'ROI 測定済み導入','e9.d':'Devin フリートが PowerPoint インポートとテンプレート工場を再建','e10.d':'Access/VBA → クラウドネイティブ TMS（Cognizant 納品）','e11.d':'Devin Oncall インシデントトリアージ',
 'econ.link':'→ 経済学台帳——公開済みの全コスト/リターン数値、フィルタ可能',
 't1.d':'Devin Desktop 用ローカルモデル選択器——ACP 経由のローカル重み、推論強度制御。アンバサダー Mark Fenner 作。',
 't2.d':'エージェント版「Dynamic Island」——Devin Desktop + CLI セッション、承認、クォータを一目で。',
