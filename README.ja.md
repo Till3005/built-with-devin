@@ -173,27 +173,27 @@ flowchart LR
 | [Wayfair](https://devin.ai/customers/wayfair) | 組織全体のクラウドエージェント | 1,600 人以上のエンジニアが全投入 |
 | [The Access Group](https://devin.ai/customers/access-group) | 250 製品・2,000 人超のエンジニアに Devin | エンジニアリング成果 5 倍 |
 | [EBANX](https://devin.ai/customers/ebanx) | 主要著者としての Devin | **マージ PR の 92% が Devin 作** |
-| [Gumroad](https://devin.ai/customers/gumroad) | コアリポジトリの Devin | Devin はリポジトリの**第 1 位コントリビューター**：1,500 以上のマージ PR |
+| [Gumroad](https://devin.ai/customers/gumroad) | 高活発リポジトリ群の Devin | **最も活発な 7 リポジトリ中 5 で第 1 位コントリビューター**。1,583 PR マージ、約 10 件/日、マージ率 85% |
 | [Finch](https://devin.ai/customers/finch) | Slack→Linear 受付 → ログ/トレース調査 → ブラウザ検証 → 当日 PR | **3,000 PR マージ、約 20 エンジニア月節約**；導入前は 1 日 20 件の依頼に 3–4 件しか対応できず——「最大の解放は並列化能力」|
-| [Comarch](https://devin.ai/customers/comarch) | 20 年物・1,000 万行 ERP の再構築 | 全システム近代化が進行中 |
-| [AngelList](https://devin.ai/customers/angellist) | インシデントトリアージ + データ移行 | Devin Oncall がインシデントの **70%** を初回で原因特定——自前の Claude SDK エージェント「Sky」は **20%**。週約 20 件、50% をエンドツーエンドで処理（[Oncall 事例](https://devin.ai/customers/angellist-oncall)）。Redshift→Snowflake が 5.2 倍速 |
+| [Comarch](https://devin.ai/customers/comarch) | 20 年物・1,000 万行 ERP の再構築 | 近代化期間が 5 年から 18 か月へ（**3.3 倍速**）。マージ PR **2.8 倍**、epic サイクル 80.5→13.5 日、テストカバレッジ 60%→100% |
+| [AngelList](https://devin.ai/customers/angellist) | インシデントトリアージ + データ移行 | Devin Oncall は **70% のインシデント**を初回で root-cause（自研 agent は **20%**）。週約 20 件、直近週では **50% を end-to-end 処理**（[Oncall 事例](https://devin.ai/customers/angellist-oncall)）。Redshift→Snowflake は 5.2 倍速 |
 | [Modal](https://devin.ai/customers/modal) | インシデント対応 | 80% のインシデントがエンジニアがスレッドを開く前に調査済み |
-| [Reducto](https://devin.ai/customers/reducto) | Devin Oncall が一次対応 | エンジニアがページされることはほぼない |
+| [Reducto](https://devin.ai/customers/reducto) | Devin Oncall が一次対応 | エンジニアの週次ページは **3–5 件からほぼ 0**へ。あるインシデントは本番アラートより **10–15 分早く**検出 |
 | [Eight Sleep](https://devin.ai/customers/eight-sleep) | 非エンジニア含む全社的な Devin | **出荷量 8 倍**；サポートマネージャーが 1 時間未満で E2E パイプライン+ダッシュボードを構築；利益予測モデルは約 1 週間の反復で月次バックテスト誤差 10% 以内 |
 | [Exa](https://devin.ai/customers/exa) | エンドツーエンド出荷；リポジトリは完全にクラウドでブート可能 | エンジニアがローカルにコードを引かず本番へ；複数週のセッションがテストシステム契約を **~30–40 PR** に展開；新しいエンジニアはローカル環境を一度も構築していない |
 | [RV Tech](https://devin.ai/customers/rvtech) | Rivian × VW JV、ソフトウェア定義車両 | **テスト生成 10 倍**（モジュール化 Playbook で日産 1–2 → 10–15 件）；スケジュール式故障トリアージが月約 4,000 チケットで **2,000–4,000 エンジニア時間**を回収；並列エージェントが 52 チケットを **15 分未満**で分類（[HIL/SIL 導入の教訓](https://cognition.com/blog/how-to-automate-failure-triages-and-10x-test-generation-what-weve-learned-deploying-ai-across-hilsil-workflows)、ベンダー公表値）|
 | [Melius](https://devin.ai/customers/melius) | クラウドセッションが主インターフェース；朝の automation が 7 日以上停滞の PR を掃除・テスト修正・人にメンション | **1 日 ~100 PR**；8 人のチームが「100 人規模として機能」|
 | [Hamming](https://devin.ai/customers/hamming) | 「Devinable」タスクフレームワーク——有界+明確な仕様+客観評価；エージェント向けにコードベース最適化（OOP より関数型、eval 駆動） | **総コード量の 25%**、人間エンジニア 2 人と並ぶトップ貢献者 |
 | [Airbyte](https://devin.ai/customers/airbyte) | コネクタ保守 | 700 以上のコネクタを稼働維持 |
-| [Litera](https://devin.ai/customers/litera) | QE Evolution——専門 Devin エージェントを各スクラムチームに埋め込み；「AI コンポーザー」役職 | **リグレッションサイクル 90% 削減**；ILTACON 前 3 週間で 5 製品出荷；30 日で 90+ アクティブエンジニア；~250 人が「1,000 人の速度」|
-| [Ramp](https://devin.ai/customers/ramp) | 技術的負債の解消 | **週 80 PR マージ、10,000 時間超のエンジニア工数削減**。Devin に精通した小チームが運用 |
+| [Litera](https://devin.ai/customers/litera) | QE Evolution——専門 Devin エージェントを各スクラムチームに埋め込み；「AI コンポーザー」役職 | **リグレッションサイクル 93% 高速化**。3 週間で 5 つの主要製品、30 日で 90+ アクティブエンジニア、~250 人が「1,000 人の速度」|
+| [Ramp](https://devin.ai/customers/ramp) | 技術的負債の解消 | **週 80 件のマージ PR、月 10,000+ エンジニア時間を節約**。少数の Devin 熟練チームが運用 |
 | [Linktree](https://devin.ai/customers/linktree) | 機能 + 顧客バグパイプライン | 先月 ~300 PR 執筆 / ~100 マージ。チームの反射は「Devin でやれるか？」に |
 | [Bilt](https://devin.ai/customers/bilt) | 組織全体への展開 | 2 月以降 800 以上のマージ PR、週平均 ~117；リリース後**Devin Bots が 1 週間で ~1,600 PR をマージ**——VP Engineering Will Laughlin（[Bots の声](https://devin.ai/bots)）|
 | [Rohlik Group](https://devin.ai/customers/rohlikgroup) | エージェント駆動の食料品オペレーション | エンジニアリングスループット 2 倍。倉庫ロボットを含む自動化展開 4 倍速。50 以上の MCP 統合 |
 | [Crosby](https://devin.ai/customers/crosby) | AI ネイティブ法律事務所；automation が Slack バグ報告+Sentry アラート毎にセッション起動；弁護士のレビュー FB を Devin が分類 | 毎日 20–40 件を各 ~5 分で初動調査；**Sentry アラートノイズ −50%**；法務要員 ~5 倍化でもオンコールは 1 人のまま |
 | [Endava](https://devin.ai/customers/endava) | 企業全体への提供 | 2,000 人以上の従業員が provision 済み。**月間アクティブユーザー 1,000+、4 か月で 4.3 倍**。PR マージ率 78% |
-| [Tavrn](https://devin.ai/customers/tavrn) | HIPAA テナント内（SSO/スコープ権限/監査ログ）で Slack からフリート派遣——eng/ops/CS/sales 横断；日次 automation が品質判定落ちを再調査 | 8 人が 50 人分；**6 週間で 1,800+ PR**（決定済み ~80% マージ）；**先月マージコードの 93% が Devin 発**；アラート→調査中央値 **35 秒** |
-| [Itaú](https://devin.ai/customers/itau) | ブラジル最大銀行で SDLC 全体に展開 | 59 サービスの .NET→Java 移行が**6 倍速・1/5 コスト**、800 オブジェクトの SQL Server 移行 **5 倍速**、SonarQube/Fortify/Veracode 指摘の ~70% を自動修正、**30 万以上のリポジトリ**のドキュメントを継続更新、テストカバレッジ ~50%→~90+%、約 1,000 人のウェイトリスト形成後に **17,000 人技術組織の 75%** が利用 |
+| [Tavrn](https://devin.ai/customers/tavrn) | HIPAA テナント内（SSO/スコープ権限/監査ログ）で Slack からフリート派遣——eng/ops/CS/sales 横断；日次 automation が品質判定落ちを再調査 | 8 人が 50 人分。**6 週間で 1,800+ PR**（決定済み ~80% マージ）。**先月マージコードの 93% が Devin 発**。アラート→調査中央値 **35 秒** |
+| [Itaú](https://devin.ai/customers/itau) | ブラジル最大銀行で SDLC 全体に展開 | 59 サービスの .NET→Java 移行が**6 倍速・1/5 コスト**、800 オブジェクトの SQL Server 移行 **5 倍速**、セキュリティ指摘の ~70% を自動修正、**30 万以上のリポジトリ**のドキュメントを継続更新、テストカバレッジ ~50%→~90+%。約 1,000 人のウェイトリスト後、17,000 人技術組織で **75% のチーム**が利用 |
 | [Ripple Treasury](https://devin.ai/customers/ripple) | 自動バグトリアージ（"Guardians 2.0"）+ 非エンジニア向けコードベース QA | 未トリアージのバックログ **−75%**、修正数 0.5→1.5 件/日（**3 倍**）、週 2 回のトリアージ会議を廃止、エンジニア以外の 70 人が利用 —— 4,600+ 件の質問 ≈ **2,300 エンジニア時間を節約** |
 | [WPP Enterprise Solutions](https://devin.ai/customers/wpp-enterprise-solutions) | 固定価格のクライアント案件のデリバリー基盤 | 実案件で **SDLC 効率 30–40% 向上**を実測、Halfords リビルドは**25% 短縮でスコープ 110%**・稼働率 99.97%、テストフレームワーク移行 80 人日→8（**10 倍**）、週次アクティブエンジニアが 9 ヶ月で **4 倍** |
 | [Basis](https://devin.ai/customers/basis) | 会計 AI スタートアップの長時間タスク向けクラウドエージェント | Slack でメンションした依頼が ~15 分で出荷、エンジニアは寝る前に ~10 件の Devin ジョブを投入 —— 「群を抜いて最高のクラウドエージェント基盤」（共同創業者） |
