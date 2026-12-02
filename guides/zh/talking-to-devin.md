@@ -18,6 +18,37 @@
 
 **4. 给它反馈回路，不是反馈感觉。** 类型检查、linter、测试、CI——agent 的超能力是对着报错迭代。如果你的仓库没办法告诉它错了，那你就是反馈回路——而这是最贵的那种配置。
 
+## 可执行 brief 质量门
+
+不要在不满足下面 8 项时启动 session。任何一项“否”都不是靠多写几段 prompt 解决的，而是缺少输入。
+
+| # | 检查项 | 如果答案是否 |
+| --- | --- | --- |
+| 1 | 明确写出 repo、分支/环境和受影响文件 | 先检查仓库，或用 DeepWiki/Ask Devin |
+| 2 | 至少链接一个参考实现、文档或已有模式 | 先找到模式再委托 |
+| 3 | 成功标准是一条命令、一种状态或一个可观察产物 | 先写验收，再补需求 |
+| 4 | 约束和非目标明确 | 补上边界：不能碰什么、不能合并/部署/花费什么 |
+| 5 | 访问权限、secrets 和任务匹配 | 先缩小范围或配置权限 |
+| 6 | 明确要求的输出：PR、patch、报告、录屏、迁移方案或测量数据 | 先决定需要什么证据 |
+| 7 | 明确审查路径：CI、Devin Review、人类 owner，或三者组合 | 开工前指定审查方式 |
+| 8 | 明确成本/范围上限：时间盒、文件数、session size 或重试次数 | 拆任务，或设一个 checkpoint |
+
+委托前填写：
+
+```text
+Repo/files:
+Outcome:
+Reference pattern/doc:
+Verification command or visible state:
+Boundary / non-goal:
+Required evidence:
+Review path:
+Cost or scope ceiling:
+```
+
+**第一次委托演练。** 选一个真实但熟练队友一小时内能完成的任务。用 5 分钟填完模板，只跑一个 session，然后记录：session size、ACU 用量、用户消息数、Devin 是否自我验证；如果没做到，判断是哪一道门没过关。把 brief 改进一次；如果以后还会用到，就把改进后的模式存成 Skill。
+
+
 ## 官方示范指令的解剖
 
 Cognition 自己的样板 prompt，逐行注解：

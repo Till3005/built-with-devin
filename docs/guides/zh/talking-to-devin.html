@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/talking-to-devin.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/talking-to-devin.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "指南 18 — 跟 Devin 说话：提示词基本法", "description": "写出 Devin 不可能误读的指令——会话能交付与会话会跑偏的分水岭。", "inLanguage": "zh", "url": "https://till3005.github.io/built-with-devin/guides/zh/talking-to-devin.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-29"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "指南 18 — 跟 Devin 说话：提示词基本法", "description": "写出 Devin 不可能误读的指令——会话能交付与会话会跑偏的分水岭。", "inLanguage": "zh", "url": "https://till3005.github.io/built-with-devin/guides/zh/talking-to-devin.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← 指南</a> · <a data-lang-link="en" href="../talking-to-devin.html">English</a> · <a data-lang-link="ja" href="../ja/talking-to-devin.html">日本語</a> · <a data-lang-link="pt" href="../pt/talking-to-devin.html">Português</a></p>
-<div class="guide-meta"><span class="meta-chip">从这里开始</span><span class="meta-chip">更新于 2026-11-29</span></div>
-<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#为什么这篇排第一">为什么这篇排第一</a></li><li class="d2"><a href="#撑起其他一切的四条规则">撑起其他一切的四条规则</a></li><li class="d2"><a href="#官方示范指令的解剖">官方示范指令的解剖</a></li><li class="d2"><a href="#防线的另一边-什么留给自已">防线的另一边：什么留给自已</a></li><li class="d2"><a href="#帮助落实教义的-composer-机制">帮助落实教义的 composer 机制</a></li><li class="d2"><a href="#从-指令-到-所有权">从&quot;指令&quot;到&quot;所有权&quot;</a></li><li class="d2"><a href="#实录演示-录于-devin-cli-v3000-14-swe-2-flash-medium">实录演示 —— 录于 Devin CLI v3000.14（swe-2-flash-medium）</a></li><li class="d2"><a href="#验证一下">验证一下</a></li><li class="d2"><a href="#坑">坑</a></li><li class="d2"><a href="#自测">自测</a></li><li class="d2"><a href="#来源">来源</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">从这里开始</span><span class="meta-chip">更新于 2026-12-03</span></div>
+<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#为什么这篇排第一">为什么这篇排第一</a></li><li class="d2"><a href="#撑起其他一切的四条规则">撑起其他一切的四条规则</a></li><li class="d2"><a href="#可执行-brief-质量门">可执行 brief 质量门</a></li><li class="d2"><a href="#官方示范指令的解剖">官方示范指令的解剖</a></li><li class="d2"><a href="#防线的另一边-什么留给自已">防线的另一边：什么留给自已</a></li><li class="d2"><a href="#帮助落实教义的-composer-机制">帮助落实教义的 composer 机制</a></li><li class="d2"><a href="#从-指令-到-所有权">从&quot;指令&quot;到&quot;所有权&quot;</a></li><li class="d2"><a href="#实录演示-录于-devin-cli-v3000-14-swe-2-flash-medium">实录演示 —— 录于 Devin CLI v3000.14（swe-2-flash-medium）</a></li><li class="d2"><a href="#验证一下">验证一下</a></li><li class="d2"><a href="#坑">坑</a></li><li class="d2"><a href="#自测">自测</a></li><li class="d2"><a href="#来源">来源</a></li></ol></details>
 <h1>指南 18 — 跟 Devin 说话：提示词基本法</h1>
 <p><strong>目标：</strong> 写出 Devin 不可能误读的指令——会话能交付与会话会跑偏的分水岭。
 <strong>级别：</strong> 从这里开始
@@ -59,6 +59,70 @@
 <p><strong>2. 告诉它从哪开始。</strong> 仓库、目录、文件、参考实现、文档链接——任何任务落到<em>你自己</em>桌上时你想要的东西。"用 <code>authTemplate.rs</code> 做参考保持错误处理风格一致"胜过一整段风格描述。</p>
 <p><strong>3. 把成功定义成可以检查的东西。</strong> 不是"确保能用"——而是 Devin 能跑的检查：<em>接口返回 200 且带 X/Y/Z 字段</em>、<em>组件在 1440px 和 375px 宽度下渲染且零 console 报错</em>、<code>npm test</code> 全绿。Devin 有一台完整的机器——浏览器、shell、IDE。叫它自己验证（"跑 <code>npm run dev</code> 确认 <code>/settings</code> 渲染正常"），它会在你看到 PR 之前就 QA 完。</p>
 <p><strong>4. 给它反馈回路，不是反馈感觉。</strong> 类型检查、linter、测试、CI——agent 的超能力是对着报错迭代。如果你的仓库没办法告诉它错了，那你就是反馈回路——而这是最贵的那种配置。</p>
+<h2 id="可执行-brief-质量门">可执行 brief 质量门<a class="hlink" href="#可执行-brief-质量门" aria-hidden="true">#</a></h2>
+<p>不要在不满足下面 8 项时启动 session。任何一项“否”都不是靠多写几段 prompt 解决的，而是缺少输入。</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>检查项</th>
+<th>如果答案是否</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>明确写出 repo、分支/环境和受影响文件</td>
+<td>先检查仓库，或用 DeepWiki/Ask Devin</td>
+</tr>
+<tr>
+<td>2</td>
+<td>至少链接一个参考实现、文档或已有模式</td>
+<td>先找到模式再委托</td>
+</tr>
+<tr>
+<td>3</td>
+<td>成功标准是一条命令、一种状态或一个可观察产物</td>
+<td>先写验收，再补需求</td>
+</tr>
+<tr>
+<td>4</td>
+<td>约束和非目标明确</td>
+<td>补上边界：不能碰什么、不能合并/部署/花费什么</td>
+</tr>
+<tr>
+<td>5</td>
+<td>访问权限、secrets 和任务匹配</td>
+<td>先缩小范围或配置权限</td>
+</tr>
+<tr>
+<td>6</td>
+<td>明确要求的输出：PR、patch、报告、录屏、迁移方案或测量数据</td>
+<td>先决定需要什么证据</td>
+</tr>
+<tr>
+<td>7</td>
+<td>明确审查路径：CI、Devin Review、人类 owner，或三者组合</td>
+<td>开工前指定审查方式</td>
+</tr>
+<tr>
+<td>8</td>
+<td>明确成本/范围上限：时间盒、文件数、session size 或重试次数</td>
+<td>拆任务，或设一个 checkpoint</td>
+</tr>
+</tbody>
+</table>
+<p>委托前填写：</p>
+<pre><code class="language-text">Repo/files:
+Outcome:
+Reference pattern/doc:
+Verification command or visible state:
+Boundary / non-goal:
+Required evidence:
+Review path:
+Cost or scope ceiling:
+</code></pre>
+<p><strong>第一次委托演练。</strong> 选一个真实但熟练队友一小时内能完成的任务。用 5 分钟填完模板，只跑一个 session，然后记录：session size、ACU 用量、用户消息数、Devin 是否自我验证；如果没做到，判断是哪一道门没过关。把 brief 改进一次；如果以后还会用到，就把改进后的模式存成 Skill。</p>
 <h2 id="官方示范指令的解剖">官方示范指令的解剖<a class="hlink" href="#官方示范指令的解剖" aria-hidden="true">#</a></h2>
 <p>Cognition 自己的样板 prompt，逐行注解：</p>
 <blockquote>

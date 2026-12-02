@@ -38,7 +38,7 @@
     "guides/ja/playbooks-and-knowledge.md": "2026-11-26",
     "guides/ja/security-profiles-cloud-oidc.md": "2026-11-26",
     "guides/ja/skills-and-plugins.md": "2026-11-29",
-    "guides/ja/talking-to-devin.md": "2026-11-29",
+    "guides/ja/talking-to-devin.md": "2026-12-03",
     "guides/ja/the-session-loop.md": "2026-12-03",
     "guides/living-evals.md": "2026-12-03",
     "guides/migrations-at-scale.md": "2026-11-26",
@@ -65,11 +65,11 @@
     "guides/pt/playbooks-and-knowledge.md": "2026-11-26",
     "guides/pt/security-profiles-cloud-oidc.md": "2026-11-26",
     "guides/pt/skills-and-plugins.md": "2026-11-29",
-    "guides/pt/talking-to-devin.md": "2026-11-29",
+    "guides/pt/talking-to-devin.md": "2026-12-03",
     "guides/pt/the-session-loop.md": "2026-12-03",
     "guides/security-profiles-cloud-oidc.md": "2026-11-26",
     "guides/skills-and-plugins.md": "2026-11-29",
-    "guides/talking-to-devin.md": "2026-11-29",
+    "guides/talking-to-devin.md": "2026-12-03",
     "guides/the-session-loop.md": "2026-12-03",
     "guides/zh/api-automation.md": "2026-11-30",
     "guides/zh/automations-101-event-driven.md": "2026-11-29",
@@ -92,7 +92,7 @@
     "guides/zh/playbooks-and-knowledge.md": "2026-11-26",
     "guides/zh/security-profiles-cloud-oidc.md": "2026-11-26",
     "guides/zh/skills-and-plugins.md": "2026-11-29",
-    "guides/zh/talking-to-devin.md": "2026-11-29",
+    "guides/zh/talking-to-devin.md": "2026-12-03",
     "guides/zh/the-session-loop.md": "2026-12-03"
   }
 }

@@ -18,6 +18,37 @@ Every other guide in this repo assumes one skill: you can tell Devin what you wa
 
 **4. Give it feedback loops, not feedback vibes.** Type checkers, linters, tests, CI — the agent's superpower is iterating against error messages. If your repo can't tell it when it's wrong, you're the feedback loop, and that's the expensive configuration.
 
+## The executable brief quality gate
+
+Do not start the session until the brief passes all eight checks. A “no” is not a prompt problem to solve by writing more prose; it is missing input.
+
+| # | Gate | If the answer is no |
+| --- | --- | --- |
+| 1 | Repo, branch/environment, and affected files are named | Inspect the repo or use DeepWiki/Ask Devin first |
+| 2 | At least one reference implementation, doc, or existing pattern is linked | Find the pattern before delegating |
+| 3 | Success is a command, state, or observable artifact | Write the check before writing more requirements |
+| 4 | Constraints and non-goals are explicit | Add the fence: what not to touch, merge, deploy, or spend |
+| 5 | Access, secrets, and permissions match the task | Downscope or provision access first |
+| 6 | Required output is named: PR, patch, report, recording, migration plan, or measurement | Decide what evidence you expect |
+| 7 | Review path is named: CI, Devin Review, human owner, or all three | Assign review before work starts |
+| 8 | Cost/scope ceiling is stated: timebox, file count, session size, or retry limit | Split the task or set a checkpoint |
+
+Fill this before delegating:
+
+```text
+Repo/files:
+Outcome:
+Reference pattern/doc:
+Verification command or visible state:
+Boundary / non-goal:
+Required evidence:
+Review path:
+Cost or scope ceiling:
+```
+
+**First delegation drill.** Pick one real task that a competent teammate could finish in under an hour. Fill the template in five minutes, run exactly one session, and record: session size, ACU usage, user messages, whether Devin self-verified, and which gate failed if it did not. Improve the brief once, then save the improved pattern as a Skill if you expect to use it again.
+
+
 ## The reference brief
 
 Cognition's own model prompt, annotated:
