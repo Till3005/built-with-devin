@@ -51,7 +51,7 @@
 <h1>指南 5 — 参考基准锚定的 swarm</h1>
 <p><strong>目标：</strong> 指挥一个 agent swarm 写出大型且<em>可验证</em>的系统——正确性持续对照可信基准检验，而不是对照感觉。
 <strong>级别：</strong> 高级
-<strong>出处部署：</strong> Harvey 的 <strong>"Phil"</strong>——据 Gabe Pereyra 的第一手实录，~30 个 agent 写出协作式、Word 兼容的编辑器引擎（Rust + TypeScript）：<strong>3 周 100 万+ 行，零人类工程师</strong>。持续对照真实 Microsoft Word 行为和模拟律师谈判验证。人类通过记忆 + 决策日志掌舵，从不读代码。
+<strong>出处部署：</strong> Harvey 的 <strong>"Phil"</strong>——据 Gabe Pereyra 的第一手实录，一支全 agent 团队写出协作式、Word 兼容的编辑器引擎（Rust + TypeScript）：<strong>3 周 100 万+ 行，零人类工程师</strong>。持续对照真实 Microsoft Word 行为和模拟律师谈判验证。人类通过记忆 + 决策日志掌舵，从不读代码。
 <strong>来源：</strong> Gabe Pereyra 的发布实录（<a href="https://x.com/gabepereyra/status/2122756324173992166">直接帖子</a>）· <a href="https://devin.ai/blog/introducing-devin-bots">launch post</a></p>
 <h2 id="模式">模式<a class="hlink" href="#模式" aria-hidden="true">#</a></h2>
 <p>swarm 失败的原因是没人能判断输出对不对。Phil 成功是因为每一行都能对照一个<strong>真值基准</strong>检验：真实的 Microsoft Word。agent 团队的工作是<em>对齐</em>——一个客观的、可持续检验的目标——而不是<em>发明</em>。</p>
@@ -59,7 +59,7 @@
             ▲ compare
             │
 ┌───────────┴────────────┐
-│  swarm of ~30 agents   │──► 1M+ LOC (Rust + TypeScript)
+│  层级化 agent 团队        │──► 1M+ LOC (Rust + TypeScript)
 └────────────────────────┘
             ▲ steer
             │
@@ -98,7 +98,7 @@
 </ul>
 <p>把对比放进 CI 或 swarm 高频运行的脚本——"输出是否匹配基准"必须廉价且自动，否则 agent 在两次检查之间漂移。</p>
 <h2 id="第-2-步-拆成各有归属的切片">第 2 步 — 拆成各有归属的切片<a class="hlink" href="#第-2-步-拆成各有归属的切片" aria-hidden="true">#</a></h2>
-<p>~30 个 agent 不共享同一个 backlog——工作按子系统切分，每个 agent 拥有一个（文档模型、排版引擎、协作协议……）。结构同第 4 篇的组织架构，只是每个"员工"都是对准模块边界的编码会话：</p>
+<p>这些 agent 不共享同一个 backlog——工作按子系统切分，每个 agent 拥有一个（文档模型、排版引擎、协作协议……）。结构同第 4 篇的组织架构，只是每个"员工"都是对准模块边界的编码会话：</p>
 <pre><code class="language-text">You own the &lt;module&gt;. Its contract is &lt;interface/reference behavior&gt;.
 Your PRs are accepted when the reference checks pass — not when the
 code looks done.

@@ -2,7 +2,7 @@
 
 **Goal:** direct a swarm of agents to write a large, *verifiable* system — where correctness is checked continuously against a trusted reference, not against vibes.
 **Level:** advanced
-**Source deployment:** Harvey's **"Phil"** — in Gabe Pereyra's first-hand write-up, ~30 agents wrote a collaborative, Word-compatible editor engine in Rust + TypeScript: **1M+ lines in 3 weeks, zero human engineers**. Verified continuously against real Microsoft Word behavior and simulated lawyer negotiations. Humans steered through memory + decision logs, never by reading code.
+**Source deployment:** Harvey's **"Phil"** — in Gabe Pereyra's first-hand write-up, an all-agent team wrote a collaborative, Word-compatible editor engine in Rust + TypeScript: **1M+ lines in 3 weeks, zero human engineers**. Verified continuously against real Microsoft Word behavior and simulated lawyer negotiations. Humans steered through memory + decision logs, never by reading code.
 **Sources:** Gabe Pereyra's launch write-up ([direct post](https://x.com/gabepereyra/status/2122756324173992166)) · [launch post](https://devin.ai/blog/introducing-devin-bots)
 
 ## The pattern
@@ -14,7 +14,7 @@ A swarm fails when nobody can tell whether the output is right. Phil worked beca
             ▲ compare
             │
 ┌───────────┴────────────┐
-│  swarm of ~30 agents   │──► 1M+ LOC (Rust + TypeScript)
+│ hierarchical agent team  │──► 1M+ LOC (Rust + TypeScript)
 └────────────────────────┘
             ▲ steer
             │
@@ -43,7 +43,7 @@ Put the comparison in CI or a script the swarm runs constantly — "does output 
 
 ## Step 2 — Decompose into owned slices
 
-~30 agents didn't share one backlog — the work was sliced so each agent owned a subsystem (document model, layout engine, collab protocol, …). Structure it like Guide 4's org chart, except every "employee" is a coding session pointed at a module boundary:
+The agents didn't share one backlog — the work was sliced so each agent owned a subsystem (document model, layout engine, collab protocol, …). Structure it like Guide 4's org chart, except every "employee" is a coding session pointed at a module boundary:
 
 ```text
 You own the <module>. Its contract is <interface/reference behavior>.
@@ -86,6 +86,6 @@ Harvey layered a second check: **simulated lawyer negotiations** — realistic u
 
 ## Sources
 
-- [Gabe Pereyra direct post](https://x.com/gabepereyra/status/2122756324173992166) — Harvey's Phil write-up: ~30 agents, 1M+ LOC, Word-reference verification, lawyer simulations
+- [Gabe Pereyra direct post](https://x.com/gabepereyra/status/2122756324173992166) — Harvey's Phil write-up: all-agent team, 1M+ LOC, Word-reference verification, lawyer simulations
 - [Introducing Devin Bots](https://devin.ai/blog/introducing-devin-bots)
 - Related: [Guide 4 — Multi-Bot organization](bots-203-multi-bot-org.md) (same hierarchy, different purpose: operations vs. construction)

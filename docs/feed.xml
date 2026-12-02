@@ -48,13 +48,6 @@
     <description>Cognition (Will Hunter) — Revenue workstreams: people/company data, signals, Salesforce, the GTM app, security</description>
   </item>
   <item>
-    <title>Indexed: Android Bot</title>
-    <link>https://till3005.github.io/built-with-devin/#deployments</link>
-    <guid isPermaLink="false">bot:Android Bot</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Cognition — Devin's Android app, end to end</description>
-  </item>
-  <item>
     <title>Indexed: Exa agent island</title>
     <link>https://till3005.github.io/built-with-devin/#deployments</link>
     <guid isPermaLink="false">bot:Exa agent island</guid>
@@ -62,25 +55,11 @@
     <description>Exa AI Labs — Training runs + CI across the software stack</description>
   </item>
   <item>
-    <title>Indexed: Exa</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Exa</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description>End-to-end shipping; repos made fully cloud-bootstrappable</description>
-  </item>
-  <item>
     <title>Indexed: Manim Maintainer Bot</title>
     <link>https://till3005.github.io/built-with-devin/#deployments</link>
     <guid isPermaLink="false">bot:Manim Maintainer Bot</guid>
     <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     <description>Grant Sanderson (3Blue1Brown) — Preemptive issue triage on the Manim repo</description>
-  </item>
-  <item>
-    <title>Indexed: RV Tech</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:RV Tech</guid>
-    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Rivian × VW JV, software-defined vehicles</description>
   </item>
   <item>
     <title>Indexed: DevinDash</title>
@@ -101,14 +80,7 @@
     <link>https://till3005.github.io/built-with-devin/#products</link>
     <guid isPermaLink="false">product:SupaSEO</guid>
     <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Noah Zixin Zhang's local SEO + AI-citation tracker (Google Maps/organic ranks plus whether ChatGPT/Perplexity cite you; BYOK scans, one-time $99 license): the app was built end-to-end by an 8-Bot fleet in ~48 hours — a Chief-of-Staff Bot routing work through a product-lead Bot to specialist Bots, ~951 commits, while the human handled only the landing page (launch post, giveaway/setup post).</description>
-  </item>
-  <item>
-    <title>Indexed: AngelList</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:AngelList</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Incident triage + data migration</description>
+    <description>Noah Zixin Zhang's local SEO and AI-citation tracker. Zhang reports that Devin Bots built it in 48 hours.</description>
   </item>
   <item>
     <title>Indexed: Gamma</title>
@@ -125,13 +97,6 @@
     <description>Legacy Microsoft Access/VBA forms → cloud-native OdysseyONE TMS, delivered by a 7-person Cognizant team with human sign-off per change</description>
   </item>
   <item>
-    <title>Indexed: Frontierfood</title>
-    <link>https://till3005.github.io/built-with-devin/#products</link>
-    <guid isPermaLink="false">product:Frontierfood</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Cognition engineer Samyok Nepal used Devin Voice to scrape Google reviews and map the Pareto frontier of food by location (post).</description>
-  </item>
-  <item>
     <title>Indexed: Spraycash</title>
     <link>https://till3005.github.io/built-with-devin/#products</link>
     <guid isPermaLink="false">product:Spraycash</guid>
@@ -146,39 +111,74 @@
     <description>A year-11 student's shipped trio from a month on Max: CosmosOS, his own Linux distribution built by Devin between classes; NEXI, a family of local models; and a multi-agent IDE (full account).</description>
   </item>
   <item>
-    <title>Indexed: Finch</title>
+    <title>Indexed: Philips</title>
     <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Finch</guid>
+    <guid isPermaLink="false">enterprise:Philips</guid>
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Slack→Linear intake → log/trace investigation → browser test → same-day PR</description>
+    <description>Code Scans early tester — Digital Computational Pathology, Enterprise Informatics</description>
   </item>
   <item>
-    <title>Indexed: Eight Sleep</title>
+    <title>Indexed: Cognition (internal)</title>
     <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Eight Sleep</guid>
+    <guid isPermaLink="false">enterprise:Cognition (internal)</guid>
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Devin across the company incl. non-engineers</description>
+    <description>Software factory: self-driving PR loop (bug report→merge→monitoring→maintenance), pods + disposable hourly-rebuilt VMs w/ Docker-Compose mocks; agents given measurable jobs</description>
   </item>
   <item>
-    <title>Indexed: Melius</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Melius</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Primary cloud-session interface; morning automation sweeps PRs stale &gt;7d, fixes tests, tags a human</description>
+    <title>Indexed: Rewards Chief-of-Staff</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:Rewards Chief-of-Staff</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Avinash (Cognition, MENA) — Daily standup + rewards for a personal bot fleet</description>
   </item>
   <item>
-    <title>Indexed: Hamming</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Hamming</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>"Devinable" task framework — bounded tasks + clear specs + objective evals; codebase optimized for agents (functional &gt; OOP, eval-driven)</description>
+    <title>Indexed: Tennis data Bots</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:Tennis data Bots</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Venus Williams — Pro-tennis preparation and match data</description>
   </item>
   <item>
-    <title>Indexed: Litera</title>
+    <title>Indexed: Ripple Treasury</title>
     <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Litera</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>QE Evolution — specialized Devin agents embedded in scrum teams; "AI composers" role</description>
+    <guid isPermaLink="false">enterprise:Ripple Treasury</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Automated bug triage ("Guardians 2.0") + codebase Q&amp;A for non-engineers</description>
+  </item>
+  <item>
+    <title>Indexed: WPP Enterprise Solutions</title>
+    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
+    <guid isPermaLink="false">enterprise:WPP Enterprise Solutions</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Devin as the delivery layer for fixed-price client engagements</description>
+  </item>
+  <item>
+    <title>Indexed: Basis</title>
+    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
+    <guid isPermaLink="false">enterprise:Basis</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Cloud agents for long-running tasks at an accounting-AI startup</description>
+  </item>
+  <item>
+    <title>Indexed: Mercor</title>
+    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
+    <guid isPermaLink="false">enterprise:Mercor</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Engineers building around the clock</description>
+  </item>
+  <item>
+    <title>Indexed: Hippo</title>
+    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
+    <guid isPermaLink="false">enterprise:Hippo</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Devin across the insurance engineering org</description>
+  </item>
+  <item>
+    <title>Indexed: Zeb</title>
+    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
+    <guid isPermaLink="false">enterprise:Zeb</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>NetSuite→Databricks delivery partner</description>
   </item>
 </channel>
 </rss>
