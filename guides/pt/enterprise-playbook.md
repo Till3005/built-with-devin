@@ -73,6 +73,25 @@ Seis formas de implantação, destiladas das empresas que publicaram resultados.
 - **Piloto eterno.** Todo resultado publicado compartilha um traço: um piloto medido que *se formou*. Defina o critério de formatura antes (fatia de PRs, incidentes cobertos, horas poupadas).
 - **Sem camada de knowledge.** Toda implantação grande codifica convenções em algum lugar — fine-tunes, playbooks, instructions de Bot. Sem isso, a qualidade varia por sessão.
 
+## Cadência operacional de admin — o plano de controle do rollout
+
+Rollout enterprise precisa de ritmo operacional, não apenas habilitação inicial. Antes de expandir seats, nomeie um admin owner e produza esta tabela:
+
+| Cadência | Ação exata | Artefato / critério de aceite |
+| --- | --- | --- |
+| Diário no piloto | Ler sessões falhas, permissões bloqueadas e Needs-you sem resposta | Uma lista de fricção; cada item tem owner ou aceite intencional |
+| Semanal | Revisar ACU por time/tamanho de sessão, limites de usuário e falhas repetidas de ambiente | Uma ação de custo: dividir tarefa, ajustar limite, corrigir blueprint ou documentar exceção |
+| Semanal | Revisar drift de blueprint e postura de secrets nos repos ativos | Nenhum initialize obsoleto, secret obrigatória ausente ou secret ampla indocumentada |
+| Mensal | Revisar analytics de rollout: usuários ativos, PR share, cobertura de review, métrica de graduação | Uma decisão scale/stop/fix por superfície piloto |
+| Mensal | Auditar playbooks, knowledge, templates e Bots compartilhados | Knowledge enganosa removida; melhorias de prompt reutilizáveis viram Skills/templates |
+| Trimestral | Revisar pisos de segurança enterprise, profiles mandatory, admin roles e exceções de incidente | Toda exceção tem owner, expiração e rollback |
+
+**Controle de provisionamento de usuários.** Escolha o modelo explicitamente. Login-based provisioning cria usuários só no primeiro login e exige desprovisionamento manual; SCIM cria usuários/grupos antes do primeiro login, mantém membros de grupo sincronizados em tempo real e remove enterprise membership imediatamente quando o IdP desprovisiona. Ao ativar SCIM, desligue JIT login-based para evitar conflito com a sincronização de grupos. Teste de aceite: provisione um usuário e um grupo de teste, mapeie o grupo para org/role pretendidos, confirme que o usuário existe antes do primeiro login; depois desprovisione e confirme remoção sem esperar outro login.
+
+
+O rollout só está sob controle de admin quando o owner responde quatro perguntas sem consulta manual: qual uso está crescendo, qual superfície está graduando, qual exceção de segurança existe e qual falha recorrente está sendo corrigida no setup em vez de prompts.
+
+
 ## Checklist de verificação
 
 - [ ] Seu doc de rollout nomeia um estágio de pipeline, uma métrica e um critério de formatura — antes da primeira sessão
@@ -95,3 +114,4 @@ Seis formas de implantação, destiladas das empresas que publicaram resultados.
 - [Devin for Databricks Migrations](https://devin.ai/blog/devin-for-databricks-migrations) — prazo da Zeb e a migração separada de 142 objetos
 - [built-with-devin — índice enterprise](https://github.com/Till3005/built-with-devin#enterprise-deployments) — a tabela de casos verificada do registry
 - [Devin for Admins](https://learndevin.com/course/devin-for-admins) — o curso oficial de admin em 11 lições: hierarquia de blueprints, postura de secrets, governança de ACU, analytics de rollout (aulas grátis, exame exige Enterprise)
+- [SSO onboarding](https://docs.devin.ai/enterprise/security-access/sso/guide.md) + [SCIM setup](https://docs.devin.ai/enterprise/security-access/scim.md) — provisionamento login-based vs SCIM e sincronização de grupos IdP

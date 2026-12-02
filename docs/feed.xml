@@ -4,7 +4,35 @@
   <title>Built with Devin — registry updates</title>
   <link>https://till3005.github.io/built-with-devin/</link>
   <description>New entries indexed in the built-with-devin registry.</description>
-  <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Indexed: CI Doctor</title>
+    <link>https://till3005.github.io/built-with-devin/#deep</link>
+    <guid isPermaLink="false">template:CI Doctor</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Fixes flaky tests and slow builds with stress-run and timing evidence, without duplicating existing fixes</description>
+  </item>
+  <item>
+    <title>Indexed: Customer Lead</title>
+    <link>https://till3005.github.io/built-with-devin/#deep</link>
+    <guid isPermaLink="false">template:Customer Lead</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Tracks customer questions/follow-ups, prepares morning briefs, and drafts replies for the human to send</description>
+  </item>
+  <item>
+    <title>Indexed: PR Shepherd</title>
+    <link>https://till3005.github.io/built-with-devin/#deep</link>
+    <guid isPermaLink="false">template:PR Shepherd</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Prepares pull requests for merge, checks current human approvals, and asks the author before merging</description>
+  </item>
+  <item>
+    <title>Indexed: Release Tester</title>
+    <link>https://till3005.github.io/built-with-devin/#deep</link>
+    <guid isPermaLink="false">template:Release Tester</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Reviews test results, reproduces failures, fixes regressions, and builds a proven test catalog</description>
+  </item>
   <item>
     <title>Indexed: Gap Inc.</title>
     <link>https://till3005.github.io/built-with-devin/#enterprise</link>
@@ -151,34 +179,6 @@
     <guid isPermaLink="false">enterprise:Litera</guid>
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     <description>QE Evolution — specialized Devin agents embedded in scrum teams; "AI composers" role</description>
-  </item>
-  <item>
-    <title>Indexed: Crosby</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Crosby</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>AI-native law firm; automation starts a session per Slack bug report + Sentry alert; lawyers' review feedback triaged/grouped by Devin</description>
-  </item>
-  <item>
-    <title>Indexed: Tavrn</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Tavrn</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Fleet dispatched from Slack across eng/ops/CS/sales inside a HIPAA tenant (SSO, scoped access); daily automation investigates failed quality-judge cases</description>
-  </item>
-  <item>
-    <title>Indexed: Philips</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Philips</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Code Scans early tester — Digital Computational Pathology, Enterprise Informatics</description>
-  </item>
-  <item>
-    <title>Indexed: Rewards Chief-of-Staff</title>
-    <link>https://till3005.github.io/built-with-devin/#deployments</link>
-    <guid isPermaLink="false">bot:Rewards Chief-of-Staff</guid>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Avinash (Cognition, MENA) — Daily standup + rewards for a personal bot fleet</description>
   </item>
 </channel>
 </rss>

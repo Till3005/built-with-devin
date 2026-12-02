@@ -26,7 +26,7 @@
 ## 目录
 
 - [Build with Devin 教程体系](#build-with-devin-教程体系) —— 23 篇四语言实证指南
-- [Devin Bots —— 官方产品](#devin-bots----官方产品) —— 部署实录、可复用模式、官方数据、18 个官方模板
+- [Devin Bots —— 官方产品](#devin-bots----官方产品) —— 部署实录、可复用模式、官方数据、22 个官方模板
 - [用 Devin 做出的产品](#用-devin-做出的产品) —— 代码由 Devin 撰写的已发布软件
 - [企业级部署](#企业级部署) —— 带硬指标的公开客户案例
 - [Bots 与接入面](#bots-与接入面) —— 把 Devin 接进 Discord、Telegram、Slack 等产品
@@ -99,7 +99,7 @@ flowchart LR
 
 ### 官方模板库
 
-[公开模板市场](https://devin.ai/bots/templates)上 18 个现成 Bot（[模板文档](https://docs.devin.ai/work-with-devin/bots/templates)——模板建的 Bot 不带任何连接、密钥或记忆；「Share as template」可发布你自己的），外加 **SuperJennyStack** 等社区模板：
+[公开模板市场](https://devin.ai/bots/templates)上 22 个现成 Bot（[模板文档](https://docs.devin.ai/work-with-devin/bots/templates)——模板建的 Bot 不带任何连接、密钥或记忆；「Share as template」可发布你自己的），外加 **SuperJennyStack** 等社区模板：
 
 | 模板 | 职责 |
 | --- | --- |
@@ -120,6 +120,10 @@ flowchart LR
 | Technical Writer | 合并后让 repo wiki 和图跟上 `main` |
 | Compliance Engineer | 从代码里收集合规证据，控制项失效时告警 |
 | DevinDash | 在 DoorDash 上给团队订餐——找营业中的店、组购物车、下单（玩票模板；同时证明 Bot 能干非写码杂务） |
+| CI Doctor | 用压力重跑和计时证据修 flaky tests 与慢构建，且不重复已有修复 |
+| Customer Lead | 跟踪客户问题和后续事项，准备晨报，并起草由人类发送的回复 |
+| PR Shepherd | 为合并准备 PR、检查当前人类审批，并在合并前询问作者 |
+| Release Tester | 审查测试结果、复现失败、修复回归，并沉淀已验证测试目录 |
 | Poke | 你短信里那个 Poke，现在干真工程——修 bug、开 PR、催 review（被收购的创业公司，如今成了模板） |
 
 **[→ 复现指南：如何重建每一个有据可查的 Bot](docs/reproducing-devin-bots.md)** —— 扩展教程版见已并入本库的 **[Build with Devin 教程体系](CURRICULUM.zh.md)**

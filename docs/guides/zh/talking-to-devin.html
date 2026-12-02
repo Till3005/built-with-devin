@@ -47,7 +47,7 @@
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← 指南</a> · <a data-lang-link="en" href="../talking-to-devin.html">English</a> · <a data-lang-link="ja" href="../ja/talking-to-devin.html">日本語</a> · <a data-lang-link="pt" href="../pt/talking-to-devin.html">Português</a></p>
 <div class="guide-meta"><span class="meta-chip">从这里开始</span><span class="meta-chip">更新于 2026-12-03</span></div>
-<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#为什么这篇排第一">为什么这篇排第一</a></li><li class="d2"><a href="#撑起其他一切的四条规则">撑起其他一切的四条规则</a></li><li class="d2"><a href="#可执行-brief-质量门">可执行 brief 质量门</a></li><li class="d2"><a href="#官方示范指令的解剖">官方示范指令的解剖</a></li><li class="d2"><a href="#防线的另一边-什么留给自已">防线的另一边：什么留给自已</a></li><li class="d2"><a href="#帮助落实教义的-composer-机制">帮助落实教义的 composer 机制</a></li><li class="d2"><a href="#从-指令-到-所有权">从&quot;指令&quot;到&quot;所有权&quot;</a></li><li class="d2"><a href="#实录演示-录于-devin-cli-v3000-14-swe-2-flash-medium">实录演示 —— 录于 Devin CLI v3000.14（swe-2-flash-medium）</a></li><li class="d2"><a href="#验证一下">验证一下</a></li><li class="d2"><a href="#坑">坑</a></li><li class="d2"><a href="#自测">自测</a></li><li class="d2"><a href="#来源">来源</a></li></ol></details>
+<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#为什么这篇排第一">为什么这篇排第一</a></li><li class="d2"><a href="#撑起其他一切的四条规则">撑起其他一切的四条规则</a></li><li class="d2"><a href="#可执行-brief-质量门">可执行 brief 质量门</a></li><li class="d2"><a href="#非工程师委派演练-先看-artifact-不做-code-review">非工程师委派演练 —— 先看 artifact，不做 code review</a></li><li class="d2"><a href="#官方示范指令的解剖">官方示范指令的解剖</a></li><li class="d2"><a href="#防线的另一边-什么留给自已">防线的另一边：什么留给自已</a></li><li class="d2"><a href="#帮助落实教义的-composer-机制">帮助落实教义的 composer 机制</a></li><li class="d2"><a href="#从-指令-到-所有权">从&quot;指令&quot;到&quot;所有权&quot;</a></li><li class="d2"><a href="#实录演示-录于-devin-cli-v3000-14-swe-2-flash-medium">实录演示 —— 录于 Devin CLI v3000.14（swe-2-flash-medium）</a></li><li class="d2"><a href="#验证一下">验证一下</a></li><li class="d2"><a href="#坑">坑</a></li><li class="d2"><a href="#自测">自测</a></li><li class="d2"><a href="#来源">来源</a></li></ol></details>
 <h1>指南 18 — 跟 Devin 说话：提示词基本法</h1>
 <p><strong>目标：</strong> 写出 Devin 不可能误读的指令——会话能交付与会话会跑偏的分水岭。
 <strong>级别：</strong> 从这里开始
@@ -123,6 +123,66 @@ Review path:
 Cost or scope ceiling:
 </code></pre>
 <p><strong>第一次委托演练。</strong> 选一个真实但熟练队友一小时内能完成的任务。用 5 分钟填完模板，只跑一个 session，然后记录：session size、ACU 用量、用户消息数、Devin 是否自我验证；如果没做到，判断是哪一道门没过关。把 brief 改进一次；如果以后还会用到，就把改进后的模式存成 Skill。</p>
+<h2 id="非工程师委派演练-先看-artifact-不做-code-review">非工程师委派演练 —— 先看 artifact，不做 code review<a class="hlink" href="#非工程师委派演练-先看-artifact-不做-code-review" aria-hidden="true">#</a></h2>
+<p>这条路用于 research、运营、支持、销售、财务、设计或项目工作。选一个熟练同事 45 分钟内能完成的真实业务任务：竞品扫描、会议记录综合、表格清理、供应商比较、客户主题汇总、release note 草稿。</p>
+<table>
+<thead>
+<tr>
+<th>质量门</th>
+<th>具体动作</th>
+<th>验收标准</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Business outcome</td>
+<td>写清要支持的决策或交付物，而不是实现方式</td>
+<td>brief 写明谁会用结果、支持什么决策</td>
+</tr>
+<tr>
+<td>Inputs</td>
+<td>只附上必要文档、dashboard、表格或线程链接</td>
+<td>每个输入都有 owner 和权限边界；客户/机密数据最小化或脱敏</td>
+</tr>
+<tr>
+<td>Output artifact</td>
+<td>明确 artifact：表格、memo、spreadsheet、slide outline、checklist 或草稿消息</td>
+<td>artifact 能在 session 外打开，并包含要求的列/章节</td>
+</tr>
+<tr>
+<td>Evidence</td>
+<td>每条事实行必须有 source/date，假设单独分区</td>
+<td>抽查三行；每行都能追到来源，或明确标记为推断</td>
+</tr>
+<tr>
+<td>非代码 review</td>
+<td>审 artifact 本身，不看 diff：检查数字、漏行、矛盾、语气，以及结论是否从证据推出</td>
+<td>在发送、发布或用于决策前，至少一名 human owner 签字</td>
+</tr>
+<tr>
+<td>External-write fence</td>
+<td>默认禁止发送、发帖、购买、删除、CRM 更新、日程变更和客户可见消息，除非另行批准</td>
+<td>Devin 只能先起草，未经指定 approver 不执行</td>
+</tr>
+<tr>
+<td>Cost ceiling</td>
+<td>设置 timebox 和 retry limit</td>
+<td>第一次不满足验收时，下一条指令要改输入/输出契约，而不是加空泛形容</td>
+</tr>
+</tbody>
+</table>
+<p>安全起步 brief：</p>
+<pre><code class="language-text">Outcome and decision supported:
+Inputs and permission boundary:
+Required artifact and format:
+Facts that must be cited:
+Assumptions/inferences allowed:
+Rows or sections to sample-check:
+External actions forbidden:
+Human approver:
+Timebox / retry limit:
+</code></pre>
+<p>如果任务需要生产系统写入、受监管客户数据或不可逆外部沟通，不要“更用力写 prompt”；交给 accountable system owner，或拆成让 Devin 先产出可 review 草稿。官方 Devin for Non-Engineers 课程当前标记 coming soon，所以在课程发布前，把这套演练当作操作基线。</p>
 <h2 id="官方示范指令的解剖">官方示范指令的解剖<a class="hlink" href="#官方示范指令的解剖" aria-hidden="true">#</a></h2>
 <p>Cognition 自己的样板 prompt，逐行注解：</p>
 <blockquote>

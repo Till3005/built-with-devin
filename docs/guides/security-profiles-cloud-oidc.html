@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/security-profiles-cloud-oidc.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/security-profiles-cloud-oidc.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guide 21 — Security Profiles & Cloud OIDC", "description": "give Devin least-privilege access in two layers: reusable Security Profiles that constrain what sessions can reach and do, plus Cloud OIDC that replaces long-li", "inLanguage": "en", "url": "https://till3005.github.io/built-with-devin/guides/security-profiles-cloud-oidc.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-26"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guide 21 — Security Profiles & Cloud OIDC", "description": "give Devin least-privilege access in two layers: reusable Security Profiles that constrain what sessions can reach and do, plus Cloud OIDC that replaces long-li", "inLanguage": "en", "url": "https://till3005.github.io/built-with-devin/guides/security-profiles-cloud-oidc.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guides</a> · <a data-lang-link="ja" href="ja/security-profiles-cloud-oidc.html">日本語</a> · <a data-lang-link="pt" href="pt/security-profiles-cloud-oidc.html">Português</a> · <a data-lang-link="zh" href="zh/security-profiles-cloud-oidc.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">Advanced/admin</span><span class="meta-chip">Updated 2026-11-26</span></div>
-<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#the-two-layer-mental-model">The two-layer mental model</a></li><li class="d2"><a href="#what-a-security-profile-can-restrict">What a Security Profile can restrict</a></li><li class="d2"><a href="#where-profiles-bind">Where profiles bind</a></li><li class="d2"><a href="#recommended-vs-mandatory">Recommended vs mandatory</a></li><li class="d2"><a href="#what-cloud-oidc-changes">What Cloud OIDC changes</a></li><li class="d2"><a href="#design-the-access-model-first">Design the access model first</a></li><li class="d2"><a href="#build-a-first-security-profile">Build a first Security Profile</a></li><li class="d3"><a href="#positive-and-negative-tests">Positive and negative tests</a></li><li class="d2"><a href="#automations-and-snapshot-builds">Automations and snapshot builds</a></li><li class="d2"><a href="#outposts-warning">Outposts warning</a></li><li class="d2"><a href="#set-up-cloud-oidc">Set up Cloud OIDC</a></li><li class="d2"><a href="#write-least-privilege-trust-policies">Write least-privilege trust policies</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#exercises">Exercises</a></li><li class="d2"><a href="#capstone">Capstone</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li><li class="d2"><a href="#changelog">Changelog</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">Advanced/admin</span><span class="meta-chip">Updated 2026-12-03</span></div>
+<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#the-two-layer-mental-model">The two-layer mental model</a></li><li class="d2"><a href="#what-a-security-profile-can-restrict">What a Security Profile can restrict</a></li><li class="d2"><a href="#where-profiles-bind">Where profiles bind</a></li><li class="d2"><a href="#recommended-vs-mandatory">Recommended vs mandatory</a></li><li class="d2"><a href="#what-cloud-oidc-changes">What Cloud OIDC changes</a></li><li class="d2"><a href="#design-the-access-model-first">Design the access model first</a></li><li class="d2"><a href="#build-a-first-security-profile">Build a first Security Profile</a></li><li class="d3"><a href="#positive-and-negative-tests">Positive and negative tests</a></li><li class="d2"><a href="#automations-and-snapshot-builds">Automations and snapshot builds</a></li><li class="d2"><a href="#outposts-warning">Outposts warning</a></li><li class="d2"><a href="#set-up-cloud-oidc">Set up Cloud OIDC</a></li><li class="d2"><a href="#write-least-privilege-trust-policies">Write least-privilege trust policies</a></li><li class="d2"><a href="#security-operations-drill-evidence-before-widening">Security operations drill — evidence before widening</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#exercises">Exercises</a></li><li class="d2"><a href="#capstone">Capstone</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li><li class="d2"><a href="#changelog">Changelog</a></li></ol></details>
 <h1>Guide 21 — Security Profiles &amp; Cloud OIDC</h1>
 <p><strong>Goal:</strong> give Devin least-privilege access in two layers: reusable Security Profiles that constrain what sessions can reach and do, plus Cloud OIDC that replaces long-lived cloud credentials with short-lived workload identity.
 <strong>Level:</strong> advanced / admin · <strong>Time:</strong> ~45–90 minutes for a first governed profile; cloud setup depends on your provider
@@ -300,6 +300,46 @@
 <li>Separate read-only and write-capable roles instead of broadening one role.</li>
 </ul>
 <p>Cloud audit logs become more useful with OIDC because actions can be attributed to a specific Devin session and requesting user rather than to a shared static key.</p>
+<h2 id="security-operations-drill-evidence-before-widening">Security operations drill — evidence before widening<a class="hlink" href="#security-operations-drill-evidence-before-widening" aria-hidden="true">#</a></h2>
+<p>Run this drill before making a profile mandatory or giving a Bot/automation broader access. Produce five artifacts:</p>
+<table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>Exact action</th>
+<th>Acceptance check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Network inventory</td>
+<td>List every hostname/CIDR the job needs and why</td>
+<td>Each entry maps to a job step; unknown destinations stay blocked</td>
+</tr>
+<tr>
+<td>Secret inventory</td>
+<td>List org, Bot, automation, and personal secrets the job can reach</td>
+<td>Each secret has owner, scope, rotation path, and revoke path</td>
+</tr>
+<tr>
+<td>Identity attribution test</td>
+<td>Run one cloud/API action through OIDC or the intended identity</td>
+<td>Audit logs attribute it to the expected session/user/service identity, not a shared key</td>
+</tr>
+<tr>
+<td>Negative-control test</td>
+<td>Attempt one blocked network, MCP, git, and Devin MCP write action</td>
+<td>Each fails in the expected layer with an understandable error</td>
+</tr>
+<tr>
+<td>Rollback note</td>
+<td>Write how to revert the profile binding, revoke grants, disable automation, and rotate exposed secrets</td>
+<td>A second operator can execute it without asking the author</td>
+</tr>
+</tbody>
+</table>
+<p>For Devin-side audit evidence, use the v3 audit-log APIs rather than screenshots. A service user or personal access token needs enterprise-level <code>ViewAccountAuditLogs</code>. Query the enterprise endpoint or <code>/v3/enterprise/organizations/{org_id}/audit-logs</code> for the relevant organization. Use <code>time_after</code>/<code>time_before</code> Unix-second filters when narrowing history; the range must be at most 100 days. Acceptance evidence is a saved query or export showing the admin/security event under review — for example a guardrail violation, permission change, or automation-relevant action — plus the owner who reviewed it. If the organization needs SIEM retention, export on a schedule rather than treating the API as archival storage.</p>
+<p>Operating cadence: review high-privilege profiles weekly during rollout, production Bot grants monthly, and mandatory enterprise floors quarterly or after any incident. A security review that ends without a changed allowlist, revoked grant, rotated secret, or documented exception is incomplete.</p>
 <h2 id="verify-it">Verify it<a class="hlink" href="#verify-it" aria-hidden="true">#</a></h2>
 <p>Devin-side checks:</p>
 <ul>
@@ -350,7 +390,12 @@
 <li><a href="https://docs.devin.ai/product-guides/oidc">Cloud Authentication with OIDC — official docs</a></li>
 <li><a href="https://docs.devin.ai/api-reference/v3/security-profiles/list-organizations-security-profiles">Security Profiles API — official reference</a></li>
 <li><a href="https://github.com/CognitionAI/actions">CognitionAI actions repository</a></li>
-<li><a href="https://docs.devin.ai/cloud/outposts/overview">Devin Outposts overview</a></li>
+<li>
+<p><a href="https://docs.devin.ai/cloud/outposts/overview">Devin Outposts overview</a></p>
+</li>
+<li>
+<p><a href="https://docs.devin.ai/api-reference/v3/audit-logs/organizations-audit-logs.md">Organization audit logs</a> + <a href="https://docs.devin.ai/api-reference/v3/audit-logs/enterprise-audit-logs.md">enterprise audit logs</a> — audit API permissions and time filters</p>
+</li>
 </ul>
 <h2 id="changelog">Changelog<a class="hlink" href="#changelog" aria-hidden="true">#</a></h2>
 <ul>

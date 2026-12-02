@@ -73,6 +73,25 @@ Six deployment shapes, distilled from the companies that published results. Most
 - **Pilot forever.** Published results all share one trait: a measured pilot that *graduated*. Set the graduation criterion upfront (PR share, incidents covered, hours saved).
 - **No knowledge layer.** Every big deployment encodes conventions somewhere — fine-tunes, playbooks, Bot instructions. Without it, quality varies by session.
 
+## Admin operating cadence — the rollout control plane
+
+Enterprise rollout needs an operating rhythm, not a one-time enablement. Assign one admin owner and produce this cadence table before expanding seats:
+
+| Cadence | Exact action | Artifact / acceptance check |
+| --- | --- | --- |
+| Daily during pilot | Read failed sessions, blocked permissions, and unanswered Needs-you items | One friction list; every item has owner or is intentionally accepted |
+| Weekly | Review ACU usage by team/session size, user limits, and repeated environment failures | One cost action: split task, adjust limit, fix blueprint, or document exception |
+| Weekly | Review blueprint drift and secret posture for active repos | No stale initialize step, missing required secret, or undocumented broad secret |
+| Monthly | Review rollout analytics: active users, PR share, review coverage, graduation metric | One scale/stop/fix decision per pilot surface |
+| Monthly | Audit playbooks, knowledge, templates, and shared Bots | Misleading knowledge removed; reusable prompt improvements converted to Skills/templates |
+| Quarterly | Review enterprise security floors, mandatory profiles, admin roles, and incident exceptions | Every exception has owner, expiry, and rollback path |
+
+**User provisioning control.** Choose the provisioning model explicitly. Login-based provisioning creates users only at first login and deprovisions manually; SCIM creates users/groups before first login, keeps group membership synchronized in real time, and removes enterprise membership immediately when the IdP deprovisions a user. If you enable SCIM, turn off login-based JIT provisioning so login-time group sync does not conflict with SCIM. Acceptance test: provision one test user and one test group, map the group to the intended org/role, confirm the user exists before first login, then deprovision and confirm access is removed without waiting for another login.
+
+
+The rollout is not admin-controlled until the owner can answer four questions without manual querying: what usage is increasing, which surface is graduating, which security exception exists, and which recurring failure is being fixed in setup rather than in prompts.
+
+
 ## Verify it
 
 - [ ] Your rollout doc names one pipeline stage, one metric, and a graduation criterion — before the first session
@@ -95,3 +114,4 @@ Six deployment shapes, distilled from the companies that published results. Most
 - [Devin for Databricks Migrations](https://devin.ai/blog/devin-for-databricks-migrations) — Zeb timing and the separate 142-object energy-company migration
 - [built-with-devin — enterprise index](https://github.com/Till3005/built-with-devin#enterprise-deployments) — the registry's verified case table
 - [Devin for Admins](https://learndevin.com/course/devin-for-admins) — the official 11-lesson admin course: blueprint hierarchy, secrets posture, ACU governance, rollout analytics (free lessons; exam needs Enterprise)
+- [SSO onboarding](https://docs.devin.ai/enterprise/security-access/sso/guide.md) + [SCIM setup](https://docs.devin.ai/enterprise/security-access/scim.md) — login-based vs SCIM provisioning and IdP group synchronization

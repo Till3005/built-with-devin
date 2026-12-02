@@ -49,6 +49,37 @@ Cost or scope ceiling:
 **第一次委托演练。** 选一个真实但熟练队友一小时内能完成的任务。用 5 分钟填完模板，只跑一个 session，然后记录：session size、ACU 用量、用户消息数、Devin 是否自我验证；如果没做到，判断是哪一道门没过关。把 brief 改进一次；如果以后还会用到，就把改进后的模式存成 Skill。
 
 
+## 非工程师委派演练 —— 先看 artifact，不做 code review
+
+这条路用于 research、运营、支持、销售、财务、设计或项目工作。选一个熟练同事 45 分钟内能完成的真实业务任务：竞品扫描、会议记录综合、表格清理、供应商比较、客户主题汇总、release note 草稿。
+
+| 质量门 | 具体动作 | 验收标准 |
+| --- | --- | --- |
+| Business outcome | 写清要支持的决策或交付物，而不是实现方式 | brief 写明谁会用结果、支持什么决策 |
+| Inputs | 只附上必要文档、dashboard、表格或线程链接 | 每个输入都有 owner 和权限边界；客户/机密数据最小化或脱敏 |
+| Output artifact | 明确 artifact：表格、memo、spreadsheet、slide outline、checklist 或草稿消息 | artifact 能在 session 外打开，并包含要求的列/章节 |
+| Evidence | 每条事实行必须有 source/date，假设单独分区 | 抽查三行；每行都能追到来源，或明确标记为推断 |
+| 非代码 review | 审 artifact 本身，不看 diff：检查数字、漏行、矛盾、语气，以及结论是否从证据推出 | 在发送、发布或用于决策前，至少一名 human owner 签字 |
+| External-write fence | 默认禁止发送、发帖、购买、删除、CRM 更新、日程变更和客户可见消息，除非另行批准 | Devin 只能先起草，未经指定 approver 不执行 |
+| Cost ceiling | 设置 timebox 和 retry limit | 第一次不满足验收时，下一条指令要改输入/输出契约，而不是加空泛形容 |
+
+安全起步 brief：
+
+```text
+Outcome and decision supported:
+Inputs and permission boundary:
+Required artifact and format:
+Facts that must be cited:
+Assumptions/inferences allowed:
+Rows or sections to sample-check:
+External actions forbidden:
+Human approver:
+Timebox / retry limit:
+```
+
+如果任务需要生产系统写入、受监管客户数据或不可逆外部沟通，不要“更用力写 prompt”；交给 accountable system owner，或拆成让 Devin 先产出可 review 草稿。官方 Devin for Non-Engineers 课程当前标记 coming soon，所以在课程发布前，把这套演练当作操作基线。
+
+
 ## 官方示范指令的解剖
 
 Cognition 自己的样板 prompt，逐行注解：

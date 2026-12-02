@@ -86,6 +86,12 @@ Each [official template](https://devin.ai/bots/templates) encodes one reproducib
 | Code Health Engineer | Stale flags, old deps, CVEs → small safe PRs | Monthly |
 | Technical Writer | Keeps repo wikis/diagrams in step with `main` after merges | Per merge |
 | Compliance Engineer | Collects control evidence from code, warns when a control lapses | Continuous |
+| DevinDash | Finds open food options, builds the cart, and places the team order | On demand |
+| CI Doctor | Fixes flaky tests and slow builds using stress-run/timing evidence, without duplicating fixes | Per signal |
+| Customer Lead | Tracks customer questions/follow-ups, prepares morning briefs, drafts replies for human send | Continuous |
+| PR Shepherd | Prepares PRs for merge, checks current human approvals, asks author before merging | Per PR |
+| Release Tester | Reviews test results, reproduces failures, fixes regressions, builds proven test catalog | Per release signal |
+| Poke | Text-native engineering assistant: fixes bug, opens PR, chases review | Per request |
 
 ## Reported usage beyond Cognition
 

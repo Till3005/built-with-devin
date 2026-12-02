@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/devin-cli.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/devin-cli.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guia 12 — Devin CLI & extensibilidade", "description": "o Devin de terminal local — rode o agente na sua máquina, passe trabalho para o Devin Cloud e estenda-o com skills, rules, plugins, hooks e subagents.", "inLanguage": "pt", "url": "https://till3005.github.io/built-with-devin/guides/pt/devin-cli.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-26"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guia 12 — Devin CLI & extensibilidade", "description": "o Devin de terminal local — rode o agente na sua máquina, passe trabalho para o Devin Cloud e estenda-o com skills, rules, plugins, hooks e subagents.", "inLanguage": "pt", "url": "https://till3005.github.io/built-with-devin/guides/pt/devin-cli.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guias</a> · <a data-lang-link="en" href="../devin-cli.html">English</a> · <a data-lang-link="ja" href="../ja/devin-cli.html">日本語</a> · <a data-lang-link="zh" href="../zh/devin-cli.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">Intermediário</span><span class="meta-chip">Atualizado 2026-11-26</span></div>
-<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#o-que-é">O que é</a></li><li class="d2"><a href="#as-peças-que-importam">As peças que importam</a></li><li class="d2"><a href="#o-stack-de-extensibilidade">O stack de extensibilidade</a></li><li class="d2"><a href="#três-workflows-que-valem-copiar">Três workflows que valem copiar</a></li><li class="d2"><a href="#passo-a-passo-gravado-no-devin-cli-v3000-14">Passo a passo — gravado no Devin CLI v3000.14</a></li><li class="d2"><a href="#checklist-de-verificação">Checklist de verificação</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#teste-de-conhecimento">Teste de conhecimento</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">Intermediário</span><span class="meta-chip">Atualizado 2026-12-03</span></div>
+<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#o-que-é">O que é</a></li><li class="d2"><a href="#as-peças-que-importam">As peças que importam</a></li><li class="d2"><a href="#o-stack-de-extensibilidade">O stack de extensibilidade</a></li><li class="d2"><a href="#três-workflows-que-valem-copiar">Três workflows que valem copiar</a></li><li class="d2"><a href="#drill-avançado-de-extensibilidade-prove-os-pontos-de-controle">Drill avançado de extensibilidade — prove os pontos de controle</a></li><li class="d2"><a href="#passo-a-passo-gravado-no-devin-cli-v3000-14">Passo a passo — gravado no Devin CLI v3000.14</a></li><li class="d2"><a href="#checklist-de-verificação">Checklist de verificação</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#teste-de-conhecimento">Teste de conhecimento</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
 <h1>Guia 12 — Devin CLI &amp; extensibilidade</h1>
 <p><strong>Objetivo:</strong> o Devin de terminal local — rode o agente na sua máquina, passe trabalho para o Devin Cloud e estenda-o com skills, rules, plugins, hooks e subagents.
 <strong>Nível:</strong> intermediário
@@ -137,6 +137,50 @@
 <p><strong>1. Local → fan-out na cloud.</strong> Comece a tarefa localmente. Quando precisar da nuvem, use <code>/handoff</code> para que ela continue na máquina do Devin. Assim que a sessão na nuvem tiver um PR, abra ou retome a sessão na CLI e rode <code>/handoff</code> nela para continuar localmente na branch do PR.</p>
 <p><strong>2. Skills como memória.</strong> Transforme qualquer procedimento repetido (o skill de migração do Guia 11, um runbook de hotfix, um corte de release) num <code>SKILL.md</code> — os docs do CLI notam alimentar <em>transcrições de sessões bem-sucedidas</em> de volta em skills para fechar lacunas. Plugins empacotam e compartilham para o time todo.</p>
 <p><strong>3. Guardrails via hooks.</strong> Hook <code>PreToolUse</code> que bloqueia padrões <code>rm -rf</code> ou força review em migrações — a fiscalização vive no hook, não no comportamento esperado do modelo.</p>
+<h2 id="drill-avançado-de-extensibilidade-prove-os-pontos-de-controle">Drill avançado de extensibilidade — prove os pontos de controle<a class="hlink" href="#drill-avançado-de-extensibilidade-prove-os-pontos-de-controle" aria-hidden="true">#</a></h2>
+<p>Execute primeiro em um repositório scratch, nunca direto perto de produção. Produza seis artefatos, cada um com verificação passa/falha.</p>
+<table>
+<thead>
+<tr>
+<th>Artefato</th>
+<th>Ação exata</th>
+<th>Verificação de aceite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Subagent customizado</td>
+<td>Crie <code>.devin/agents/test-runner.md</code> com system prompt estreito e <code>allowed-tools: [read, grep, glob, exec]</code>; peça ao CLI para rodar os testes por esse subagent</td>
+<td>O painel mostra o profile customizado; o resumo do parent cita comando, contagem pass/fail e saída da falha. Não deixe aninhar mais subagents sem motivo escrito</td>
+</tr>
+<tr>
+<td>Controle negativo de sandbox</td>
+<td>Inicie uma sessão com <code>--sandbox</code>; tente uma escrita fora do workspace e uma leitura negada pela policy</td>
+<td>Ambas falham na camada do sandbox. Linux exige <code>bubblewrap</code> e <code>socat</code>; Windows falha fechado em vez de rodar sem sandbox. Nunca “corrija” a falha contornando o sandbox</td>
+</tr>
+<tr>
+<td>Hook bloqueante</td>
+<td>Adicione <code>.devin/hooks.v1.json</code> com matcher <code>PreToolUse</code> para <code>exec</code>; o command hook bloqueia padrões <code>rm -rf</code> e force-push com <code>decision: block</code> e razão</td>
+<td>Um comando benigno ainda executa; um perigoso é bloqueado antes; o log/export do hook mostra <code>session_id</code> e <code>prompt_id</code> para correlação</td>
+</tr>
+<tr>
+<td>MCP de menor privilégio</td>
+<td>Configure o server em <code>.devin/mcp_config.local.json</code> com gitignore; permita apenas reads necessários e negue explicitamente writes/deletes destrutivos como <code>mcp__&lt;server&gt;__delete_*</code></td>
+<td>Uma ação read funciona, uma write negada falha visivelmente e nenhum token/credencial pessoal é commitado</td>
+</tr>
+<tr>
+<td>Pacote local de plugin</td>
+<td>Empacote um plugin pequeno com <code>.devin-plugin/plugin.json</code> e uma skill; instale com <code>devin plugins install --local ./my-plugin</code>; inspecione com <code>devin plugins list</code> e <code>devin plugins info &lt;name&gt;</code></td>
+<td>A skill aparece no namespace do plugin, apenas skills/hooks/rules declarados carregam e remover o plugin remove a capacidade</td>
+</tr>
+<tr>
+<td>Prova de rollback</td>
+<td>Remova o plugin, desative o MCP server e renomeie/desative o arquivo de hook; abra uma sessão CLI limpa</td>
+<td>Namespace do plugin, ferramentas MCP e comportamento do hook somem; outro operador executa a nota de rollback sem perguntar</td>
+</tr>
+</tbody>
+</table>
+<p>Os limites fazem parte da regra: subagents customizados são experimentais; network filtering do sandbox é instável e exige decisão explícita; hooks aplicam policy, mas não substituem credenciais de menor privilégio; plugins instalados sem <code>--local</code> podem seguir o usuário autenticado entre máquinas e sessões cloud.</p>
 <h2 id="passo-a-passo-gravado-no-devin-cli-v3000-14">Passo a passo — gravado no Devin CLI v3000.14<a class="hlink" href="#passo-a-passo-gravado-no-devin-cli-v3000-14" aria-hidden="true">#</a></h2>
 <p>Execução real, não maquete: Devin CLI <code>3000.14.30821</code> no Linux, plano Pro, um <code>demo-repo</code> descartável com um <code>app.py</code>. Modelos: <code>swe-2-flash-high</code> para a edição, <code>swe-2-high</code> para a skill (os dois tiers SWE-2 aparecem como <strong>Free</strong> em <code>devin models</code>).</p>
 <p><strong>Vídeo (67 s, sem áudio):</strong> a sessão inteira abaixo, do login ao erro do handoff.</p>

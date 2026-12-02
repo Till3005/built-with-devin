@@ -49,6 +49,37 @@ Cost or scope ceiling:
 **初回委任ドリル。** 熟練した teammate なら 1 時間以内に終えられる実タスクを 1 つ選びます。テンプレートを 5 分で埋め、session を 1 回だけ実行し、session size、ACU 使用量、ユーザー message 数、Devin が自己検証したかを記録します。失敗した場合はどのゲートで落ちたかを特定します。brief を 1 回改善し、再利用する予定があるなら改善版パターンを Skill として保存します。
 
 
+## 非エンジニア向け delegation drill — artifact first、code review 不要
+
+research、operations、support、sales、finance、design、program work にはこの経路を使います。熟練した teammate が 45 分以内に終えられる実務を 1 件選びます。例：競合 scan、meeting notes synthesis、spreadsheet cleanup、vendor comparison、customer-theme summary、release-note draft。
+
+| Gate | 実行する操作 | 合格条件 |
+| --- | --- | --- |
+| Business outcome | 実装方法ではなく、支援したい decision または deliverable を書く | brief に利用者と支援する decision が書かれている |
+| Inputs | 必要な document、dashboard、table、thread だけを添付/link する | 各 input に owner と permission boundary があり、customer/confidential data は最小化または redaction 済み |
+| Output artifact | table、memo、spreadsheet、slide outline、checklist、draft message など artifact を明示する | artifact が session 外で開け、要求された columns/sections がある |
+| Evidence | factual row ごとに source/date を要求し、assumptions を別 section に分ける | 3 行 sample check し、各行が source に辿れるか inference と明記されている |
+| 非コード review | diff ではなく artifact 自体を review し、数値、欠損行、矛盾、tone、recommendation が evidence から出ているかを見る | send/publish/decision use の前に human owner が少なくとも 1 人承認する |
+| External-write fence | 明示承認がない限り send/post/purchase/delete/CRM update/calendar change/customer-facing message を禁止する | Devin は draft まで作成し、named approver なしで実行しない |
+| Cost ceiling | timebox と retry limit を設定する | 初回が合格しない場合、次の指示は曖昧な文章追加ではなく input/output contract を変更する |
+
+安全な初期 brief：
+
+```text
+Outcome and decision supported:
+Inputs and permission boundary:
+Required artifact and format:
+Facts that must be cited:
+Assumptions/inferences allowed:
+Rows or sections to sample-check:
+External actions forbidden:
+Human approver:
+Timebox / retry limit:
+```
+
+production-system write、regulated customer data、不可逆な外部 communication が必要なら、prompt を強くするのではなく accountable system owner に渡すか、Devin が先に review 可能な draft を作る形へ分割します。公式 Devin for Non-Engineers course は現在 coming soon なので、公開までこの drill を operating baseline として扱います。
+
+
 ## 公式の見本ブリーフの解剖
 
 Cognition 自身のモデルプロンプトに注釈：

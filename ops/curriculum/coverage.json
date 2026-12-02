@@ -225,9 +225,9 @@
         "guides/devin-cli.md",
         "guides/skills-and-plugins.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P1",
-      "notes": "Advanced product areas are mentioned but need deeper examples and verification."
+      "notes": "Guide 12 now includes a six-artifact drill covering custom subagents, sandbox controls, blocking hooks, least-privilege MCP, plugin packaging, and rollback; experimental/unstable boundaries are explicit."
     },
     {
       "id": "api-automation",
@@ -310,9 +310,9 @@
       "guides": [
         "guides/enterprise-playbook.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P0",
-      "notes": "Enterprise patterns exist, but there is no admin operations guide."
+      "notes": "Enterprise playbook now includes an admin operating cadence covering usage, cost, blueprint drift, secrets, analytics, knowledge, and security exceptions."
     },
     {
       "id": "security-operations",
@@ -328,9 +328,9 @@
       "guides": [
         "guides/security-profiles-cloud-oidc.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P0",
-      "notes": "Guide 21 covers security profiles and Cloud OIDC session envelopes. Audit trails, network controls, and secure-rollout patterns still lack a dedicated guide; the official role track is still coming soon."
+      "notes": "Guide 21 now includes network/secret inventories, identity attribution, negative controls, rollback evidence, and review cadence."
     },
     {
       "id": "non-engineer-track",
@@ -343,9 +343,9 @@
         "guides/talking-to-devin.md",
         "guides/the-session-loop.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P1",
-      "notes": "Current material assumes engineering context. Needs examples outside code review."
+      "notes": "Guide 18 now includes an artifact-first non-engineer delegation drill with evidence, approval, external-write, and cost gates. Official university course is still marked coming soon; keep terminology drift under review."
     },
     {
       "id": "design-work",

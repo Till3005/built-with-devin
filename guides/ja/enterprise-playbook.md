@@ -73,6 +73,25 @@
 - **永遠のパイロット。** 公開された結果の共通点：*卒業した*計測付きパイロット。卒業基準（PR 比率、カバーしたインシデント、節約時間）を事前に決める。
 - **ナレッジ層なし。** すべての大規模導入がどこかに規約をエンコードしている——ファインチューン、プレイブック、Bot instructions。それがなければ品質はセッションごとにばらつく。
 
+## 管理者オペレーティングケイデンス——rollout コントロールプレーン
+
+enterprise rollout は一度きりの enablement ではなく、運用リズムが必要です。seat を広げる前に admin owner を 1 人決め、この cadence 表を作ります。
+
+| Cadence | 実行すること | Artifact / 合格条件 |
+| --- | --- | --- |
+| pilot 中は毎日 | failed sessions、blocked permissions、未回答の Needs-you を読む | friction list 1 件。各項目に owner があるか、意図的に受容済み |
+| 毎週 | team/session size 別の ACU usage、user limits、繰り返し環境失敗をレビュー | コスト action を 1 件決める。task 分割、limit 調整、blueprint 修正、例外記録 |
+| 毎週 | active repos の blueprint drift と secret posture をレビュー | stale initialize、不足している必須 secret、 undocumented broad secret がない |
+| 毎月 | rollout analytics をレビュー。active users、PR share、review coverage、graduation metric | pilot surface ごとに scale/stop/fix の決定が 1 件 |
+| 毎月 | playbooks、knowledge、templates、shared Bots を監査 | misleading knowledge を削除。再利用 prompt 改善を Skills/templates に変換 |
+| 四半期 | enterprise security floor、mandatory profiles、admin roles、incident exceptions をレビュー | すべての例外に owner、expiry、rollback path がある |
+
+**ユーザー provisioning コントロール。** provisioning model を明示的に選びます。login-based provisioning は初回 login 時にだけユーザーを作成し、deprovision は手動です。SCIM は初回 login 前にユーザー/グループを作成し、group membership をリアルタイム同期し、IdP で deprovision されたユーザーの enterprise membership を即時削除します。SCIM を有効にする場合は login-based JIT provisioning をオフにし、login-time group sync が SCIM と競合しないようにします。合格テスト：test user と test group を 1 件ずつ provision し、group を目的の org/role に mapし、初回 login 前にユーザーが存在することを確認します。その後 deprovision し、次回 login を待たずにアクセスが消えることを確認します。
+
+
+owner が手作業の照会なしで 4 つの質問に答えられて初めて、rollout は admin 管理下にあります。どの usage が増えているか、どの surface が graduate するか、どの security exception が存在するか、どの繰り返し失敗を prompt ではなく setup で直しているかです。
+
+
 ## 検証チェックリスト
 
 - [ ] 導入文書が最初のセッションより前に、パイプライン段階 1 つ・指標 1 つ・卒業基準を指名している
@@ -95,3 +114,4 @@
 - [Devin for Databricks Migrations](https://devin.ai/blog/devin-for-databricks-migrations) — Zeb の期間と別件の 142 オブジェクト移行
 - [built-with-devin — エンタープライズ索引](https://github.com/Till3005/built-with-devin#enterprise-deployments) — レジストリの検証済み事例表
 - [Devin for Admins](https://learndevin.com/course/devin-for-admins) — 公式 11 レッスンの管理者コース：ブループリント階層、シークレット体制、ACU ガバナンス、ロールアウト分析（レッスン無料、試験は Enterprise 必要）
+- [SSO onboarding](https://docs.devin.ai/enterprise/security-access/sso/guide.md) + [SCIM setup](https://docs.devin.ai/enterprise/security-access/scim.md) — login-based vs SCIM provisioning と IdP group 同期

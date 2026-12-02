@@ -26,7 +26,7 @@
 ## Contents
 
 - [Build with Devin curriculum](#build-with-devin-curriculum) — 23 evidence-backed guides in four languages
-- [Devin Bots — official product](#devin-bots--official-product) — deployments, reusable patterns, results, the 18-template marketplace
+- [Devin Bots — official product](#devin-bots--official-product) — deployments, reusable patterns, results, the 22-template marketplace
 - [Products built with Devin](#products-built-with-devin) — shipped software where Devin wrote the code
 - [Enterprise deployments](#enterprise-deployments) — published customer cases with hard numbers
 - [Bots & surfaces](#bots--surfaces) — Devin inside Discord, Telegram, Slack and other products
@@ -99,7 +99,7 @@ Other documented usage: firmware work, a bot-led team building a **frontier infe
 
 ### Official template library
 
-Sixteen ready-made Bots on the [public marketplace](https://devin.ai/bots/templates) ([templates docs](https://docs.devin.ai/work-with-devin/bots/templates) — a template-created Bot starts with no connections, secrets or memory; "Share as template" publishes your own), plus community templates like **SuperJennyStack**:
+Twenty-two ready-made Bots on the [public marketplace](https://devin.ai/bots/templates) ([templates docs](https://docs.devin.ai/work-with-devin/bots/templates) — a template-created Bot starts with no connections, secrets or memory; "Share as template" publishes your own), plus community templates like **SuperJennyStack**:
 
 | Template | What it does |
 | --- | --- |
@@ -120,6 +120,10 @@ Sixteen ready-made Bots on the [public marketplace](https://devin.ai/bots/templa
 | Technical Writer | Keeps repo wikis and diagrams in step with `main` after merges |
 | Compliance Engineer | Collects control evidence from code, warns when a control lapses |
 | DevinDash | Orders food for your team on DoorDash — finds what's open, builds the cart, places the order (the novelty template; proof Bots run non-code errands) |
+| CI Doctor | Fixes flaky tests and slow builds with stress-run and timing evidence, without duplicating existing fixes |
+| Customer Lead | Tracks customer questions/follow-ups, prepares morning briefs, and drafts replies for the human to send |
+| PR Shepherd | Prepares pull requests for merge, checks current human approvals, and asks the author before merging |
+| Release Tester | Reviews test results, reproduces failures, fixes regressions, and builds a proven test catalog |
 | Poke | The Poke from your texts doing real engineering — fixes the bug, opens the PR, chases the review (the acquired startup, now a template) |
 
 **[→ Reproduction guide: how to rebuild every documented Bot](docs/reproducing-devin-bots.md)** — and its expanded tutorial form in the integrated **[Build with Devin curriculum](CURRICULUM.md)**

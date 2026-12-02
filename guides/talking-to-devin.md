@@ -49,6 +49,37 @@ Cost or scope ceiling:
 **First delegation drill.** Pick one real task that a competent teammate could finish in under an hour. Fill the template in five minutes, run exactly one session, and record: session size, ACU usage, user messages, whether Devin self-verified, and which gate failed if it did not. Improve the brief once, then save the improved pattern as a Skill if you expect to use it again.
 
 
+## Non-engineer delegation drill — artifact-first, no code review
+
+Use this path for research, operations, support, sales, finance, design, or program work. Pick one real business task a competent teammate could finish in under 45 minutes: competitor scan, meeting-notes synthesis, spreadsheet cleanup, vendor comparison, customer-theme summary, or release-note draft.
+
+| Gate | Exact action | Acceptance check |
+| --- | --- | --- |
+| Business outcome | State the decision or deliverable, not the implementation | The brief names who will use the result and what decision it supports |
+| Inputs | Attach or link only the necessary documents, dashboards, tables, or threads | Every input has an owner and permission boundary; customer/confidential data is minimized or redacted |
+| Output artifact | Name the exact artifact: table, memo, spreadsheet, slide outline, checklist, or draft message | The artifact opens outside the session and has the requested columns/sections |
+| Evidence | Require a source/date for every factual row and a separate assumptions section | Sample three rows; each traces to a source or is explicitly marked as inference |
+| Review without code | Review the artifact itself, not a diff: check numbers, missing rows, contradictions, tone, and whether the recommendation follows from evidence | At least one human owner signs off before the artifact is sent, published, or used in a decision |
+| External-write fence | Forbid sends, posts, purchases, deletes, CRM updates, calendar changes, and customer-facing messages unless separately approved | Devin drafts the action but does not execute it without the named approver |
+| Cost ceiling | Set a timebox and retry limit | If the first pass misses the acceptance check, the next instruction changes the input/output contract rather than adding vague prose |
+
+Safe starter brief:
+
+```text
+Outcome and decision supported:
+Inputs and permission boundary:
+Required artifact and format:
+Facts that must be cited:
+Assumptions/inferences allowed:
+Rows or sections to sample-check:
+External actions forbidden:
+Human approver:
+Timebox / retry limit:
+```
+
+If the task requires production-system writes, regulated customer data, or irreversible external communication, do not “prompt harder”; hand it to the accountable system owner or split the job so Devin produces a reviewable draft first. The official Devin for Non-Engineers course is marked coming soon, so treat this drill as the operating baseline until the course publishes.
+
+
 ## The reference brief
 
 Cognition's own model prompt, annotated:

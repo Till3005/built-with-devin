@@ -4,7 +4,7 @@
   "license": "CC0-1.0",
   "counts": {
     "bot_deployments": 17,
-    "bot_templates": 18,
+    "bot_templates": 22,
     "products": 9,
     "enterprise_cases": 46
   },
@@ -322,6 +322,26 @@
       "name": "DevinDash",
       "does": "Orders food for your team on DoorDash — finds what's open, builds the cart, places the order (the novelty template; proof Bots run non-code errands)",
       "updated_on": "2026-11-23"
+    },
+    {
+      "name": "CI Doctor",
+      "does": "Fixes flaky tests and slow builds with stress-run and timing evidence, without duplicating existing fixes",
+      "updated_on": "2026-12-02"
+    },
+    {
+      "name": "Customer Lead",
+      "does": "Tracks customer questions/follow-ups, prepares morning briefs, and drafts replies for the human to send",
+      "updated_on": "2026-12-02"
+    },
+    {
+      "name": "PR Shepherd",
+      "does": "Prepares pull requests for merge, checks current human approvals, and asks the author before merging",
+      "updated_on": "2026-12-02"
+    },
+    {
+      "name": "Release Tester",
+      "does": "Reviews test results, reproduces failures, fixes regressions, and builds a proven test catalog",
+      "updated_on": "2026-12-02"
     },
     {
       "name": "Poke",
