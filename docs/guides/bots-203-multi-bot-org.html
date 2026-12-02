@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/bots-203-multi-bot-org.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/bots-203-multi-bot-org.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guide 4 — Multi-Bot organization", "description": "a hierarchy of Bots that runs an entire business unit — one orchestrator delegating to specialist Bots, one human deciding through a single daily thread.", "inLanguage": "en", "url": "https://till3005.github.io/built-with-devin/guides/bots-203-multi-bot-org.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-30"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guide 4 — Multi-Bot organization", "description": "a hierarchy of Bots that runs an entire business unit — one orchestrator delegating to specialist Bots, one human deciding through a single daily thread.", "inLanguage": "en", "url": "https://till3005.github.io/built-with-devin/guides/bots-203-multi-bot-org.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guides</a> · <a data-lang-link="ja" href="ja/bots-203-multi-bot-org.html">日本語</a> · <a data-lang-link="pt" href="pt/bots-203-multi-bot-org.html">Português</a> · <a data-lang-link="zh" href="zh/bots-203-multi-bot-org.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">Advanced</span><span class="meta-chip">Updated 2026-11-30</span></div>
-<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#the-pattern">The pattern</a></li><li class="d2"><a href="#prerequisites">Prerequisites</a></li><li class="d2"><a href="#step-1-design-the-org-chart-first">Step 1 — Design the org chart first</a></li><li class="d2"><a href="#step-2-create-the-specialists">Step 2 — Create the specialists</a></li><li class="d2"><a href="#step-3-wire-grants">Step 3 — Wire grants</a></li><li class="d2"><a href="#step-4-the-roll-up-thread">Step 4 — The roll-up thread</a></li><li class="d2"><a href="#step-5-cadence-the-org-s-heartbeat">Step 5 — Cadence = the org&#x27;s heartbeat</a></li><li class="d2"><a href="#step-6-inter-bot-protocol-botspeak">Step 6 — Inter-bot protocol (BotSpeak)</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">Advanced</span><span class="meta-chip">Updated 2026-12-03</span></div>
+<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#the-pattern">The pattern</a></li><li class="d2"><a href="#prerequisites">Prerequisites</a></li><li class="d2"><a href="#step-1-design-the-org-chart-first">Step 1 — Design the org chart first</a></li><li class="d2"><a href="#step-2-create-the-specialists">Step 2 — Create the specialists</a></li><li class="d2"><a href="#step-3-wire-grants">Step 3 — Wire grants</a></li><li class="d3"><a href="#provision-access-like-a-small-production-system">Provision access like a small production system</a></li><li class="d2"><a href="#step-4-the-roll-up-thread">Step 4 — The roll-up thread</a></li><li class="d2"><a href="#step-5-cadence-the-org-s-heartbeat">Step 5 — Cadence = the org&#x27;s heartbeat</a></li><li class="d2"><a href="#step-6-inter-bot-protocol-botspeak">Step 6 — Inter-bot protocol (BotSpeak)</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
 <h1>Guide 4 — Multi-Bot organization</h1>
 <p><strong>Goal:</strong> a hierarchy of Bots that runs an entire business unit — one orchestrator delegating to specialist Bots, one human deciding through a single daily thread.
 <strong>Level:</strong> advanced
@@ -119,6 +119,71 @@ staging ──► PM Bot reports status in channel
 </code></pre>
 <p>Approve grants narrowly: the orchestrator reads and messages specialists; specialists don't all need to reach each other.</p>
 <p><strong>Nov 20 access model.</strong> Shared Bots and service users now see only the resources you explicitly grant — repos, secrets, plugins, playbooks, skills and MCP servers are scoped per-Bot, and sessions carry their own share/privacy controls. Read <a href="https://docs.devin.ai/work-with-devin/bots/access-and-security">access &amp; security</a> before wiring the org: a Bot that can message a specialist but can't read its repo can't actually take the handoff.</p>
+<h3 id="provision-access-like-a-small-production-system">Provision access like a small production system<a class="hlink" href="#provision-access-like-a-small-production-system" aria-hidden="true">#</a></h3>
+<p>The official access model separates three powers that are easy to blur in a fleet:</p>
+<table>
+<thead>
+<tr>
+<th>Access level</th>
+<th>What it allows</th>
+<th>Give it to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Can use</strong></td>
+<td>Message the Bot and direct sessions that run with the Bot's own connections and secrets; includes reading the Bot conversation, memory, and sessions</td>
+<td>Operators who need outcomes</td>
+</tr>
+<tr>
+<td><strong>Can configure</strong></td>
+<td>Change instructions, connections, plugins, and secrets</td>
+<td>The Bot's maintainer</td>
+</tr>
+<tr>
+<td><strong>Can share</strong></td>
+<td>Decide who else can use, configure, or share the Bot</td>
+<td>The owner accountable for access review</td>
+</tr>
+</tbody>
+</table>
+<p>None of these implies the others. Do not hand out all three by default.</p>
+<p>A Bot's sessions use the Bot's own connections and secrets, not the messenger's. That is what makes a shared Bot behave consistently — and also what makes over-granting dangerous. Before rollout, write one provisioning row per Bot:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Minimum decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Job boundary</td>
+<td>One named responsibility, not “engineering”</td>
+</tr>
+<tr>
+<td>Repos and MCP/plugins</td>
+<td>Only the surfaces the job requires</td>
+</tr>
+<tr>
+<td>Secrets</td>
+<td>Bot-specific secrets for services only this Bot should call; remember org secrets are already available to Bots</td>
+</tr>
+<tr>
+<td>Human access</td>
+<td>Separate <code>use</code>, <code>configure</code>, and <code>share</code> lists</td>
+</tr>
+<tr>
+<td>Bot grants</td>
+<td>Read/message only the specialists needed for the handoff</td>
+</tr>
+<tr>
+<td>Review cadence</td>
+<td>Monthly owner review of resources, personal grants, and secrets</td>
+</tr>
+</tbody>
+</table>
+<p>Review and revocation are part of the design, not cleanup: people who can share the Bot can revoke grants from <strong>Resources</strong>; members can remove sign-ins/plugins they personally granted; asking the Bot to remove access shows a confirmation card first. For PR provenance, prefer the default Bot-authored PRs with the Bot note while the fleet is young. <strong>Open pull requests as me</strong> is per-person and can make shared ownership harder to audit.</p>
 <h2 id="step-4-the-roll-up-thread">Step 4 — The roll-up thread<a class="hlink" href="#step-4-the-roll-up-thread" aria-hidden="true">#</a></h2>
 <p>This is the single most important instruction — it converts 20 Bots' worth of interruptions into one habit:</p>
 <pre><code class="language-text">Collect every pending decision from the Bots you work with into one

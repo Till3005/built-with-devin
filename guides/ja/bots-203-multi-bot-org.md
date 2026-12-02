@@ -69,6 +69,32 @@ grant は狭く承認する：オーケストレーターはスペシャリス�
 
 **11/20 のアクセスモデル。** 共有 Bot とサービスユーザーは明示的に grant されたリソースしか見えなくなった——repo・シークレット・プラグイン・プレイブック・スキル・MCP サーバーは Bot ごとにスコープされ、セッションにも個別の共有/プライバシー制御がある。組織を配線する前に[アクセスとセキュリティ](https://docs.devin.ai/work-with-devin/bots/access-and-security)を読む：スペシャリストにメッセージできてもその repo を読めない Bot は、実際にはハンドオフを受けられない。
 
+### 小さな本番システムとしてアクセスをプロビジョニングする
+
+公式アクセスモデルは、fleet で混同しやすい 3 つの権限を分けます。
+
+| アクセスレベル | できること | 付与先 |
+| --- | --- | --- |
+| **Can use** | Bot にメッセージを送り、その session を指示する。session は Bot 自身の connections と secrets で実行され、Bot の会話・memory・起動した session の閲覧も含む | 成果が必要なオペレーター |
+| **Can configure** | instructions、connections、plugins、secrets を変更する | Bot の maintainer |
+| **Can share** | 誰が use/configure/share できるかを決める | アクセスレビューに責任を持つ owner |
+
+この 3 つは互いに含まれません。既定で全部を同じ人に与えないでください。
+
+Bot の session は、メッセージを送った人ではなく Bot 自身の connections と secrets を使います。これが shared Bot の挙動を全員で一致させる仕組みである一方、過剰付与を危険にします。 rollout 前に Bot ごとの provisioning 行を書いてください。
+
+| 項目 | 最小限の決定 |
+| --- | --- |
+| 職務境界 | 「engineering」ではなく、名前を付けられる 1 つの責任 |
+| Repos と MCP/plugins | その職務に必要な surface のみ |
+| Secrets | その Bot だけが呼ぶサービスには Bot-specific secrets。org secrets は既定で Bot から使える点に注意 |
+| 人的アクセス | `use`、`configure`、`share` のリストを分ける |
+| Bot grants | ハンドオフに必要な specialist への read/message のみ |
+| レビュー周期 | owner が resources、個人 grants、secrets を毎月レビュー |
+
+レビューと失効は後片付けではなく設計の一部です。Bot を share できる人は **Resources** から grants を取り消せます。メンバーは自分が付与した sign-ins/plugins を削除できます。Bot に削除を頼む場合も、変更前に確認カードが表示されます。PR の provenance では、fleet が若いうちは既定の Bot-authored PR と Bot 注記を残すのが安全です。**Open pull requests as me** は個人ごとの設定で、早く有効にしすぎると shared ownership を追いにくくします。
+
+
 ## ステップ 4 — 集約スレッド
 
 最も重要な指示——20 Bot 分の割り込みを 1 つの習慣に変換する：

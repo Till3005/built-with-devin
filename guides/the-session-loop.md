@@ -61,6 +61,20 @@ Every completed session gets a **Session Insights** read (menu **⋯ → Session
 
 Cost hygiene that shows up in every field report: scope sessions narrowly, kill idle ones (thinking and waiting both bill), and check quota before kicking off a fleet — the 100 Days operator burned **33% of his weekly quota in two days** of Bot setup ([field reports](community-field-reports.md)). Community-reported caveat on Bots specifically: wiring your *own* model key into a Bot's child sessions does **not** stop the plan's weekly quota from draining — the Bot's own reasoning plus cloud compute still bill to the plan ([linux.do report](https://linux.do/t/topic/3225152), zh).
 
+## Make the next session cheaper — the official best-practice loop
+
+Session Insights is not just a post-mortem viewer; the official best practices make it a compounding system:
+
+1. Review important or complex sessions even when they succeeded — the repeatable brief usually hides in a success.
+2. Treat the suggested improved prompt as a draft. When a pattern repeats, save it as a Skill instead of retyping it.
+3. Audit the Knowledge Usage tab and remove or rewrite misleading knowledge quickly; one stale item can degrade sessions across the team.
+4. When the same environment or configuration recommendation keeps appearing, fix the machine setup/blueprint instead of prompting around it.
+5. Share useful insights as team Skills so the organization learns, not only the session owner.
+6. If sessions repeatedly classify as L/XL, split the work into smaller focused sessions before tuning anything else.
+
+Community reports point at the same operating constraints from the fleet side. Ryan Carson's solo fleet scaled through named playbooks plus a paper P0 list because *human attention*, not agent throughput, was the bottleneck. The 100 Days operator learned the cost side: Bot setup burned a third of the weekly quota in two days. The combined rule: before scaling agents, decide where decisions accumulate, where cost is reviewed, and which repeated lesson becomes a Skill.
+
+
 ## Verify it
 
 - [ ] You can answer "where does X live and what calls it" from DeepWiki/Ask Devin *without* starting a session.

@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/bots-203-multi-bot-org.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/bots-203-multi-bot-org.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "指南 4 — 多 Bot 组织", "description": "一个跑整个业务单元的 Bot 层级——一个编排者向专家 Bot 委派，一个人类通过单一每日 thread 做决策。", "inLanguage": "zh", "url": "https://till3005.github.io/built-with-devin/guides/zh/bots-203-multi-bot-org.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-30"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "指南 4 — 多 Bot 组织", "description": "一个跑整个业务单元的 Bot 层级——一个编排者向专家 Bot 委派，一个人类通过单一每日 thread 做决策。", "inLanguage": "zh", "url": "https://till3005.github.io/built-with-devin/guides/zh/bots-203-multi-bot-org.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← 指南</a> · <a data-lang-link="en" href="../bots-203-multi-bot-org.html">English</a> · <a data-lang-link="ja" href="../ja/bots-203-multi-bot-org.html">日本語</a> · <a data-lang-link="pt" href="../pt/bots-203-multi-bot-org.html">Português</a></p>
-<div class="guide-meta"><span class="meta-chip">高级</span><span class="meta-chip">更新于 2026-11-30</span></div>
-<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#模式">模式</a></li><li class="d2"><a href="#前置条件">前置条件</a></li><li class="d2"><a href="#第-1-步-先画组织架构">第 1 步 — 先画组织架构</a></li><li class="d2"><a href="#第-2-步-建专家-bot">第 2 步 — 建专家 Bot</a></li><li class="d2"><a href="#第-3-步-接-grants">第 3 步 — 接 grants</a></li><li class="d2"><a href="#第-4-步-汇总-thread">第 4 步 — 汇总 thread</a></li><li class="d2"><a href="#第-5-步-节奏-组织的心跳">第 5 步 — 节奏 = 组织的心跳</a></li><li class="d2"><a href="#第-6-步-bot-间协议-botspeak">第 6 步 — Bot 间协议（BotSpeak）</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#坑">坑</a></li><li class="d2"><a href="#自检">自检</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">高级</span><span class="meta-chip">更新于 2026-12-03</span></div>
+<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#模式">模式</a></li><li class="d2"><a href="#前置条件">前置条件</a></li><li class="d2"><a href="#第-1-步-先画组织架构">第 1 步 — 先画组织架构</a></li><li class="d2"><a href="#第-2-步-建专家-bot">第 2 步 — 建专家 Bot</a></li><li class="d2"><a href="#第-3-步-接-grants">第 3 步 — 接 grants</a></li><li class="d3"><a href="#像配置小型生产系统一样配置权限">像配置小型生产系统一样配置权限</a></li><li class="d2"><a href="#第-4-步-汇总-thread">第 4 步 — 汇总 thread</a></li><li class="d2"><a href="#第-5-步-节奏-组织的心跳">第 5 步 — 节奏 = 组织的心跳</a></li><li class="d2"><a href="#第-6-步-bot-间协议-botspeak">第 6 步 — Bot 间协议（BotSpeak）</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#坑">坑</a></li><li class="d2"><a href="#自检">自检</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
 <h1>指南 4 — 多 Bot 组织</h1>
 <p><strong>目标：</strong> 一个跑整个业务单元的 Bot 层级——一个编排者向专家 Bot 委派，一个人类通过单一每日 thread 做决策。
 <strong>级别：</strong> 高级
@@ -119,6 +119,71 @@ staging ──► PM Bot reports status in channel
 </code></pre>
 <p>grant 按窄批准：编排者能读和发消息给专家；专家之间不必互达。</p>
 <p><strong>11/20 权限模型。</strong> 共享 Bot 和 service user 现在只能看到你显式授予的资源——repo、密钥、plugin、playbook、skill 和 MCP server 都按 Bot 逐个授权，session 也带自己的分享/隐私开关。接线前先读<a href="https://docs.devin.ai/work-with-devin/bots/access-and-security">访问与安全文档</a>：能给专家发消息却读不到它 repo 的 Bot，实际上接不住交接。</p>
+<h3 id="像配置小型生产系统一样配置权限">像配置小型生产系统一样配置权限<a class="hlink" href="#像配置小型生产系统一样配置权限" aria-hidden="true">#</a></h3>
+<p>官方权限模型把三种很容易混淆的权力分开：</p>
+<table>
+<thead>
+<tr>
+<th>权限级别</th>
+<th>能做什么</th>
+<th>应该给谁</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Can use</strong></td>
+<td>给 Bot 发消息并指挥它的 session；这些 session 使用 Bot 自己的 connections 和 secrets，同时还能读 Bot 的对话、memory 和它启动的 session</td>
+<td>需要结果的操作者</td>
+</tr>
+<tr>
+<td><strong>Can configure</strong></td>
+<td>修改 instructions、connections、plugins 和 secrets</td>
+<td>Bot 的维护者</td>
+</tr>
+<tr>
+<td><strong>Can share</strong></td>
+<td>决定谁还能 use、configure 或 share 这个 Bot</td>
+<td>对权限审查负责的 owner</td>
+</tr>
+</tbody>
+</table>
+<p>这三级权限互不包含，不要默认把三种都发给同一个人。</p>
+<p>Bot 的 session 使用 Bot 自己的 connections 和 secrets，而不是发消息那个人的。这既保证了共享 Bot 对所有人行为一致，也意味着过度授权风险更高。上线前，为每个 Bot 写一行 provisioning 表：</p>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>最小决策</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>职责边界</td>
+<td>一个能命名的职责，而不是“工程”</td>
+</tr>
+<tr>
+<td>Repos 与 MCP/plugins</td>
+<td>只给工作真正需要的面</td>
+</tr>
+<tr>
+<td>Secrets</td>
+<td>只有这个 Bot 该调用的服务才放 Bot-specific secrets；记住组织级 secrets 默认已经对 Bot 可用</td>
+</tr>
+<tr>
+<td>人员权限</td>
+<td><code>use</code>、<code>configure</code>、<code>share</code> 三份名单分开</td>
+</tr>
+<tr>
+<td>Bot grants</td>
+<td>只给完成交接必需的 specialist read/message 权限</td>
+</tr>
+<tr>
+<td>审查节奏</td>
+<td>owner 每月审查 resources、个人 grants 和 secrets</td>
+</tr>
+</tbody>
+</table>
+<p>审查与撤销是设计的一部分，不是事后清理：能 share Bot 的人可以在 <strong>Resources</strong> 撤销 grants；成员可以移除自己授予的 sign-ins/plugins；让 Bot 移除权限前，它会先显示确认卡。PR 署名方面，fleet 初期优先保留默认的 Bot-authored PR 和 Bot 备注。<strong>Open pull requests as me</strong> 是每个人单独开启的，过早使用会让共享所有权更难审计。</p>
 <h2 id="第-4-步-汇总-thread">第 4 步 — 汇总 thread<a class="hlink" href="#第-4-步-汇总-thread" aria-hidden="true">#</a></h2>
 <p>这是最重要的一条指令——它把 20 个 Bot 的打扰折算成一个习惯：</p>
 <pre><code class="language-text">Collect every pending decision from the Bots you work with into one

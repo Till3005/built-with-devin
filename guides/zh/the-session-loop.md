@@ -61,6 +61,20 @@
 
 每份实战报告里都会出现的成本纪律：会话范围收窄、空闲会话杀掉（思考和等待都计费）、开舰队前查额度——100 Days 那位操盘手在 Bot 搭建两天里烧掉了**每周额度的 33%**（[实战报告](community-field-reports.md)）。社区实测的一条 Bots 专属提醒：给 Bot 的子会话接上*自己的*模型 key **并不能**阻止套餐周额度消耗——Bot 本体推理加云端算力仍然记在你的套餐上（[linux.do 实测](https://linux.do/t/topic/3225152)）。
 
+## 让下一个 session 更便宜——官方最佳实践闭环
+
+Session Insights 不只是事后分析器；官方最佳实践的重点是让它持续复利：
+
+1. 重要或复杂的 session 即使成功也要复盘——可复用的高质量 brief 往往藏在成功样本里。
+2. 把系统建议的改进 prompt 当作草稿。某个模式重复出现时，把它沉淀成 Skill，而不是下次重新输入。
+3. 定期审查 Knowledge Usage；发现误导性或过期 knowledge 就立刻删除或改写，因为一条坏 knowledge 会拖低整个团队的 session 质量。
+4. 如果同一类环境或配置建议反复出现，就修 machine setup / blueprint，不要靠 prompt 每次绕过去。
+5. 把有价值的 insights 写成团队 Skills，让组织一起学习，而不是只让 session 发起人受益。
+6. 如果 session 经常被评为 L/XL，先拆成更小、更聚焦的 session，再谈其他调优。
+
+社区实战报告从 fleet 侧给出了同一组约束。Ryan Carson 的一人 fleet 靠命名 playbook 和纸质 P0 列表扩展，因为瓶颈是*人的注意力*，不是 agent 吞吐量。100 Days 运营者则学到了成本侧教训：Bot 初始搭建两天就烧掉每周配额三分之一。合并成一条规则：放大 agent 规模前，先决定决策在哪里汇总、成本在哪里复盘、哪条重复经验应该升级成 Skill。
+
+
 ## 验收清单
 
 - [ ] 不开会话，你就能从 DeepWiki/Ask Devin 答出"X 在哪、谁调它"。

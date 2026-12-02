@@ -61,6 +61,20 @@ Toda sessão concluída ganha um **Session Insights** (menu **⋯ → Session in
 
 Higiene de custo presente em todo field report: escopo estreito por sessão, mate sessões ociosas (pensar e esperar ambos cobram), cheque a quota antes de soltar uma frota — o operador do 100 Days queimou **33% da quota semanal em dois dias** de setup de Bots ([field reports](community-field-reports.md)). Ressalva reportada pela comunidade específica de Bots: plugar sua *própria* chave de modelo nas sessões-filho de um Bot **não** impede a quota semanal do plano de drenar — o raciocínio do próprio Bot mais a computação em nuvem ainda cobram do plano ([relato no linux.do](https://linux.do/t/topic/3225152), zh).
 
+## Deixe a próxima sessão mais barata — o loop oficial de boas práticas
+
+Session Insights não é só um painel de autópsia; as boas práticas oficiais o tratam como um sistema que compõe aprendizado:
+
+1. Revise sessões importantes ou complexas mesmo quando deram certo — o brief reutilizável costuma estar escondido num sucesso.
+2. Trate o prompt melhorado sugerido como rascunho. Quando um padrão se repetir, salve-o como Skill em vez de digitá-lo de novo.
+3. Audite a aba Knowledge Usage e remova ou reescreva knowledge enganosa rapidamente; um item desatualizado pode degradar sessões do time inteiro.
+4. Quando a mesma recomendação de ambiente/configuração continuar aparecendo, corrija o machine setup/blueprint em vez de contornar o problema no prompt.
+5. Compartilhe insights úteis como Skills do time, para que a organização aprenda — não apenas o dono da sessão.
+6. Se as sessões caírem repetidamente em L/XL, divida o trabalho em sessões menores e focadas antes de ajustar qualquer outra coisa.
+
+Os relatos da comunidade apontam as mesmas restrições no lado das frotas. A frota solo de Ryan Carson escalou com playbooks nomeados e uma lista P0 em papel porque o gargalo era a *atenção humana*, não a vazão dos agentes. O operador do 100 Days aprendeu o lado do custo: a configuração inicial dos Bots queimou um terço da cota semanal em dois dias. A regra combinada: antes de escalar agentes, decida onde decisões se acumulam, onde custo é revisto e qual aprendizado repetido vira Skill.
+
+
 ## Checklist de verificação
 
 - [ ] Você responde "onde mora X e quem o chama" pelo DeepWiki/Ask Devin *sem* abrir sessão.

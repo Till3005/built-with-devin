@@ -1,0 +1,43 @@
+{
+  "purpose": "Evidence matrix for curriculum best-practice upgrades. Official references define product behavior; community reports supply operating evidence and failure modes.",
+  "updated": "2026-12-03",
+  "practices": [
+    {
+      "practice": "Inspect complex sessions and turn repeated prompt improvements into Skills",
+      "official": [
+        "https://docs.devin.ai/product-guides/session-insights.md",
+        "https://docs.devin.ai/product-guides/skills.md"
+      ],
+      "community": [
+        "Lenny/Ryan Carson fleet report: attention bottleneck managed through named playbooks and P0 list"
+      ]
+    },
+    {
+      "practice": "Split repeated L/XL sessions into smaller focused sessions",
+      "official": [
+        "https://docs.devin.ai/product-guides/session-insights.md"
+      ],
+      "community": [
+        "100 Days operator quota report: setup work can consume weekly quota quickly"
+      ]
+    },
+    {
+      "practice": "Provision Bot access by separating use/configure/share",
+      "official": [
+        "https://docs.devin.ai/work-with-devin/bots/access-and-security.md"
+      ],
+      "community": [
+        "SuperJennyStack orchestrator pattern: narrow handoffs through an orchestrator"
+      ]
+    },
+    {
+      "practice": "Treat Bot connections and secrets as Bot-owned production configuration",
+      "official": [
+        "https://docs.devin.ai/work-with-devin/bots/connections.md"
+      ],
+      "community": [
+        "Multi-Bot field reports: shared behavior depends on consistent Bot-held grants"
+      ]
+    }
+  ]
+}

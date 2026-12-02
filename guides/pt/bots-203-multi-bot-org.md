@@ -69,6 +69,32 @@ Aprove grants de forma estreita: o orquestrador lê e manda mensagem aos especia
 
 **Modelo de acesso de 20/11.** Bots compartilhados e service users agora só enxergam recursos explicitamente concedidos — repos, segredos, plugins, playbooks, skills e servidores MCP têm escopo por Bot, e sessões carregam controles próprios de compartilhamento/privacidade. Leia [acesso e segurança](https://docs.devin.ai/work-with-devin/bots/access-and-security) antes de ligar a org: um Bot que manda mensagem a um especialista mas não lê o repo dele não pega o handoff de verdade.
 
+### Provisione acesso como um pequeno sistema de produção
+
+O modelo oficial separa três poderes que uma frota tende a misturar:
+
+| Nível de acesso | O que permite | Para quem |
+| --- | --- | --- |
+| **Can use** | Enviar mensagens ao Bot e dirigir sessões que usam as connections e secrets do próprio Bot; inclui ler conversa, memória e sessões do Bot | Operadores que precisam do resultado |
+| **Can configure** | Alterar instructions, connections, plugins e secrets | O mantenedor do Bot |
+| **Can share** | Decidir quem mais pode usar, configurar ou compartilhar o Bot | O owner responsável pela revisão de acesso |
+
+Nenhum nível implica os outros. Não conceda os três por padrão.
+
+As sessões do Bot usam as connections e secrets do Bot, não as de quem enviou a mensagem. É isso que torna o comportamento de um Bot compartilhado consistente — e também o que torna excesso de permissão perigoso. Antes do rollout, escreva uma linha de provisionamento por Bot:
+
+| Campo | Decisão mínima |
+| --- | --- |
+| Fronteira do trabalho | Uma responsabilidade nomeada, não “engenharia” |
+| Repos e MCP/plugins | Só as superfícies exigidas pelo trabalho |
+| Secrets | Secrets específicas do Bot para serviços que só ele deve chamar; lembre que org secrets já ficam disponíveis aos Bots |
+| Acesso humano | Listas separadas de `use`, `configure` e `share` |
+| Grants entre Bots | Read/message apenas nos especialistas necessários ao handoff |
+| Cadência de revisão | Owner revisa resources, grants pessoais e secrets todo mês |
+
+Revisão e revogação fazem parte do desenho, não são limpeza posterior: quem pode compartilhar o Bot revoga grants em **Resources**; membros removem sign-ins/plugins que eles mesmos concederam; ao pedir remoção ao Bot, um cartão de confirmação aparece antes da mudança. Para provenance de PRs, prefira no início o padrão de PRs assinados pelo Bot com a nota do Bot. **Open pull requests as me** é individual por pessoa e pode dificultar auditoria da propriedade compartilhada se ligado cedo demais.
+
+
 ## Passo 4 — A thread consolidada
 
 Esta é a instrução mais importante — converte interrupções de 20 Bots num hábito só:
