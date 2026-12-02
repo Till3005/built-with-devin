@@ -68,6 +68,7 @@ Automação cron (Guia 6): puxar os traces da semana → agrupar → para cada c
 
 ## Fontes
 
+- [Testes e gravações em vídeo](https://docs.devin.ai/work-with-devin/testing-and-recordings) — a superfície oficial de verificação para evidência comportamental de ponta a ponta
 - [Living Evals: an eval suite that grows from production](https://www.rox.com/articles/living-evals-an-eval-suite-that-grows-from-production) — a metodologia completa
 - [Thread de lançamento da Rox](https://x.com/rox_ai/status/2110779380666617997)
 - Relacionado: [Guia 13 — Cookbook oficial](official-cookbook.md) · [Guia 6 — Automações](automations-101-event-driven.md)

@@ -18,6 +18,7 @@ COVERAGE = ROOT / "ops" / "curriculum" / "coverage.json"
 SOURCE_DATES = ROOT / "ops" / "curriculum" / "source-dates.json"
 VALID_STATUSES = {"covered", "partial", "gap", "watch"}
 GUIDE_LINK = re.compile(r"guides/[a-z0-9/-]+\.mdx?\b")
+OFFICIAL_SOURCE = re.compile(r"^https://(?:docs\.devin\.ai|devin\.ai|learndevin\.com|cognition\.com|github\.com/CognitionAI)(?:[/?#]|$)")
 
 REQUIRED_MARKERS = {
     "goal": "**Goal:**",
@@ -35,6 +36,10 @@ REQUIRED_HEADINGS = {
 
 def guide_links(md_text):
     return sorted(set(GUIDE_LINK.findall(md_text)))
+
+
+def has_official_source(text):
+    return any(OFFICIAL_SOURCE.match(url) for url in re.findall(r"https?://[^)\s>]+", text))
 
 
 def english_guide_number(text):
@@ -96,6 +101,8 @@ def audit_guides():
         for name, marker in REQUIRED_MARKERS.items():
             if marker not in text:
                 errors.append(f"{rel}: missing {name} marker {marker!r}")
+        if not has_official_source(text):
+            errors.append(f"{rel}: missing official product documentation source")
         structural = structural_text(text)
         for name, pattern in REQUIRED_HEADINGS.items():
             if not pattern.search(structural):
@@ -121,6 +128,8 @@ def audit_guides():
                 errors.append(
                     f"{translated.relative_to(ROOT)}: section count does not match {rel}"
                 )
+            if not has_official_source(translated_text):
+                errors.append(f"{translated.relative_to(ROOT)}: missing official product documentation source")
 
     for number, paths in sorted(numbers.items()):
         if len(paths) > 1:
@@ -198,8 +207,12 @@ def audit_coverage():
             errors.append(f"coverage matrix {label}: invalid status {row.get('status')!r}")
         if row.get("priority") not in {"P0", "P1", "P2"}:
             errors.append(f"coverage matrix {label}: invalid priority {row.get('priority')!r}")
-        if not row.get("official_sources"):
+        official_sources = row.get("official_sources", [])
+        if not official_sources and not row.get("evidence_only"):
             errors.append(f"coverage matrix {label}: missing official_sources")
+        for url in official_sources:
+            if not OFFICIAL_SOURCE.match(url):
+                errors.append(f"coverage matrix {label}: non-official URL in official_sources: {url}")
 
         guides = row.get("guides", [])
         if not isinstance(guides, list):

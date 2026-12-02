@@ -101,5 +101,6 @@ Uma página fintech crua (`index.html`, fonte padrão), um brief estilo Spraycas
 
 ## Fontes
 
+- [Instruindo o Devin com eficácia](https://docs.devin.ai/essential-guidelines/instructing-devin-effectively) — orientação oficial para direção precisa e iterativa
 - [Designing the Spraycash UI with Kimi K3 in Devin](https://dev.to/ibrahimpima/designing-the-spraycash-ui-with-kimi-k3-in-devin-4l2f) — prompts completos e histórico de iteração
 - Relacionado: [built-with-devin — patterns](https://github.com/Till3005/built-with-devin#patterns--write-ups)

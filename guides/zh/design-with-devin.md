@@ -101,5 +101,6 @@ Spraycash 的圆环、云层、交错入场全部按这个精度指定——交�
 
 ## Sources
 
+- [高效指导 Devin](https://docs.devin.ai/essential-guidelines/instructing-devin-effectively) — 官方关于精确、迭代式指令的说明
 - [Designing the Spraycash UI with Kimi K3 in Devin](https://dev.to/ibrahimpima/designing-the-spraycash-ui-with-kimi-k3-in-devin-4l2f) — 全部 prompt 与迭代记录
 - 相关：[built-with-devin — patterns](https://github.com/Till3005/built-with-devin#patterns--write-ups)

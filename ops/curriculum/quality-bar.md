@@ -8,10 +8,11 @@ A guide is excellent when it is:
 
 1. **Correct.** It matches current official documentation or clearly states the observed exception.
 2. **Evidence-backed.** Every non-obvious claim links to official documentation, a named deployment, or a reproducible artifact.
-3. **Reproducible.** A learner can follow the steps and know what evidence should appear.
-4. **Bounded.** It states prerequisites, cost, risk, and what not to do.
-5. **Useful in sequence.** It names what to read before and what the learner can do next.
-6. **Native in each language.** The Chinese, Japanese, and Portuguese versions are written for their readers, not translated word for word.
+3. **Officially anchored.** A guide that teaches a product surface links the corresponding official documentation in its Sources section; community examples may supply the deployment evidence, but they do not replace the product reference.
+4. **Reproducible.** A learner can follow the steps and know what evidence should appear.
+5. **Bounded.** It states prerequisites, cost, risk, and what not to do.
+6. **Useful in sequence.** It names what to read before and what the learner can do next.
+7. **Native in each language.** The Chinese, Japanese, and Portuguese versions are written for their readers, not translated word for word.
 
 ## Required guide shape
 

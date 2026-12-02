@@ -101,5 +101,6 @@ A bare fintech page (`index.html`, default sans-serif), one Spraycash-style brie
 
 ## Sources
 
+- [Instructing Devin effectively](https://docs.devin.ai/essential-guidelines/instructing-devin-effectively) — official guidance for precise, iterative direction
 - [Designing the Spraycash UI with Kimi K3 in Devin](https://dev.to/ibrahimpima/designing-the-spraycash-ui-with-kimi-k3-in-devin-4l2f) — full prompts and iteration history
 - Related: [built-with-devin — patterns](https://github.com/Till3005/built-with-devin#patterns--write-ups)

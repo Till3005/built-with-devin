@@ -101,5 +101,6 @@ Spraycash のリング、雲、段階的出現はすべてこのレベルで指�
 
 ## 出典
 
+- [Devin を効果的に指示する](https://docs.devin.ai/essential-guidelines/instructing-devin-effectively) — 正確で反復的なディレクションに関する公式ガイド
 - [Designing the Spraycash UI with Kimi K3 in Devin](https://dev.to/ibrahimpima/designing-the-spraycash-ui-with-kimi-k3-in-devin-4l2f) — 全プロンプトと反復履歴
 - 関連：[built-with-devin — パターン](https://github.com/Till3005/built-with-devin#patterns--write-ups)

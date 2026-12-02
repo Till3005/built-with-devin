@@ -68,6 +68,7 @@ cron 自動化（ガイド 6）：その週のトレースを取得 → グル�
 
 ## 出典
 
+- [テストと動画記録](https://docs.devin.ai/work-with-devin/testing-and-recordings) — エンドツーエンド挙動の公式検証サーフェス
 - [Living Evals: an eval suite that grows from production](https://www.rox.com/articles/living-evals-an-eval-suite-that-grows-from-production) — 完全な方法論
 - [Rox ローンチスレッド](https://x.com/rox_ai/status/2110779380666617997)
 - 関連：[ガイド 13 — 公式クックブック](official-cookbook.md) · [ガイド 6 — 自動化](automations-101-event-driven.md)

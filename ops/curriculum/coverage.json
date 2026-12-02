@@ -351,14 +351,17 @@
       "id": "design-work",
       "area": "Art-direct design and visual work through Devin",
       "official_sources": [
-        "https://dev.to/ibrahimpima/designing-the-spraycash-ui-with-kimi-k3-in-devin-4l2f"
+        "https://docs.devin.ai/essential-guidelines/instructing-devin-effectively"
       ],
       "guides": [
         "guides/design-with-devin.md"
       ],
       "status": "covered",
       "priority": "P2",
-      "notes": "Useful role-expanding guide."
+      "notes": "Useful role-expanding guide. Community examples remain evidence, not the product-surface authority.",
+      "evidence_sources": [
+        "https://dev.to/ibrahimpima/designing-the-spraycash-ui-with-kimi-k3-in-devin-4l2f"
+      ]
     },
     {
       "id": "dynamic-workflows",
@@ -376,15 +379,17 @@
     {
       "id": "field-reports",
       "area": "Learn from named field reports, wins, failures, and published numbers",
-      "official_sources": [
-        "https://github.com/Till3005/built-with-devin"
-      ],
+      "official_sources": [],
       "guides": [
         "guides/community-field-reports.md"
       ],
       "status": "covered",
       "priority": "P1",
-      "notes": "Should consume newly verified registry entries continuously."
+      "notes": "Should consume newly verified registry entries continuously.",
+      "evidence_only": true,
+      "evidence_sources": [
+        "https://github.com/Till3005/built-with-devin"
+      ]
     }
   ]
 }

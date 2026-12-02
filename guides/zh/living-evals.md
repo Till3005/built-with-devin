@@ -68,6 +68,7 @@ cron automation（指南 6）：拉本周 traces → 分组 → 对每个覆盖�
 
 ## 来源
 
+- [测试与视频录制](https://docs.devin.ai/work-with-devin/testing-and-recordings) — 官方的端到端行为证据验证界面
 - [Living Evals: an eval suite that grows from production](https://www.rox.com/articles/living-evals-an-eval-suite-that-grows-from-production)——完整方法论
 - [Rox 发布串](https://x.com/rox_ai/status/2110779380666617997)
 - 相关：[指南 13 — 官方 cookbook](official-cookbook.md) · [指南 6 — Automations](automations-101-event-driven.md)

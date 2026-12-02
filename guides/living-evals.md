@@ -68,6 +68,7 @@ Cron automation (Guide 6): pull the week's traces → group → for each under-c
 
 ## Sources
 
+- [Testing & Video Recordings](https://docs.devin.ai/work-with-devin/testing-and-recordings) — the official verification surface for end-to-end behavior evidence
 - [Living Evals: an eval suite that grows from production](https://www.rox.com/articles/living-evals-an-eval-suite-that-grows-from-production) — the full methodology
 - [Rox launch thread](https://x.com/rox_ai/status/2110779380666617997)
 - Related: [Guide 13 — Official cookbook](official-cookbook.md) · [Guide 6 — Automations](automations-101-event-driven.md)
