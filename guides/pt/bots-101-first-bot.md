@@ -128,6 +128,21 @@ Duas coisas que os posts de lançamento pulam e a documentação explicita:
 
 Apenas o criador e papéis com Manage Bots veem Archive/Delete. Em planos Enterprise, `Use Bots` / `Manage Bots` / `Manage Bots across the enterprise` são permissões separadas em papéis personalizados.
 
+## Provisione connections antes da primeira execução real
+
+Use a página **Connections** do Bot, não a configuração da sua sessão pessoal:
+
+1. Clique em **Add connection** e escolha apenas o MCP server ou plugin exigido pelo outcome.
+2. Decida com qual identidade o Bot agirá. Seu sign-in faz o Bot agir como você; para Bots compartilhados ou de produção, prefira service account ou uma conta do próprio Bot.
+3. Mantenha um sign-in por connection. Se já houver um sign-in válido de outro membro, só substitua quando a transferência de ownership for intencional.
+4. Trate personal plugins como dependência do membro que os instalou. Para Bots de produção, migre fluxos necessários para um plugin da organização ou documente owner e caminho de substituição.
+5. Quando o Bot pedir uma connection ausente no chat, aprove apenas o necessário para aquele trabalho. Não use **Connect all your plugins and MCPs** em produção, a menos que você realmente queira copiar todos os sign-ins pessoais existentes para o alcance do Bot.
+6. Faça smoke test em cada superfície: uma ação MCP read-only, uma ação de escrita dentro do escopo e uma ação que deve falhar por estar fora do escopo.
+7. Em Slack, instale/use o app Slack do próprio Bot e teste um @-mention no canal pretendido. Em iMessage, envie uma instrução pequena e limitada do telefone e verifique se a resposta volta na mesma thread. Nenhuma dessas superfícies deve ampliar o acesso do Bot.
+
+O artefato de aceite é um mapa de connections com owner, identidade, escopo, expiração/rotação, revogação e resultado do smoke test em cada linha.
+
+
 ## Exercício de governança pré-compartilhamento — acesso, secrets e templates
 
 Execute antes do primeiro colega usar o Bot e repita mensalmente em Bots de produção. O exercício produz três artefatos; se faltar um, o Bot não está pronto para compartilhar.
@@ -175,4 +190,5 @@ As regras de governança de templates são estritas porque links públicos embut
 - [Devin Bots — docs](https://docs.devin.ai/work-with-devin/bots)
 - [Introducing Devin Bots](https://devin.ai/blog/introducing-devin-bots)
 - Próximo: [Guia 2 — Bot product-owner](bots-201-product-owner.md) · Ver também: [Guia 19 — O loop da sessão](the-session-loop.md) (pesquisar → delegar → revisar → aprender)
+- [Bot connections and secrets](https://docs.devin.ai/work-with-devin/bots/connections) + [Bot access and security](https://docs.devin.ai/work-with-devin/bots/access-and-security) — connection identity, sign-ins, plugins, grants, and revocation
 - [Devin Memory and Dreaming](https://docs.devin.ai/product-guides/memory) — memória pessoal vs Bot, Dreaming diário, controles de admin

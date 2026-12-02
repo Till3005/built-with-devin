@@ -128,6 +128,21 @@ Bot が何かを報告したら **Needs you**（チャット上部）を開く�
 
 Archive/Delete を見られるのは作成者と Manage Bots 権限を持つロールのみ。Enterprise プランでは `Use Bots` / `Manage Bots` / `Manage Bots across the enterprise` がカスタムロール内の独立した権限。
 
+## 最初の本番実行前に connections をプロビジョニングする
+
+個人 session の設定ではなく、Bot の **Connections** ページを使います。
+
+1. **Add connection** をクリックし、outcome に必要な MCP server または plugin だけを選びます。
+2. Bot が誰の identity で動くかを決めます。あなたの sign-in なら Bot はあなたとして動きます。共有 Bot や production Bot では service account または Bot 自身のアカウントを優先します。
+3. connection ごとに sign-in は 1 つに保ちます。別メンバーの有効な sign-in が付いている場合、所有権の移転が意図的でない限り置き換えません。
+4. personal plugins は install したメンバーへの依存として扱います。production Bot に必要な workflow は organization-owned plugin に移すか、owner と代替 path を文書化します。
+5. Bot が chat で不足 connection を求めたら、その職務に必要なものだけを承認します。production Bot で **Connect all your plugins and MCPs** を使うのは、既存の personal sign-in すべてを Bot の reach に入れる意図がある場合だけです。
+6. 各 surface を smoke test します。read-only MCP action 1 件、scope 内 write action 1 件、scope 外で失敗すべき action 1 件です。
+7. Slack では Bot 専用 Slack app を install/use し、対象 channel で @-mention を 1 回テストします。iMessage では携帯から bounded instruction を 1 件送り、同じ thread に返答が来ることを確認します。どちらの入口も Bot のアクセス範囲を広げてはいけません。
+
+合格 artifact は connection map です。各行に owner、identity、scope、expiration/rotation path、revoke path、smoke-test 結果があります。
+
+
 ## 共有前ガバナンス演習——アクセス、secrets、テンプレート
 
 最初の teammate が Bot を使う前に実行し、production Bot では毎月繰り返します。この演習では 3 つの artifact を作ります。1 つでも欠けていれば共有準備は未完了です。
@@ -175,4 +190,5 @@ Archive/Delete を見られるのは作成者と Manage Bots 権限を持つロ�
 - [Devin Bots — ドキュメント](https://docs.devin.ai/work-with-devin/bots)
 - [Introducing Devin Bots](https://devin.ai/blog/introducing-devin-bots)
 - 次：[ガイド 2 — プロダクトオーナー Bot](bots-201-product-owner.md) · 関連：[ガイド 19 — セッションの全ループ](the-session-loop.md)（リサーチ → 委任 → レビュー → 学習）
+- [Bot connections and secrets](https://docs.devin.ai/work-with-devin/bots/connections) + [Bot access and security](https://docs.devin.ai/work-with-devin/bots/access-and-security) — connection identity, sign-ins, plugins, grants, and revocation
 - [Devin Memory and Dreaming](https://docs.devin.ai/product-guides/memory) — 個人 memory vs Bot memory、日次 Dreaming、管理者制御

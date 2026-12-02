@@ -47,7 +47,7 @@
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← ガイド</a> · <a data-lang-link="en" href="../bots-101-first-bot.html">English</a> · <a data-lang-link="pt" href="../pt/bots-101-first-bot.html">Português</a> · <a data-lang-link="zh" href="../zh/bots-101-first-bot.html">中文</a></p>
 <div class="guide-meta"><span class="meta-chip">ここから</span><span class="meta-chip">更新 2026-12-03</span></div>
-<details class="toc" open><summary>このページの目次</summary><ol><li class="d2"><a href="#bot-とは">Bot とは</a></li><li class="d2"><a href="#ステップ-1-作成する">ステップ 1 — 作成する</a></li><li class="d2"><a href="#ステップ-2-成果を割り当てる">ステップ 2 — 成果を割り当てる</a></li><li class="d3"><a href="#限定された最初の任務">限定された最初の任務</a></li><li class="d2"><a href="#ステップ-3-一緒に働く">ステップ 3 — 一緒に働く</a></li><li class="d2"><a href="#ステップ-4-マイクロ管理ではなくメモリで操る">ステップ 4 — マイクロ管理ではなくメモリで操る</a></li><li class="d2"><a href="#共有する前に-アクセスと使用量">共有する前に——アクセスと使用量</a></li><li class="d2"><a href="#ステップ-5-働く場所に置く">ステップ 5 — 働く場所に置く</a></li><li class="d2"><a href="#ステップ-6-スケジュールとモード">ステップ 6 — スケジュールとモード</a></li><li class="d2"><a href="#ライフサイクル">ライフサイクル</a></li><li class="d2"><a href="#共有前ガバナンス演習-アクセス-secrets-テンプレート">共有前ガバナンス演習——アクセス、secrets、テンプレート</a></li><li class="d2"><a href="#検証チェックリスト">検証チェックリスト</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#理解度チェック">理解度チェック</a></li><li class="d2"><a href="#出典">出典</a></li></ol></details>
+<details class="toc" open><summary>このページの目次</summary><ol><li class="d2"><a href="#bot-とは">Bot とは</a></li><li class="d2"><a href="#ステップ-1-作成する">ステップ 1 — 作成する</a></li><li class="d2"><a href="#ステップ-2-成果を割り当てる">ステップ 2 — 成果を割り当てる</a></li><li class="d3"><a href="#限定された最初の任務">限定された最初の任務</a></li><li class="d2"><a href="#ステップ-3-一緒に働く">ステップ 3 — 一緒に働く</a></li><li class="d2"><a href="#ステップ-4-マイクロ管理ではなくメモリで操る">ステップ 4 — マイクロ管理ではなくメモリで操る</a></li><li class="d2"><a href="#共有する前に-アクセスと使用量">共有する前に——アクセスと使用量</a></li><li class="d2"><a href="#ステップ-5-働く場所に置く">ステップ 5 — 働く場所に置く</a></li><li class="d2"><a href="#ステップ-6-スケジュールとモード">ステップ 6 — スケジュールとモード</a></li><li class="d2"><a href="#ライフサイクル">ライフサイクル</a></li><li class="d2"><a href="#最初の本番実行前に-connections-をプロビジョニングする">最初の本番実行前に connections をプロビジョニングする</a></li><li class="d2"><a href="#共有前ガバナンス演習-アクセス-secrets-テンプレート">共有前ガバナンス演習——アクセス、secrets、テンプレート</a></li><li class="d2"><a href="#検証チェックリスト">検証チェックリスト</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#理解度チェック">理解度チェック</a></li><li class="d2"><a href="#出典">出典</a></li></ol></details>
 <h1>ガイド 1 — 初めての Bot</h1>
 <p><strong>目標：</strong> 成果（アウトカム）を所有する Devin Bot を作成し、以降のすべてのガイドの基礎となる 6 つの機構を学ぶ。
 <strong>レベル：</strong> ここから始める · <strong>所要時間：</strong> 約15分
@@ -231,6 +231,18 @@ and any decision you need from me.
 </tbody>
 </table>
 <p>Archive/Delete を見られるのは作成者と Manage Bots 権限を持つロールのみ。Enterprise プランでは <code>Use Bots</code> / <code>Manage Bots</code> / <code>Manage Bots across the enterprise</code> がカスタムロール内の独立した権限。</p>
+<h2 id="最初の本番実行前に-connections-をプロビジョニングする">最初の本番実行前に connections をプロビジョニングする<a class="hlink" href="#最初の本番実行前に-connections-をプロビジョニングする" aria-hidden="true">#</a></h2>
+<p>個人 session の設定ではなく、Bot の <strong>Connections</strong> ページを使います。</p>
+<ol>
+<li><strong>Add connection</strong> をクリックし、outcome に必要な MCP server または plugin だけを選びます。</li>
+<li>Bot が誰の identity で動くかを決めます。あなたの sign-in なら Bot はあなたとして動きます。共有 Bot や production Bot では service account または Bot 自身のアカウントを優先します。</li>
+<li>connection ごとに sign-in は 1 つに保ちます。別メンバーの有効な sign-in が付いている場合、所有権の移転が意図的でない限り置き換えません。</li>
+<li>personal plugins は install したメンバーへの依存として扱います。production Bot に必要な workflow は organization-owned plugin に移すか、owner と代替 path を文書化します。</li>
+<li>Bot が chat で不足 connection を求めたら、その職務に必要なものだけを承認します。production Bot で <strong>Connect all your plugins and MCPs</strong> を使うのは、既存の personal sign-in すべてを Bot の reach に入れる意図がある場合だけです。</li>
+<li>各 surface を smoke test します。read-only MCP action 1 件、scope 内 write action 1 件、scope 外で失敗すべき action 1 件です。</li>
+<li>Slack では Bot 専用 Slack app を install/use し、対象 channel で @-mention を 1 回テストします。iMessage では携帯から bounded instruction を 1 件送り、同じ thread に返答が来ることを確認します。どちらの入口も Bot のアクセス範囲を広げてはいけません。</li>
+</ol>
+<p>合格 artifact は connection map です。各行に owner、identity、scope、expiration/rotation path、revoke path、smoke-test 結果があります。</p>
 <h2 id="共有前ガバナンス演習-アクセス-secrets-テンプレート">共有前ガバナンス演習——アクセス、secrets、テンプレート<a class="hlink" href="#共有前ガバナンス演習-アクセス-secrets-テンプレート" aria-hidden="true">#</a></h2>
 <p>最初の teammate が Bot を使う前に実行し、production Bot では毎月繰り返します。この演習では 3 つの artifact を作ります。1 つでも欠けていれば共有準備は未完了です。</p>
 <table>
@@ -298,6 +310,7 @@ and any decision you need from me.
 </li>
 <li><a href="https://devin.ai/blog/introducing-devin-bots">Introducing Devin Bots</a></li>
 <li>次：<a href="bots-201-product-owner.html">ガイド 2 — プロダクトオーナー Bot</a> · 関連：<a href="the-session-loop.html">ガイド 19 — セッションの全ループ</a>（リサーチ → 委任 → レビュー → 学習）</li>
+<li><a href="https://docs.devin.ai/work-with-devin/bots/connections">Bot connections and secrets</a> + <a href="https://docs.devin.ai/work-with-devin/bots/access-and-security">Bot access and security</a> — connection identity, sign-ins, plugins, grants, and revocation</li>
 <li><a href="https://docs.devin.ai/product-guides/memory">Devin Memory and Dreaming</a> — 個人 memory vs Bot memory、日次 Dreaming、管理者制御</li>
 </ul>
 <section class="related"><h3>同じステージ — ステージ0 · 基礎</h3><p><a href="talking-to-devin.html">ガイド 18 — Devin への伝え方：プロンプトの教義</a> · <a href="the-session-loop.html">ガイド 19 — セッションの全ループ：リサーチ、委任、レビュー、そしてコスト</a> · <a href="devin-desktop.html">ガイド 17 — Devin Desktop</a> · <a href="devin-cli.html">ガイド 12 — Devin CLI と拡張性</a> · <a href="official-cookbook.html">ガイド 13 — 公式ユースケース・クックブック</a></p></section>
