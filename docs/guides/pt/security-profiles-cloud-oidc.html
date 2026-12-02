@@ -338,6 +338,7 @@
 </tr>
 </tbody>
 </table>
+<p>Para evidência de auditoria do lado Devin, use as APIs v3 de audit-log em vez de screenshots. Um service user ou personal access token precisa de <code>ViewAccountAuditLogs</code> no nível enterprise. Consulte o endpoint enterprise ou <code>/v3/enterprise/organizations/{org_id}/audit-logs</code> da organização relevante. Use filtros <code>time_after</code>/<code>time_before</code> em Unix seconds; o intervalo máximo é 100 dias. A evidência de aceite é uma consulta/exportação salva mostrando o evento admin/security revisado — por exemplo guardrail violation, mudança de permissão ou ação de automation — e o owner que revisou. Se precisar de retenção em SIEM, exporte em agenda em vez de tratar a API como arquivo morto.</p>
 <p>Cadência operacional: profiles privilegiados semanalmente durante rollout, grants de Bots de produção mensalmente, e pisos enterprise mandatory trimestralmente ou após incidente. Uma revisão de segurança sem mudança de allowlist, grant revogado, secret rotacionada ou exceção documentada está incompleta.</p>
 <h2 id="verify-it">Verify it<a class="hlink" href="#verify-it" aria-hidden="true">#</a></h2>
 <p>Checks no lado Devin:</p>
@@ -389,7 +390,12 @@
 <li><a href="https://docs.devin.ai/product-guides/oidc">Cloud Authentication with OIDC — documentação oficial</a></li>
 <li><a href="https://docs.devin.ai/api-reference/v3/security-profiles/list-organizations-security-profiles">Security Profiles API — referência oficial</a></li>
 <li><a href="https://github.com/CognitionAI/actions">CognitionAI actions repository</a></li>
-<li><a href="https://docs.devin.ai/cloud/outposts/overview">Devin Outposts overview</a></li>
+<li>
+<p><a href="https://docs.devin.ai/cloud/outposts/overview">Devin Outposts overview</a></p>
+</li>
+<li>
+<p><a href="https://docs.devin.ai/api-reference/v3/audit-logs/organizations-audit-logs.md">Organization audit logs</a> + <a href="https://docs.devin.ai/api-reference/v3/audit-logs/enterprise-audit-logs.md">enterprise audit logs</a> — permissões e filtros de tempo da API de auditoria</p>
+</li>
 </ul>
 <h2 id="changelog">Changelog<a class="hlink" href="#changelog" aria-hidden="true">#</a></h2>
 <ul>

@@ -86,6 +86,9 @@
 | 每月 | 审计 playbooks、knowledge、templates、shared Bots | 删除误导 knowledge；把可复用 prompt 改进转成 Skills/templates |
 | 每季度 | 审查企业安全 floor、mandatory profiles、admin roles、事故例外 | 每个例外都有 owner、到期时间和回滚路径 |
 
+**用户 provisioning 控制。** 显式选择 provisioning 模型。login-based provisioning 只在首次登录时创建用户，退出要手动处理；SCIM 会在首次登录前创建用户/组，实时同步组成员，并在 IdP 停用用户时立即移除 enterprise membership。启用 SCIM 时要关闭 login-based JIT provisioning，避免登录时 group sync 与 SCIM 冲突。验收测试：创建一个测试用户和测试组，把组映射到目标 org/role，确认用户在首次登录前已存在；随后 deprovision，并确认访问立即移除且不需要再等一次登录。
+
+
 只有 owner 不靠手工查询就能回答四个问题，rollout 才算处于 admin 控制下：什么用量在上升、哪个 surface 正在毕业、当前有哪些安全例外、哪个重复失败正在通过 setup 而不是 prompt 修复。
 
 
@@ -111,3 +114,4 @@
 - [Devin for Databricks Migrations](https://devin.ai/blog/devin-for-databricks-migrations)——Zeb 周期，以及另一起 142 对象能源企业迁移
 - [built-with-devin — 企业索引](https://github.com/Till3005/built-with-devin#enterprise-deployments) — 登记表里的已核验案例表
 - [Devin for Admins](https://learndevin.com/course/devin-for-admins) — 官方 11 课管理员课程：蓝图层级、密钥态势、ACU 治理、推广分析（课程免费，考试需 Enterprise）
+- [SSO onboarding](https://docs.devin.ai/enterprise/security-access/sso/guide.md) + [SCIM setup](https://docs.devin.ai/enterprise/security-access/scim.md)——login-based vs SCIM provisioning 与 IdP 组同步

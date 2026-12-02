@@ -215,6 +215,9 @@ devin-oidc token --audience my-api --subject-keys "org_id"
 | 反向控制测试 | 各尝试一个被阻止的 network、MCP、git、Devin MCP 写操作 | 每项都在预期层级失败，并给出可理解错误 |
 | 回滚说明 | 写清如何恢复 profile binding、撤销 grants、停用 automation、轮换泄露 secrets | 第二个 operator 不问作者也能执行 |
 
+Devin 侧审计证据要使用 v3 audit-log API，不要只用截图。service user 或 personal access token 需要 enterprise 级 `ViewAccountAuditLogs` 权限。查询 enterprise endpoint，或针对相关组织查询 `/v3/enterprise/organizations/{org_id}/audit-logs`。缩小历史范围时使用 Unix 秒格式的 `time_after` / `time_before`，范围最长 100 天。验收证据是一份保存下来的查询或导出，能看到正在审查的 admin/security 事件——例如 guardrail violation、权限变更或 automation 相关动作——以及负责审查的 owner。如果需要 SIEM 留存，就按周期导出，不要把 API 当作归档存储。
+
+
 运营节奏：rollout 期间每周审高权限 profiles；生产 Bot grants 每月审；mandatory enterprise floors 每季度或事故后审。一次安全评审如果没有导致 allowlist 修改、grant 撤销、secret 轮换或书面例外，就是不完整的。
 
 
@@ -272,6 +275,8 @@ Devin 侧检查：
 - [Security Profiles API — 官方 reference](https://docs.devin.ai/api-reference/v3/security-profiles/list-organizations-security-profiles)
 - [CognitionAI actions repository](https://github.com/CognitionAI/actions)
 - [Devin Outposts overview](https://docs.devin.ai/cloud/outposts/overview)
+
+- [Organization audit logs](https://docs.devin.ai/api-reference/v3/audit-logs/organizations-audit-logs.md) + [enterprise audit logs](https://docs.devin.ai/api-reference/v3/audit-logs/enterprise-audit-logs.md)——审计 API 权限与时间过滤
 
 ## Changelog
 

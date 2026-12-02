@@ -217,6 +217,9 @@ profile を mandatory にする前、または Bot/automation の権限を広げ
 | negative-control test | blocked な network、MCP、git、Devin MCP write を 1 件ずつ試す | それぞれ期待した layer で分かりやすく失敗する |
 | rollback note | profile binding の戻し方、grant revoke、automation 停止、secret rotation を書く | 作者以外の operator が質問なしで実行できる |
 
+Devin 側の audit evidence には、スクリーンショットではなく v3 audit-log API を使います。service user または personal access token に enterprise レベルの `ViewAccountAuditLogs` が必要です。enterprise endpoint、または対象 organization の `/v3/enterprise/organizations/{org_id}/audit-logs` をクエリします。履歴を絞る場合は Unix 秒の `time_after` / `time_before` を使い、範囲は最大 100 日です。合格 evidence は、guardrail violation、権限変更、automation 関連 action など、レビュー対象の admin/security event を示す保存済み query/export と、レビューした owner です。SIEM retention が必要なら、API を archival storage 扱いせず定期 export します。
+
+
 運用 cadence：rollout 中は高権限 profile を毎週、production Bot grants を毎月、mandatory enterprise floor を四半期または incident 後にレビューします。allowlist 変更、grant revoke、secret rotation、文書化された例外のどれも生じない security review は未完です。
 
 
@@ -274,6 +277,8 @@ Cloud 側チェック（provider を管理できる場合）：
 - [Security Profiles API — 公式リファレンス](https://docs.devin.ai/api-reference/v3/security-profiles/list-organizations-security-profiles)
 - [CognitionAI actions repository](https://github.com/CognitionAI/actions)
 - [Devin Outposts overview](https://docs.devin.ai/cloud/outposts/overview)
+
+- [Organization audit logs](https://docs.devin.ai/api-reference/v3/audit-logs/organizations-audit-logs.md) + [enterprise audit logs](https://docs.devin.ai/api-reference/v3/audit-logs/enterprise-audit-logs.md) — audit API の権限と time filter
 
 ## Changelog
 

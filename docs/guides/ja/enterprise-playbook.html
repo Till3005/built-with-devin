@@ -229,6 +229,7 @@
 </tr>
 </tbody>
 </table>
+<p><strong>ユーザー provisioning コントロール。</strong> provisioning model を明示的に選びます。login-based provisioning は初回 login 時にだけユーザーを作成し、deprovision は手動です。SCIM は初回 login 前にユーザー/グループを作成し、group membership をリアルタイム同期し、IdP で deprovision されたユーザーの enterprise membership を即時削除します。SCIM を有効にする場合は login-based JIT provisioning をオフにし、login-time group sync が SCIM と競合しないようにします。合格テスト：test user と test group を 1 件ずつ provision し、group を目的の org/role に mapし、初回 login 前にユーザーが存在することを確認します。その後 deprovision し、次回 login を待たずにアクセスが消えることを確認します。</p>
 <p>owner が手作業の照会なしで 4 つの質問に答えられて初めて、rollout は admin 管理下にあります。どの usage が増えているか、どの surface が graduate するか、どの security exception が存在するか、どの繰り返し失敗を prompt ではなく setup で直しているかです。</p>
 <h2 id="検証チェックリスト">検証チェックリスト<a class="hlink" href="#検証チェックリスト" aria-hidden="true">#</a></h2>
 <ul>
@@ -252,6 +253,7 @@
 <li><a href="https://devin.ai/blog/devin-for-databricks-migrations">Devin for Databricks Migrations</a> — Zeb の期間と別件の 142 オブジェクト移行</li>
 <li><a href="https://github.com/Till3005/built-with-devin#enterprise-deployments">built-with-devin — エンタープライズ索引</a> — レジストリの検証済み事例表</li>
 <li><a href="https://learndevin.com/course/devin-for-admins">Devin for Admins</a> — 公式 11 レッスンの管理者コース：ブループリント階層、シークレット体制、ACU ガバナンス、ロールアウト分析（レッスン無料、試験は Enterprise 必要）</li>
+<li><a href="https://docs.devin.ai/enterprise/security-access/sso/guide.md">SSO onboarding</a> + <a href="https://docs.devin.ai/enterprise/security-access/scim.md">SCIM setup</a> — login-based vs SCIM provisioning と IdP group 同期</li>
 </ul>
 <section class="related"><h3>同じステージ — ステージ2 · スケール</h3><p><a href="bots-201-product-owner.html">ガイド 2 — プロダクトオーナー Bot</a> · <a href="bots-202-scheduled-sentinel.html">ガイド 3 — 定期監視 Bot</a> · <a href="bots-203-multi-bot-org.html">ガイド 4 — マルチ Bot 組織</a> · <a href="bots-204-reference-grounded-swarm.html">ガイド 5 — 参照基盤スウォーム</a> · <a href="migrations-at-scale.html">ガイド 11 — スケールする移行</a> · <a href="living-evals.html">ガイド 15 — 本番トレースから育つリビング eval</a> · <a href="dynamic-workflows.html">ガイド 20 — Dynamic Workflows</a> · <a href="security-profiles-cloud-oidc.html">ガイド 21 — Security Profiles と Cloud OIDC</a> · <a href="api-automation.html">ガイド 22 — API で Devin を自動化する</a></p></section>
 <nav class="guide-pager"><a class="pg-prev" href="living-evals.html"><span class="pg-dir">← 前へ</span><span class="pg-t">ガイド 15 — 本番トレースから育つリビング eval</span></a><a class="pg-next" href="dynamic-workflows.html"><span class="pg-dir">次へ →</span><span class="pg-t">ガイド 20 — Dynamic Workflows</span></a></nav>

@@ -217,6 +217,9 @@ Execute antes de tornar um profile mandatory ou ampliar acesso de Bot/automation
 | Teste de controle negativo | Tente uma ação bloqueada de network, MCP, git e escrita Devin MCP | Cada uma falha na camada esperada com erro compreensível |
 | Nota de rollback | Escreva como reverter binding, revogar grants, desativar automation e rotacionar secrets expostas | Um segundo operator executa sem perguntar ao autor |
 
+Para evidência de auditoria do lado Devin, use as APIs v3 de audit-log em vez de screenshots. Um service user ou personal access token precisa de `ViewAccountAuditLogs` no nível enterprise. Consulte o endpoint enterprise ou `/v3/enterprise/organizations/{org_id}/audit-logs` da organização relevante. Use filtros `time_after`/`time_before` em Unix seconds; o intervalo máximo é 100 dias. A evidência de aceite é uma consulta/exportação salva mostrando o evento admin/security revisado — por exemplo guardrail violation, mudança de permissão ou ação de automation — e o owner que revisou. Se precisar de retenção em SIEM, exporte em agenda em vez de tratar a API como arquivo morto.
+
+
 Cadência operacional: profiles privilegiados semanalmente durante rollout, grants de Bots de produção mensalmente, e pisos enterprise mandatory trimestralmente ou após incidente. Uma revisão de segurança sem mudança de allowlist, grant revogado, secret rotacionada ou exceção documentada está incompleta.
 
 
@@ -274,6 +277,8 @@ Construa um caminho de automation governado para uma tarefa de manutenção de r
 - [Security Profiles API — referência oficial](https://docs.devin.ai/api-reference/v3/security-profiles/list-organizations-security-profiles)
 - [CognitionAI actions repository](https://github.com/CognitionAI/actions)
 - [Devin Outposts overview](https://docs.devin.ai/cloud/outposts/overview)
+
+- [Organization audit logs](https://docs.devin.ai/api-reference/v3/audit-logs/organizations-audit-logs.md) + [enterprise audit logs](https://docs.devin.ai/api-reference/v3/audit-logs/enterprise-audit-logs.md) — permissões e filtros de tempo da API de auditoria
 
 ## Changelog
 

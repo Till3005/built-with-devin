@@ -338,6 +338,7 @@
 </tr>
 </tbody>
 </table>
+<p>For Devin-side audit evidence, use the v3 audit-log APIs rather than screenshots. A service user or personal access token needs enterprise-level <code>ViewAccountAuditLogs</code>. Query the enterprise endpoint or <code>/v3/enterprise/organizations/{org_id}/audit-logs</code> for the relevant organization. Use <code>time_after</code>/<code>time_before</code> Unix-second filters when narrowing history; the range must be at most 100 days. Acceptance evidence is a saved query or export showing the admin/security event under review — for example a guardrail violation, permission change, or automation-relevant action — plus the owner who reviewed it. If the organization needs SIEM retention, export on a schedule rather than treating the API as archival storage.</p>
 <p>Operating cadence: review high-privilege profiles weekly during rollout, production Bot grants monthly, and mandatory enterprise floors quarterly or after any incident. A security review that ends without a changed allowlist, revoked grant, rotated secret, or documented exception is incomplete.</p>
 <h2 id="verify-it">Verify it<a class="hlink" href="#verify-it" aria-hidden="true">#</a></h2>
 <p>Devin-side checks:</p>
@@ -389,7 +390,12 @@
 <li><a href="https://docs.devin.ai/product-guides/oidc">Cloud Authentication with OIDC — official docs</a></li>
 <li><a href="https://docs.devin.ai/api-reference/v3/security-profiles/list-organizations-security-profiles">Security Profiles API — official reference</a></li>
 <li><a href="https://github.com/CognitionAI/actions">CognitionAI actions repository</a></li>
-<li><a href="https://docs.devin.ai/cloud/outposts/overview">Devin Outposts overview</a></li>
+<li>
+<p><a href="https://docs.devin.ai/cloud/outposts/overview">Devin Outposts overview</a></p>
+</li>
+<li>
+<p><a href="https://docs.devin.ai/api-reference/v3/audit-logs/organizations-audit-logs.md">Organization audit logs</a> + <a href="https://docs.devin.ai/api-reference/v3/audit-logs/enterprise-audit-logs.md">enterprise audit logs</a> — audit API permissions and time filters</p>
+</li>
 </ul>
 <h2 id="changelog">Changelog<a class="hlink" href="#changelog" aria-hidden="true">#</a></h2>
 <ul>

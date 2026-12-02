@@ -86,6 +86,9 @@ enterprise rollout は一度きりの enablement ではなく、運用リズム�
 | 毎月 | playbooks、knowledge、templates、shared Bots を監査 | misleading knowledge を削除。再利用 prompt 改善を Skills/templates に変換 |
 | 四半期 | enterprise security floor、mandatory profiles、admin roles、incident exceptions をレビュー | すべての例外に owner、expiry、rollback path がある |
 
+**ユーザー provisioning コントロール。** provisioning model を明示的に選びます。login-based provisioning は初回 login 時にだけユーザーを作成し、deprovision は手動です。SCIM は初回 login 前にユーザー/グループを作成し、group membership をリアルタイム同期し、IdP で deprovision されたユーザーの enterprise membership を即時削除します。SCIM を有効にする場合は login-based JIT provisioning をオフにし、login-time group sync が SCIM と競合しないようにします。合格テスト：test user と test group を 1 件ずつ provision し、group を目的の org/role に mapし、初回 login 前にユーザーが存在することを確認します。その後 deprovision し、次回 login を待たずにアクセスが消えることを確認します。
+
+
 owner が手作業の照会なしで 4 つの質問に答えられて初めて、rollout は admin 管理下にあります。どの usage が増えているか、どの surface が graduate するか、どの security exception が存在するか、どの繰り返し失敗を prompt ではなく setup で直しているかです。
 
 
@@ -111,3 +114,4 @@ owner が手作業の照会なしで 4 つの質問に答えられて初めて�
 - [Devin for Databricks Migrations](https://devin.ai/blog/devin-for-databricks-migrations) — Zeb の期間と別件の 142 オブジェクト移行
 - [built-with-devin — エンタープライズ索引](https://github.com/Till3005/built-with-devin#enterprise-deployments) — レジストリの検証済み事例表
 - [Devin for Admins](https://learndevin.com/course/devin-for-admins) — 公式 11 レッスンの管理者コース：ブループリント階層、シークレット体制、ACU ガバナンス、ロールアウト分析（レッスン無料、試験は Enterprise 必要）
+- [SSO onboarding](https://docs.devin.ai/enterprise/security-access/sso/guide.md) + [SCIM setup](https://docs.devin.ai/enterprise/security-access/scim.md) — login-based vs SCIM provisioning と IdP group 同期

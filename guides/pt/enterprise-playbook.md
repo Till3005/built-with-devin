@@ -86,6 +86,9 @@ Rollout enterprise precisa de ritmo operacional, não apenas habilitação inici
 | Mensal | Auditar playbooks, knowledge, templates e Bots compartilhados | Knowledge enganosa removida; melhorias de prompt reutilizáveis viram Skills/templates |
 | Trimestral | Revisar pisos de segurança enterprise, profiles mandatory, admin roles e exceções de incidente | Toda exceção tem owner, expiração e rollback |
 
+**Controle de provisionamento de usuários.** Escolha o modelo explicitamente. Login-based provisioning cria usuários só no primeiro login e exige desprovisionamento manual; SCIM cria usuários/grupos antes do primeiro login, mantém membros de grupo sincronizados em tempo real e remove enterprise membership imediatamente quando o IdP desprovisiona. Ao ativar SCIM, desligue JIT login-based para evitar conflito com a sincronização de grupos. Teste de aceite: provisione um usuário e um grupo de teste, mapeie o grupo para org/role pretendidos, confirme que o usuário existe antes do primeiro login; depois desprovisione e confirme remoção sem esperar outro login.
+
+
 O rollout só está sob controle de admin quando o owner responde quatro perguntas sem consulta manual: qual uso está crescendo, qual superfície está graduando, qual exceção de segurança existe e qual falha recorrente está sendo corrigida no setup em vez de prompts.
 
 
@@ -111,3 +114,4 @@ O rollout só está sob controle de admin quando o owner responde quatro pergunt
 - [Devin for Databricks Migrations](https://devin.ai/blog/devin-for-databricks-migrations) — prazo da Zeb e a migração separada de 142 objetos
 - [built-with-devin — índice enterprise](https://github.com/Till3005/built-with-devin#enterprise-deployments) — a tabela de casos verificada do registry
 - [Devin for Admins](https://learndevin.com/course/devin-for-admins) — o curso oficial de admin em 11 lições: hierarquia de blueprints, postura de secrets, governança de ACU, analytics de rollout (aulas grátis, exame exige Enterprise)
+- [SSO onboarding](https://docs.devin.ai/enterprise/security-access/sso/guide.md) + [SCIM setup](https://docs.devin.ai/enterprise/security-access/scim.md) — provisionamento login-based vs SCIM e sincronização de grupos IdP

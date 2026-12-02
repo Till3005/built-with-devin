@@ -229,6 +229,7 @@
 </tr>
 </tbody>
 </table>
+<p><strong>User provisioning control.</strong> Choose the provisioning model explicitly. Login-based provisioning creates users only at first login and deprovisions manually; SCIM creates users/groups before first login, keeps group membership synchronized in real time, and removes enterprise membership immediately when the IdP deprovisions a user. If you enable SCIM, turn off login-based JIT provisioning so login-time group sync does not conflict with SCIM. Acceptance test: provision one test user and one test group, map the group to the intended org/role, confirm the user exists before first login, then deprovision and confirm access is removed without waiting for another login.</p>
 <p>The rollout is not admin-controlled until the owner can answer four questions without manual querying: what usage is increasing, which surface is graduating, which security exception exists, and which recurring failure is being fixed in setup rather than in prompts.</p>
 <h2 id="verify-it">Verify it<a class="hlink" href="#verify-it" aria-hidden="true">#</a></h2>
 <ul>
@@ -252,6 +253,7 @@
 <li><a href="https://devin.ai/blog/devin-for-databricks-migrations">Devin for Databricks Migrations</a> — Zeb timing and the separate 142-object energy-company migration</li>
 <li><a href="https://github.com/Till3005/built-with-devin#enterprise-deployments">built-with-devin — enterprise index</a> — the registry's verified case table</li>
 <li><a href="https://learndevin.com/course/devin-for-admins">Devin for Admins</a> — the official 11-lesson admin course: blueprint hierarchy, secrets posture, ACU governance, rollout analytics (free lessons; exam needs Enterprise)</li>
+<li><a href="https://docs.devin.ai/enterprise/security-access/sso/guide.md">SSO onboarding</a> + <a href="https://docs.devin.ai/enterprise/security-access/scim.md">SCIM setup</a> — login-based vs SCIM provisioning and IdP group synchronization</li>
 </ul>
 <section class="related"><h3>Same stage — Stage 2 · Scale</h3><p><a href="bots-201-product-owner.html">Guide 2 — Product-owner Bot</a> · <a href="bots-202-scheduled-sentinel.html">Guide 3 — Scheduled-sentinel Bot</a> · <a href="bots-203-multi-bot-org.html">Guide 4 — Multi-Bot organization</a> · <a href="bots-204-reference-grounded-swarm.html">Guide 5 — Reference-grounded swarm</a> · <a href="migrations-at-scale.html">Guide 11 — Migrations at scale</a> · <a href="living-evals.html">Guide 15 — Living evals from production traces</a> · <a href="dynamic-workflows.html">Guide 20 — Dynamic Workflows</a> · <a href="security-profiles-cloud-oidc.html">Guide 21 — Security Profiles &amp; Cloud OIDC</a> · <a href="api-automation.html">Guide 22 — Automating Devin through the API</a></p></section>
 <nav class="guide-pager"><a class="pg-prev" href="living-evals.html"><span class="pg-dir">← Previous</span><span class="pg-t">Guide 15 — Living evals from production traces</span></a><a class="pg-next" href="dynamic-workflows.html"><span class="pg-dir">Next →</span><span class="pg-t">Guide 20 — Dynamic Workflows</span></a></nav>

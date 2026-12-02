@@ -217,6 +217,9 @@ Run this drill before making a profile mandatory or giving a Bot/automation broa
 | Negative-control test | Attempt one blocked network, MCP, git, and Devin MCP write action | Each fails in the expected layer with an understandable error |
 | Rollback note | Write how to revert the profile binding, revoke grants, disable automation, and rotate exposed secrets | A second operator can execute it without asking the author |
 
+For Devin-side audit evidence, use the v3 audit-log APIs rather than screenshots. A service user or personal access token needs enterprise-level `ViewAccountAuditLogs`. Query the enterprise endpoint or `/v3/enterprise/organizations/{org_id}/audit-logs` for the relevant organization. Use `time_after`/`time_before` Unix-second filters when narrowing history; the range must be at most 100 days. Acceptance evidence is a saved query or export showing the admin/security event under review — for example a guardrail violation, permission change, or automation-relevant action — plus the owner who reviewed it. If the organization needs SIEM retention, export on a schedule rather than treating the API as archival storage.
+
+
 Operating cadence: review high-privilege profiles weekly during rollout, production Bot grants monthly, and mandatory enterprise floors quarterly or after any incident. A security review that ends without a changed allowlist, revoked grant, rotated secret, or documented exception is incomplete.
 
 
@@ -274,6 +277,8 @@ Build a governed automation path for one low-risk repo maintenance task: create 
 - [Security Profiles API — official reference](https://docs.devin.ai/api-reference/v3/security-profiles/list-organizations-security-profiles)
 - [CognitionAI actions repository](https://github.com/CognitionAI/actions)
 - [Devin Outposts overview](https://docs.devin.ai/cloud/outposts/overview)
+
+- [Organization audit logs](https://docs.devin.ai/api-reference/v3/audit-logs/organizations-audit-logs.md) + [enterprise audit logs](https://docs.devin.ai/api-reference/v3/audit-logs/enterprise-audit-logs.md) — audit API permissions and time filters
 
 ## Changelog
 

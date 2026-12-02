@@ -338,6 +338,7 @@
 </tr>
 </tbody>
 </table>
+<p>Devin 側の audit evidence には、スクリーンショットではなく v3 audit-log API を使います。service user または personal access token に enterprise レベルの <code>ViewAccountAuditLogs</code> が必要です。enterprise endpoint、または対象 organization の <code>/v3/enterprise/organizations/{org_id}/audit-logs</code> をクエリします。履歴を絞る場合は Unix 秒の <code>time_after</code> / <code>time_before</code> を使い、範囲は最大 100 日です。合格 evidence は、guardrail violation、権限変更、automation 関連 action など、レビュー対象の admin/security event を示す保存済み query/export と、レビューした owner です。SIEM retention が必要なら、API を archival storage 扱いせず定期 export します。</p>
 <p>運用 cadence：rollout 中は高権限 profile を毎週、production Bot grants を毎月、mandatory enterprise floor を四半期または incident 後にレビューします。allowlist 変更、grant revoke、secret rotation、文書化された例外のどれも生じない security review は未完です。</p>
 <h2 id="verify-it">Verify it<a class="hlink" href="#verify-it" aria-hidden="true">#</a></h2>
 <p>Devin 側チェック：</p>
@@ -389,7 +390,12 @@
 <li><a href="https://docs.devin.ai/product-guides/oidc">Cloud Authentication with OIDC — 公式ドキュメント</a></li>
 <li><a href="https://docs.devin.ai/api-reference/v3/security-profiles/list-organizations-security-profiles">Security Profiles API — 公式リファレンス</a></li>
 <li><a href="https://github.com/CognitionAI/actions">CognitionAI actions repository</a></li>
-<li><a href="https://docs.devin.ai/cloud/outposts/overview">Devin Outposts overview</a></li>
+<li>
+<p><a href="https://docs.devin.ai/cloud/outposts/overview">Devin Outposts overview</a></p>
+</li>
+<li>
+<p><a href="https://docs.devin.ai/api-reference/v3/audit-logs/organizations-audit-logs.md">Organization audit logs</a> + <a href="https://docs.devin.ai/api-reference/v3/audit-logs/enterprise-audit-logs.md">enterprise audit logs</a> — audit API の権限と time filter</p>
+</li>
 </ul>
 <h2 id="changelog">Changelog<a class="hlink" href="#changelog" aria-hidden="true">#</a></h2>
 <ul>
