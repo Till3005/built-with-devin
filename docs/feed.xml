@@ -6,55 +6,6 @@
   <description>New entries indexed in the built-with-devin registry.</description>
   <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
-    <title>Indexed: Android Bot</title>
-    <link>https://till3005.github.io/built-with-devin/#deployments</link>
-    <guid isPermaLink="false">bot:Android Bot</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Cognition — Devin's Android app, end to end</description>
-  </item>
-  <item>
-    <title>Indexed: Super Jenny</title>
-    <link>https://till3005.github.io/built-with-devin/#deployments</link>
-    <guid isPermaLink="false">bot:Super Jenny</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Jenny Xu (community) — An entire mobile game studio</description>
-  </item>
-  <item>
-    <title>Indexed: Onboarding QA Bot</title>
-    <link>https://till3005.github.io/built-with-devin/#deployments</link>
-    <guid isPermaLink="false">bot:Onboarding QA Bot</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Cognition (Walden Yan) — QA of onboarding flows</description>
-  </item>
-  <item>
-    <title>Indexed: "Phil"</title>
-    <link>https://till3005.github.io/built-with-devin/#deployments</link>
-    <guid isPermaLink="false">bot:"Phil"</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Harvey — Collaborative Word-compatible editor engine</description>
-  </item>
-  <item>
-    <title>Indexed: SupaSEO</title>
-    <link>https://till3005.github.io/built-with-devin/#products</link>
-    <guid isPermaLink="false">product:SupaSEO</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Noah Zixin Zhang's local SEO and AI-citation tracker. Zhang reports that Devin Bots built it in 48 hours.</description>
-  </item>
-  <item>
-    <title>Indexed: Endava</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Endava</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Enterprise-wide provision</description>
-  </item>
-  <item>
-    <title>Indexed: Zeb</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Zeb</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description>NetSuite→Databricks delivery partner</description>
-  </item>
-  <item>
     <title>Indexed: CI Doctor</title>
     <link>https://till3005.github.io/built-with-devin/#deep</link>
     <guid isPermaLink="false">template:CI Doctor</guid>
@@ -93,22 +44,15 @@
     <title>Indexed: GTM Engineering fleet</title>
     <link>https://till3005.github.io/built-with-devin/#deployments</link>
     <guid isPermaLink="false">bot:GTM Engineering fleet</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     <description>Cognition (Will Hunter) — Revenue workstreams: people/company data, signals, Salesforce, the GTM app, security</description>
   </item>
   <item>
-    <title>Indexed: Exa agent island</title>
-    <link>https://till3005.github.io/built-with-devin/#deployments</link>
-    <guid isPermaLink="false">bot:Exa agent island</guid>
+    <title>Indexed: DevinDash</title>
+    <link>https://till3005.github.io/built-with-devin/#deep</link>
+    <guid isPermaLink="false">template:DevinDash</guid>
     <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Exa AI Labs — Training runs + CI across the software stack</description>
-  </item>
-  <item>
-    <title>Indexed: Exa</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Exa</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description>End-to-end shipping; repos made fully cloud-bootstrappable</description>
+    <description>Orders food for your team on DoorDash — finds what's open, builds the cart, places the order (the novelty template; proof Bots run non-code errands)</description>
   </item>
   <item>
     <title>Indexed: Manim Maintainer Bot</title>
@@ -118,32 +62,18 @@
     <description>Grant Sanderson (3Blue1Brown) — Preemptive issue triage on the Manim repo</description>
   </item>
   <item>
-    <title>Indexed: RV Tech</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:RV Tech</guid>
+    <title>Indexed: Exa agent island</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:Exa agent island</guid>
     <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Rivian × VW JV, software-defined vehicles</description>
+    <description>Exa AI Labs — Training runs + CI across the software stack</description>
   </item>
   <item>
-    <title>Indexed: DevinDash</title>
-    <link>https://till3005.github.io/built-with-devin/#deep</link>
-    <guid isPermaLink="false">template:DevinDash</guid>
-    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Orders food for your team on DoorDash — finds what's open, builds the cart, places the order (the novelty template; proof Bots run non-code errands)</description>
-  </item>
-  <item>
-    <title>Indexed: Poke</title>
-    <link>https://till3005.github.io/built-with-devin/#deep</link>
-    <guid isPermaLink="false">template:Poke</guid>
-    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    <description>The Poke from your texts doing real engineering — fixes the bug, opens the PR, chases the review (the acquired startup, now a template)</description>
-  </item>
-  <item>
-    <title>Indexed: AngelList</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:AngelList</guid>
+    <title>Indexed: SupaSEO</title>
+    <link>https://till3005.github.io/built-with-devin/#products</link>
+    <guid isPermaLink="false">product:SupaSEO</guid>
     <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Incident triage + data migration</description>
+    <description>Noah Zixin Zhang's local SEO and AI-citation tracker. Zhang reports that Devin Bots built it in 48 hours.</description>
   </item>
   <item>
     <title>Indexed: Gamma</title>
@@ -160,25 +90,95 @@
     <description>Legacy Microsoft Access/VBA forms → cloud-native OdysseyONE TMS, delivered by a 7-person Cognizant team with human sign-off per change</description>
   </item>
   <item>
-    <title>Indexed: Frontierfood</title>
-    <link>https://till3005.github.io/built-with-devin/#products</link>
-    <guid isPermaLink="false">product:Frontierfood</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Cognition engineer Samyok Nepal used Devin Voice to scrape Google reviews and map the Pareto frontier of food by location (post).</description>
-  </item>
-  <item>
-    <title>Indexed: Spraycash</title>
-    <link>https://till3005.github.io/built-with-devin/#products</link>
-    <guid isPermaLink="false">product:Spraycash</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>A live payments-explorer site whose entire UI was art-directed inside Devin chat (Kimi K3): every prompt published in the build log, code at fozagtx/spraycash.</description>
-  </item>
-  <item>
     <title>Indexed: CosmosOS + NEXI</title>
     <link>https://till3005.github.io/built-with-devin/#products</link>
     <guid isPermaLink="false">product:CosmosOS + NEXI</guid>
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     <description>A year-11 student's shipped trio from a month on Max: CosmosOS, his own Linux distribution built by Devin between classes; NEXI, a family of local models; and a multi-agent IDE (full account).</description>
+  </item>
+  <item>
+    <title>Indexed: Philips</title>
+    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
+    <guid isPermaLink="false">enterprise:Philips</guid>
+    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Code Scans early tester — Digital Computational Pathology, Enterprise Informatics</description>
+  </item>
+  <item>
+    <title>Indexed: Rewards Chief-of-Staff</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:Rewards Chief-of-Staff</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Avinash (Cognition, MENA) — Daily standup + rewards for a personal bot fleet</description>
+  </item>
+  <item>
+    <title>Indexed: Tennis data Bots</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:Tennis data Bots</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Venus Williams — Pro-tennis preparation and match data</description>
+  </item>
+  <item>
+    <title>Indexed: Ripple Treasury</title>
+    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
+    <guid isPermaLink="false">enterprise:Ripple Treasury</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Automated bug triage ("Guardians 2.0") + codebase Q&amp;A for non-engineers</description>
+  </item>
+  <item>
+    <title>Indexed: WPP Enterprise Solutions</title>
+    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
+    <guid isPermaLink="false">enterprise:WPP Enterprise Solutions</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Devin as the delivery layer for fixed-price client engagements</description>
+  </item>
+  <item>
+    <title>Indexed: Zeb</title>
+    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
+    <guid isPermaLink="false">enterprise:Zeb</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>NetSuite→Databricks delivery partner</description>
+  </item>
+  <item>
+    <title>Indexed: Android Bot</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:Android Bot</guid>
+    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Cognition — Devin's Android app, end to end</description>
+  </item>
+  <item>
+    <title>Indexed: Layout Bot</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:Layout Bot</guid>
+    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Cognition — Layout-shift regression on the Devin web app</description>
+  </item>
+  <item>
+    <title>Indexed: Super Jenny</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:Super Jenny</guid>
+    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Jenny Xu (community) — An entire mobile game studio</description>
+  </item>
+  <item>
+    <title>Indexed: dabit3's fleet</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:dabit3's fleet</guid>
+    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Nader Dabit (Cognition DevRel) — A personal 5-bot org + a game studio</description>
+  </item>
+  <item>
+    <title>Indexed: Onboarding QA Bot</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:Onboarding QA Bot</guid>
+    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Cognition (Walden Yan) — QA of onboarding flows</description>
+  </item>
+  <item>
+    <title>Indexed: "Phil"</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:"Phil"</guid>
+    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Harvey — Collaborative Word-compatible editor engine</description>
   </item>
 </channel>
 </rss>

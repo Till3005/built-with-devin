@@ -101,6 +101,26 @@ def line_updated(dates, lines, needle, prefix):
     return None
 
 
+def first_indexed_date(name, fallback):
+    """First commit that introduced this registry entry name.
+
+    RSS publication dates must not move when an existing entry is edited.
+    For a brand-new uncommitted entry there is no history yet; use the
+    same day-precision fallback as the line blame so the pre-commit render
+    and the post-commit CI render agree.
+    """
+    try:
+        out = subprocess.run(
+            ["git", "log", "--reverse", "--format=%cs", f"-S{name}", "--", "README.md"],
+            cwd=ROOT, capture_output=True, text=True, check=True,
+        ).stdout.splitlines()
+        if out:
+            return out[0]
+    except Exception:
+        pass
+    return fallback
+
+
 def write_sitemap():
     urls = [("", "docs/index.html"), ("/economics.html", "docs/economics.md"),
             ("/devin-bots-anatomy.html", "docs/devin-bots-anatomy.md"),
@@ -169,12 +189,14 @@ def main():
         "results": strip_md(r[3]),
         "sources": cell_links(r[3]) + cell_links(r[0]),
         "updated_on": line_updated(dates, lines, strip_md(r[0]), "|"),
+        "added_on": first_indexed_date(strip_md(r[0]), line_updated(dates, lines, strip_md(r[0]), "|")),
     } for r in dep]
 
     # Official template library
     tpl = rows(section_between(text, "### Official template library", "## "))
     templates = [{"name": strip_md(r[0]), "does": strip_md(r[1]),
-                  "updated_on": line_updated(dates, lines, strip_md(r[0]), "|")} for r in tpl]
+                  "updated_on": line_updated(dates, lines, strip_md(r[0]), "|"),
+                  "added_on": first_indexed_date(strip_md(r[0]), line_updated(dates, lines, strip_md(r[0]), "|"))} for r in tpl]
 
     # Products built with Devin (bulleted list)
     prod_sec = section_between(text, "## Products built with Devin", "### Side quests")
@@ -185,6 +207,7 @@ def main():
             "description": strip_md(m.group(2)),
             "sources": cell_links(m.group(0)),
             "updated_on": line_updated(dates, lines, strip_md(m.group(1)), "-"),
+            "added_on": first_indexed_date(strip_md(m.group(1)), line_updated(dates, lines, strip_md(m.group(1)), "-")),
         })
 
     # Enterprise deployments
@@ -195,6 +218,7 @@ def main():
         "result": strip_md(r[2]),
         "sources": cell_links(r[0]) + cell_links(r[2]),
         "updated_on": line_updated(dates, lines, strip_md(r[0]), "|"),
+        "added_on": first_indexed_date(strip_md(r[0]), line_updated(dates, lines, strip_md(r[0]), "|")),
     } for r in ent]
 
     data = {
@@ -225,13 +249,13 @@ def main():
     print(f"wrote {OUT} — {data['counts']}")
 
     feed_entries = sorted(
-        [{"kind": "bot", "name": d["name"], "updated_on": d["updated_on"],
+        [{"kind": "bot", "name": d["name"], "updated_on": d.get("added_on") or d["updated_on"],
           "blurb": f'{d["owner"]} — {d["owns"]}'} for d in deployments]
-        + [{"kind": "product", "name": p["name"], "updated_on": p["updated_on"],
+        + [{"kind": "product", "name": p["name"], "updated_on": p.get("added_on") or p["updated_on"],
             "blurb": p["description"]} for p in products]
-        + [{"kind": "enterprise", "name": e["company"], "updated_on": e["updated_on"],
+        + [{"kind": "enterprise", "name": e["company"], "updated_on": e.get("added_on") or e["updated_on"],
             "blurb": e["deployment"]} for e in enterprise]
-        + [{"kind": "template", "name": t["name"], "updated_on": t["updated_on"],
+        + [{"kind": "template", "name": t["name"], "updated_on": t.get("added_on") or t["updated_on"],
             "blurb": t["does"]} for t in templates],
         key=lambda e: e.get("updated_on") or "", reverse=True)
     write_feed(feed_entries)
