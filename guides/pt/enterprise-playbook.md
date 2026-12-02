@@ -11,7 +11,7 @@ Seis formas de implantação, destiladas das empresas que publicaram resultados.
 | | |
 | --- | --- |
 | Implantação | Nubank: monólito ETL de 8 anos e milhões de linhas → sub-módulos. Comarch: reconstrução de ERP de 20 anos e 10M linhas. Odyssey Logistics (Cognizant): TMS em Access/VBA → cloud-native, **economia líquida de 37%** |
-| Resultado | 8–12× eficiência de engenharia, 20× economia de custo (Nubank) |
+| Resultado | migração 8–12× mais rápida, economia de custo de 20× (Nubank) |
 | Mecanismo | Fazer fine-tune do Devin no *seu* codebase (Nubank cortou ~40 min/tarefa para ~10), depois apontá-lo para a migração como programa contínuo — PRs pequenos rastreados, não uma reescrita |
 
 **Como copiar:** escolha um sistema legado delimitado; faça fine-tune ou ensine via playbook; rode o loop estilo Migration Engineer — uma grande migração como PRs pequenos rastreados com superfície de progresso. O ganho compõe: cada módulo migrado torna a próxima sessão mais esperta.
@@ -20,7 +20,7 @@ Seis formas de implantação, destiladas das empresas que publicaram resultados.
 
 | | |
 | --- | --- |
-| Implantação | EBANX: **92% dos PRs mergeados autoria do Devin**. Gumroad: Devin é o **contribuidor nº 1** do repo (1.500+ PRs). Finch: 3.000 PRs, ~20 engenheiro-meses economizados. Gamma: frota de ~10 agentes + 3 engenheiros reconstruíram a importação de PowerPoint — **3.500+ merges**, trabalho estimado em 5–10 engenheiros × 1 ano |
+| Implantação | EBANX: **92% dos PRs mergeados autoria do Devin**. Gumroad: Devin é o **contribuidor nº 1 em 5 dos 7 repos mais ativos** (1.583 PRs). Finch: 3.000 PRs, ~20 engenheiro-meses economizados. Gamma: frota de ~10 agentes + 3 engenheiros reconstruíram a importação de PowerPoint — **3.500+ merges**, trabalho estimado em 5–10 engenheiros × 1 ano |
 | Mecanismo | O Devin não é assistente nesses repos — é o autor padrão. Humanos revisam e direcionam |
 
 **Como copiar:** escolha um repo de alta velocidade; roteie tickets para sessões Devin por padrão; humanos revisam. A métrica a vigiar é a fatia de PRs autorais — acima de ~50%, você está nesta forma; abaixo, ainda em modo piloto.

@@ -1,5 +1,6 @@
 ---
 layout: default
+lang: zh-CN
 title: Devin Bot 解剖 — Built with Devin
 ---
 

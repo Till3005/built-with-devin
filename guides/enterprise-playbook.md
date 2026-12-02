@@ -11,7 +11,7 @@ Six deployment shapes, distilled from the companies that published results. Most
 | | |
 | --- | --- |
 | Deployment | Nubank: multi-million-line, 8-year-old ETL monolith → sub-modules. Comarch: 20-year, 10M-line ERP rebuild. Odyssey Logistics (Cognizant): Access/VBA TMS → cloud-native, **37% net cost saving** |
-| Result | 8–12× engineering efficiency, 20× cost savings (Nubank) |
+| Result | 8–12× faster migration, 20× cost savings (Nubank) |
 | Mechanism | Fine-tune Devin on *your* codebase (Nubank cut ~40 min/task to ~10), then point it at the migration as a continuous program — tracked small PRs, not a rewrite |
 
 **How to copy:** pick one bounded legacy system; fine-tune or teach via playbook; run Migration Engineer-style loop — one big migration as small tracked PRs with a progress surface. The win compounds: each migrated module makes the next session smarter.
@@ -20,7 +20,7 @@ Six deployment shapes, distilled from the companies that published results. Most
 
 | | |
 | --- | --- |
-| Deployment | EBANX: **92% of merged PRs Devin-authored**. Gumroad: Devin is the repo's **#1 contributor** (1,500+ PRs). Finch: 3,000 PRs, ~20 engineer-months saved. Gamma: ~10-agent fleet + 3 engineers rebuilt PowerPoint import — **3,500+ merges** on a job sized at 5–10 engineers × a year |
+| Deployment | EBANX: **92% of merged PRs Devin-authored**. Gumroad: Devin is the **#1 contributor in 5 of the 7 most active repos** (1,583 PRs). Finch: 3,000 PRs, ~20 engineer-months saved. Gamma: ~10-agent fleet + 3 engineers rebuilt PowerPoint import — **3,500+ merges** on a job sized at 5–10 engineers × a year |
 | Mechanism | Devin isn't an assistant on these repos — it's the default author. Humans review and direct |
 
 **How to copy:** pick one high-velocity repo; route tickets to Devin sessions by default; humans review. The metric to watch is authored-PR share — above ~50%, you're in this shape; below it, you're still in pilot mode.

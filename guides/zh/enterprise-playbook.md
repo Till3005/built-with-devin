@@ -11,7 +11,7 @@
 | | |
 | --- | --- |
 | 部署 | Nubank：数百万行、8 年 ETL 单体 → 子模块。Comarch：20 年、千万行 ERP 重建。Odyssey Logistics（Cognizant）：Access/VBA TMS → 云原生，**净成本节省 37%** |
-| 结果 | 工程效率 8–12×、成本节省 20×（Nubank） |
+| 结果 | 迁移提速 8–12×、成本节省 20×（Nubank） |
 | 机制 | 在*你的*代码库上 fine-tune Devin（Nubank 把 ~40 分钟/任务压到 ~10），然后把迁移当持续项目交给它——可追踪的小 PR，不是重写 |
 
 **怎么抄：** 挑一个有边界的遗留系统；fine-tune 或用 playbook 教；跑 Migration Engineer 式循环——一次大迁移切成带进度面的小 PR。胜利是复利的：每个迁完的模块都让下一个 session 更聪明。
@@ -20,7 +20,7 @@
 
 | | |
 | --- | --- |
-| 部署 | EBANX：**92% 已合并 PR 由 Devin 写**。Gumroad：Devin 是 repo **第一贡献者**（1,500+ PR）。Finch：3,000 PR，省 ~20 工程师月。Gamma：~10 agent 舰队 + 3 名工程师重建 PowerPoint 导入——**3,500+ merges**，工作量按 5–10 工程师×一年估算 |
+| 部署 | EBANX：**92% 已合并 PR 由 Devin 写**。Gumroad：Devin 是 **7 个最活跃仓库中 5 个的第一贡献者**（1,583 PR）。Finch：3,000 PR，省 ~20 工程师月。Gamma：~10 agent 舰队 + 3 名工程师重建 PowerPoint 导入——**3,500+ merges**，工作量按 5–10 工程师×一年估算 |
 | 机制 | Devin 在这些 repo 上不是助手——是默认作者。人类评审和指挥 |
 
 **怎么抄：** 挑一个高吞吐 repo；ticket 默认路由给 Devin 会话；人类评审。要盯的指标是 authored-PR 占比——超过 ~50% 你就在这个形态里了；低于它，你还在试点期。
