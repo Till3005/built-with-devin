@@ -64,6 +64,7 @@ After editing `README.md`, `CURRICULUM*.md`, or anything under `guides/`, run:
 python3 -m pip install -r tools/requirements.txt
 python3 tools/sync.py
 python3 tools/audit_curriculum.py
+python3 tools/audit_site_sources.py
 python3 tools/build_guides.py
 python3 tools/export_registry.py
 python3 tools/check_links.py

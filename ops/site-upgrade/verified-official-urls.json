@@ -1,0 +1,10 @@
+{
+  "purpose": "Official first-party URLs verified live but not represented in the markdown/sitemap inventory because they are dynamic product pages or localized document aliases.",
+  "urls": [
+    "https://docs.devin.ai",
+    "https://devin.ai/bots/templates",
+    "https://docs.devin.ai/sdk",
+    "https://docs.devin.ai/ja/work-with-devin/bots",
+    "https://docs.devin.ai/zh/work-with-devin/bots"
+  ]
+}
