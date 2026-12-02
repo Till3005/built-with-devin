@@ -69,6 +69,32 @@ grant 按窄批准：编排者能读和发消息给专家；专家之间不必�
 
 **11/20 权限模型。** 共享 Bot 和 service user 现在只能看到你显式授予的资源——repo、密钥、plugin、playbook、skill 和 MCP server 都按 Bot 逐个授权，session 也带自己的分享/隐私开关。接线前先读[访问与安全文档](https://docs.devin.ai/work-with-devin/bots/access-and-security)：能给专家发消息却读不到它 repo 的 Bot，实际上接不住交接。
 
+### 像配置小型生产系统一样配置权限
+
+官方权限模型把三种很容易混淆的权力分开：
+
+| 权限级别 | 能做什么 | 应该给谁 |
+| --- | --- | --- |
+| **Can use** | 给 Bot 发消息并指挥它的 session；这些 session 使用 Bot 自己的 connections 和 secrets，同时还能读 Bot 的对话、memory 和它启动的 session | 需要结果的操作者 |
+| **Can configure** | 修改 instructions、connections、plugins 和 secrets | Bot 的维护者 |
+| **Can share** | 决定谁还能 use、configure 或 share 这个 Bot | 对权限审查负责的 owner |
+
+这三级权限互不包含，不要默认把三种都发给同一个人。
+
+Bot 的 session 使用 Bot 自己的 connections 和 secrets，而不是发消息那个人的。这既保证了共享 Bot 对所有人行为一致，也意味着过度授权风险更高。上线前，为每个 Bot 写一行 provisioning 表：
+
+| 字段 | 最小决策 |
+| --- | --- |
+| 职责边界 | 一个能命名的职责，而不是“工程” |
+| Repos 与 MCP/plugins | 只给工作真正需要的面 |
+| Secrets | 只有这个 Bot 该调用的服务才放 Bot-specific secrets；记住组织级 secrets 默认已经对 Bot 可用 |
+| 人员权限 | `use`、`configure`、`share` 三份名单分开 |
+| Bot grants | 只给完成交接必需的 specialist read/message 权限 |
+| 审查节奏 | owner 每月审查 resources、个人 grants 和 secrets |
+
+审查与撤销是设计的一部分，不是事后清理：能 share Bot 的人可以在 **Resources** 撤销 grants；成员可以移除自己授予的 sign-ins/plugins；让 Bot 移除权限前，它会先显示确认卡。PR 署名方面，fleet 初期优先保留默认的 Bot-authored PR 和 Bot 备注。**Open pull requests as me** 是每个人单独开启的，过早使用会让共享所有权更难审计。
+
+
 ## 第 4 步 — 汇总 thread
 
 这是最重要的一条指令——它把 20 个 Bot 的打扰折算成一个习惯：

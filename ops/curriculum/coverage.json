@@ -66,7 +66,7 @@
       ],
       "status": "partial",
       "priority": "P0",
-      "notes": "Cost is mentioned, but there is no dedicated efficiency guide with XS-XL sizing and post-mortem practice."
+      "notes": "Guide 19 now distills official Session Insights best practices and community cost/attention constraints; a standalone efficiency lab would still help."
     },
     {
       "id": "prompting-and-delegation",
@@ -124,7 +124,7 @@
       ],
       "status": "partial",
       "priority": "P0",
-      "notes": "Access is introduced, but there is no dedicated security review exercise for sharing a Bot safely."
+      "notes": "Access levels, grant revocation, PR provenance, and fleet provisioning matrix are now covered in Guide 4; a dedicated admin review exercise remains useful."
     },
     {
       "id": "bot-connections-secrets",
@@ -139,7 +139,7 @@
       ],
       "status": "partial",
       "priority": "P1",
-      "notes": "Needs a provisioning runbook with least-privilege examples."
+      "notes": "Guide 4 now includes a least-privilege provisioning matrix for connections, secrets, grants, and review cadence."
     },
     {
       "id": "automations-events",

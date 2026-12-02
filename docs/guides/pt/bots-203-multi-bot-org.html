@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/bots-203-multi-bot-org.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/bots-203-multi-bot-org.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guia 4 — Organização multi-Bot", "description": "uma hierarquia de Bots que roda uma unidade de negócio inteira — um orquestrador delegando para Bots especialistas, um humano decidindo por uma única thread diá", "inLanguage": "pt", "url": "https://till3005.github.io/built-with-devin/guides/pt/bots-203-multi-bot-org.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-30"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guia 4 — Organização multi-Bot", "description": "uma hierarquia de Bots que roda uma unidade de negócio inteira — um orquestrador delegando para Bots especialistas, um humano decidindo por uma única thread diá", "inLanguage": "pt", "url": "https://till3005.github.io/built-with-devin/guides/pt/bots-203-multi-bot-org.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guias</a> · <a data-lang-link="en" href="../bots-203-multi-bot-org.html">English</a> · <a data-lang-link="ja" href="../ja/bots-203-multi-bot-org.html">日本語</a> · <a data-lang-link="zh" href="../zh/bots-203-multi-bot-org.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">Avançado</span><span class="meta-chip">Atualizado 2026-11-30</span></div>
-<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#o-padrão">O padrão</a></li><li class="d2"><a href="#pré-requisitos">Pré-requisitos</a></li><li class="d2"><a href="#passo-1-desenhe-o-organograma-primeiro">Passo 1 — Desenhe o organograma primeiro</a></li><li class="d2"><a href="#passo-2-crie-os-especialistas">Passo 2 — Crie os especialistas</a></li><li class="d2"><a href="#passo-3-ligue-os-grants">Passo 3 — Ligue os grants</a></li><li class="d2"><a href="#passo-4-a-thread-consolidada">Passo 4 — A thread consolidada</a></li><li class="d2"><a href="#passo-5-cadência-o-batimento-da-org">Passo 5 — Cadência = o batimento da org</a></li><li class="d2"><a href="#passo-6-protocolo-inter-bot-botspeak">Passo 6 — Protocolo inter-bot (BotSpeak)</a></li><li class="d2"><a href="#checklist-de-verificação">Checklist de verificação</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#teste-de-conhecimento">Teste de conhecimento</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">Avançado</span><span class="meta-chip">Atualizado 2026-12-03</span></div>
+<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#o-padrão">O padrão</a></li><li class="d2"><a href="#pré-requisitos">Pré-requisitos</a></li><li class="d2"><a href="#passo-1-desenhe-o-organograma-primeiro">Passo 1 — Desenhe o organograma primeiro</a></li><li class="d2"><a href="#passo-2-crie-os-especialistas">Passo 2 — Crie os especialistas</a></li><li class="d2"><a href="#passo-3-ligue-os-grants">Passo 3 — Ligue os grants</a></li><li class="d3"><a href="#provisione-acesso-como-um-pequeno-sistema-de-produção">Provisione acesso como um pequeno sistema de produção</a></li><li class="d2"><a href="#passo-4-a-thread-consolidada">Passo 4 — A thread consolidada</a></li><li class="d2"><a href="#passo-5-cadência-o-batimento-da-org">Passo 5 — Cadência = o batimento da org</a></li><li class="d2"><a href="#passo-6-protocolo-inter-bot-botspeak">Passo 6 — Protocolo inter-bot (BotSpeak)</a></li><li class="d2"><a href="#checklist-de-verificação">Checklist de verificação</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#teste-de-conhecimento">Teste de conhecimento</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
 <h1>Guia 4 — Organização multi-Bot</h1>
 <p><strong>Objetivo:</strong> uma hierarquia de Bots que roda uma unidade de negócio inteira — um orquestrador delegando para Bots especialistas, um humano decidindo por uma única thread diária.
 <strong>Nível:</strong> avançado
@@ -119,6 +119,71 @@ staging ──► PM Bot reporta status no canal
 </code></pre>
 <p>Aprove grants de forma estreita: o orquestrador lê e manda mensagem aos especialistas; especialistas não precisam todos se alcançar.</p>
 <p><strong>Modelo de acesso de 20/11.</strong> Bots compartilhados e service users agora só enxergam recursos explicitamente concedidos — repos, segredos, plugins, playbooks, skills e servidores MCP têm escopo por Bot, e sessões carregam controles próprios de compartilhamento/privacidade. Leia <a href="https://docs.devin.ai/work-with-devin/bots/access-and-security">acesso e segurança</a> antes de ligar a org: um Bot que manda mensagem a um especialista mas não lê o repo dele não pega o handoff de verdade.</p>
+<h3 id="provisione-acesso-como-um-pequeno-sistema-de-produção">Provisione acesso como um pequeno sistema de produção<a class="hlink" href="#provisione-acesso-como-um-pequeno-sistema-de-produção" aria-hidden="true">#</a></h3>
+<p>O modelo oficial separa três poderes que uma frota tende a misturar:</p>
+<table>
+<thead>
+<tr>
+<th>Nível de acesso</th>
+<th>O que permite</th>
+<th>Para quem</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Can use</strong></td>
+<td>Enviar mensagens ao Bot e dirigir sessões que usam as connections e secrets do próprio Bot; inclui ler conversa, memória e sessões do Bot</td>
+<td>Operadores que precisam do resultado</td>
+</tr>
+<tr>
+<td><strong>Can configure</strong></td>
+<td>Alterar instructions, connections, plugins e secrets</td>
+<td>O mantenedor do Bot</td>
+</tr>
+<tr>
+<td><strong>Can share</strong></td>
+<td>Decidir quem mais pode usar, configurar ou compartilhar o Bot</td>
+<td>O owner responsável pela revisão de acesso</td>
+</tr>
+</tbody>
+</table>
+<p>Nenhum nível implica os outros. Não conceda os três por padrão.</p>
+<p>As sessões do Bot usam as connections e secrets do Bot, não as de quem enviou a mensagem. É isso que torna o comportamento de um Bot compartilhado consistente — e também o que torna excesso de permissão perigoso. Antes do rollout, escreva uma linha de provisionamento por Bot:</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Decisão mínima</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fronteira do trabalho</td>
+<td>Uma responsabilidade nomeada, não “engenharia”</td>
+</tr>
+<tr>
+<td>Repos e MCP/plugins</td>
+<td>Só as superfícies exigidas pelo trabalho</td>
+</tr>
+<tr>
+<td>Secrets</td>
+<td>Secrets específicas do Bot para serviços que só ele deve chamar; lembre que org secrets já ficam disponíveis aos Bots</td>
+</tr>
+<tr>
+<td>Acesso humano</td>
+<td>Listas separadas de <code>use</code>, <code>configure</code> e <code>share</code></td>
+</tr>
+<tr>
+<td>Grants entre Bots</td>
+<td>Read/message apenas nos especialistas necessários ao handoff</td>
+</tr>
+<tr>
+<td>Cadência de revisão</td>
+<td>Owner revisa resources, grants pessoais e secrets todo mês</td>
+</tr>
+</tbody>
+</table>
+<p>Revisão e revogação fazem parte do desenho, não são limpeza posterior: quem pode compartilhar o Bot revoga grants em <strong>Resources</strong>; membros removem sign-ins/plugins que eles mesmos concederam; ao pedir remoção ao Bot, um cartão de confirmação aparece antes da mudança. Para provenance de PRs, prefira no início o padrão de PRs assinados pelo Bot com a nota do Bot. <strong>Open pull requests as me</strong> é individual por pessoa e pode dificultar auditoria da propriedade compartilhada se ligado cedo demais.</p>
 <h2 id="passo-4-a-thread-consolidada">Passo 4 — A thread consolidada<a class="hlink" href="#passo-4-a-thread-consolidada" aria-hidden="true">#</a></h2>
 <p>Esta é a instrução mais importante — converte interrupções de 20 Bots num hábito só:</p>
 <pre><code class="language-text">Collect every pending decision from the Bots you work with into one

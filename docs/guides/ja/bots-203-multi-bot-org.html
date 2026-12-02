@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/bots-203-multi-bot-org.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/bots-203-multi-bot-org.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "ガイド 4 — マルチ Bot 組織", "description": "事業部門全体を運営する Bot 階層——スペシャリスト Bot に委任するオーケストレーター 1 体と、日次スレッド 1 本で決裁する人間 1 人。", "inLanguage": "ja", "url": "https://till3005.github.io/built-with-devin/guides/ja/bots-203-multi-bot-org.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-30"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "ガイド 4 — マルチ Bot 組織", "description": "事業部門全体を運営する Bot 階層——スペシャリスト Bot に委任するオーケストレーター 1 体と、日次スレッド 1 本で決裁する人間 1 人。", "inLanguage": "ja", "url": "https://till3005.github.io/built-with-devin/guides/ja/bots-203-multi-bot-org.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← ガイド</a> · <a data-lang-link="en" href="../bots-203-multi-bot-org.html">English</a> · <a data-lang-link="pt" href="../pt/bots-203-multi-bot-org.html">Português</a> · <a data-lang-link="zh" href="../zh/bots-203-multi-bot-org.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">上級</span><span class="meta-chip">更新 2026-11-30</span></div>
-<details class="toc" open><summary>このページの目次</summary><ol><li class="d2"><a href="#パターン">パターン</a></li><li class="d2"><a href="#前提条件">前提条件</a></li><li class="d2"><a href="#ステップ-1-まず組織図を設計する">ステップ 1 — まず組織図を設計する</a></li><li class="d2"><a href="#ステップ-2-スペシャリストを作成する">ステップ 2 — スペシャリストを作成する</a></li><li class="d2"><a href="#ステップ-3-grant-を配線する">ステップ 3 — grant を配線する</a></li><li class="d2"><a href="#ステップ-4-集約スレッド">ステップ 4 — 集約スレッド</a></li><li class="d2"><a href="#ステップ-5-ケイデンス-組織の心拍">ステップ 5 — ケイデンス = 組織の心拍</a></li><li class="d2"><a href="#ステップ-6-bot-間プロトコル-botspeak">ステップ 6 — Bot 間プロトコル（BotSpeak）</a></li><li class="d2"><a href="#検証チェックリスト">検証チェックリスト</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#理解度チェック">理解度チェック</a></li><li class="d2"><a href="#出典">出典</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">上級</span><span class="meta-chip">更新 2026-12-03</span></div>
+<details class="toc" open><summary>このページの目次</summary><ol><li class="d2"><a href="#パターン">パターン</a></li><li class="d2"><a href="#前提条件">前提条件</a></li><li class="d2"><a href="#ステップ-1-まず組織図を設計する">ステップ 1 — まず組織図を設計する</a></li><li class="d2"><a href="#ステップ-2-スペシャリストを作成する">ステップ 2 — スペシャリストを作成する</a></li><li class="d2"><a href="#ステップ-3-grant-を配線する">ステップ 3 — grant を配線する</a></li><li class="d3"><a href="#小さな本番システムとしてアクセスをプロビジョニングする">小さな本番システムとしてアクセスをプロビジョニングする</a></li><li class="d2"><a href="#ステップ-4-集約スレッド">ステップ 4 — 集約スレッド</a></li><li class="d2"><a href="#ステップ-5-ケイデンス-組織の心拍">ステップ 5 — ケイデンス = 組織の心拍</a></li><li class="d2"><a href="#ステップ-6-bot-間プロトコル-botspeak">ステップ 6 — Bot 間プロトコル（BotSpeak）</a></li><li class="d2"><a href="#検証チェックリスト">検証チェックリスト</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#理解度チェック">理解度チェック</a></li><li class="d2"><a href="#出典">出典</a></li></ol></details>
 <h1>ガイド 4 — マルチ Bot 組織</h1>
 <p><strong>目標：</strong> 事業部門全体を運営する Bot 階層——スペシャリスト Bot に委任するオーケストレーター 1 体と、日次スレッド 1 本で決裁する人間 1 人。
 <strong>レベル：</strong> 上級
@@ -119,6 +119,71 @@ decision to the orchestrator.
 </code></pre>
 <p>grant は狭く承認する：オーケストレーターはスペシャリストを読みメッセージする；スペシャリスト同士が全員互いに届く必要はない。</p>
 <p><strong>11/20 のアクセスモデル。</strong> 共有 Bot とサービスユーザーは明示的に grant されたリソースしか見えなくなった——repo・シークレット・プラグイン・プレイブック・スキル・MCP サーバーは Bot ごとにスコープされ、セッションにも個別の共有/プライバシー制御がある。組織を配線する前に<a href="https://docs.devin.ai/work-with-devin/bots/access-and-security">アクセスとセキュリティ</a>を読む：スペシャリストにメッセージできてもその repo を読めない Bot は、実際にはハンドオフを受けられない。</p>
+<h3 id="小さな本番システムとしてアクセスをプロビジョニングする">小さな本番システムとしてアクセスをプロビジョニングする<a class="hlink" href="#小さな本番システムとしてアクセスをプロビジョニングする" aria-hidden="true">#</a></h3>
+<p>公式アクセスモデルは、fleet で混同しやすい 3 つの権限を分けます。</p>
+<table>
+<thead>
+<tr>
+<th>アクセスレベル</th>
+<th>できること</th>
+<th>付与先</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Can use</strong></td>
+<td>Bot にメッセージを送り、その session を指示する。session は Bot 自身の connections と secrets で実行され、Bot の会話・memory・起動した session の閲覧も含む</td>
+<td>成果が必要なオペレーター</td>
+</tr>
+<tr>
+<td><strong>Can configure</strong></td>
+<td>instructions、connections、plugins、secrets を変更する</td>
+<td>Bot の maintainer</td>
+</tr>
+<tr>
+<td><strong>Can share</strong></td>
+<td>誰が use/configure/share できるかを決める</td>
+<td>アクセスレビューに責任を持つ owner</td>
+</tr>
+</tbody>
+</table>
+<p>この 3 つは互いに含まれません。既定で全部を同じ人に与えないでください。</p>
+<p>Bot の session は、メッセージを送った人ではなく Bot 自身の connections と secrets を使います。これが shared Bot の挙動を全員で一致させる仕組みである一方、過剰付与を危険にします。 rollout 前に Bot ごとの provisioning 行を書いてください。</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>最小限の決定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>職務境界</td>
+<td>「engineering」ではなく、名前を付けられる 1 つの責任</td>
+</tr>
+<tr>
+<td>Repos と MCP/plugins</td>
+<td>その職務に必要な surface のみ</td>
+</tr>
+<tr>
+<td>Secrets</td>
+<td>その Bot だけが呼ぶサービスには Bot-specific secrets。org secrets は既定で Bot から使える点に注意</td>
+</tr>
+<tr>
+<td>人的アクセス</td>
+<td><code>use</code>、<code>configure</code>、<code>share</code> のリストを分ける</td>
+</tr>
+<tr>
+<td>Bot grants</td>
+<td>ハンドオフに必要な specialist への read/message のみ</td>
+</tr>
+<tr>
+<td>レビュー周期</td>
+<td>owner が resources、個人 grants、secrets を毎月レビュー</td>
+</tr>
+</tbody>
+</table>
+<p>レビューと失効は後片付けではなく設計の一部です。Bot を share できる人は <strong>Resources</strong> から grants を取り消せます。メンバーは自分が付与した sign-ins/plugins を削除できます。Bot に削除を頼む場合も、変更前に確認カードが表示されます。PR の provenance では、fleet が若いうちは既定の Bot-authored PR と Bot 注記を残すのが安全です。<strong>Open pull requests as me</strong> は個人ごとの設定で、早く有効にしすぎると shared ownership を追いにくくします。</p>
 <h2 id="ステップ-4-集約スレッド">ステップ 4 — 集約スレッド<a class="hlink" href="#ステップ-4-集約スレッド" aria-hidden="true">#</a></h2>
 <p>最も重要な指示——20 Bot 分の割り込みを 1 つの習慣に変換する：</p>
 <pre><code class="language-text">Collect every pending decision from the Bots you work with into one

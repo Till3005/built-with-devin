@@ -69,6 +69,32 @@ Approve grants narrowly: the orchestrator reads and messages specialists; specia
 
 **Nov 20 access model.** Shared Bots and service users now see only the resources you explicitly grant — repos, secrets, plugins, playbooks, skills and MCP servers are scoped per-Bot, and sessions carry their own share/privacy controls. Read [access & security](https://docs.devin.ai/work-with-devin/bots/access-and-security) before wiring the org: a Bot that can message a specialist but can't read its repo can't actually take the handoff.
 
+### Provision access like a small production system
+
+The official access model separates three powers that are easy to blur in a fleet:
+
+| Access level | What it allows | Give it to |
+| --- | --- | --- |
+| **Can use** | Message the Bot and direct sessions that run with the Bot's own connections and secrets; includes reading the Bot conversation, memory, and sessions | Operators who need outcomes |
+| **Can configure** | Change instructions, connections, plugins, and secrets | The Bot's maintainer |
+| **Can share** | Decide who else can use, configure, or share the Bot | The owner accountable for access review |
+
+None of these implies the others. Do not hand out all three by default.
+
+A Bot's sessions use the Bot's own connections and secrets, not the messenger's. That is what makes a shared Bot behave consistently — and also what makes over-granting dangerous. Before rollout, write one provisioning row per Bot:
+
+| Field | Minimum decision |
+| --- | --- |
+| Job boundary | One named responsibility, not “engineering” |
+| Repos and MCP/plugins | Only the surfaces the job requires |
+| Secrets | Bot-specific secrets for services only this Bot should call; remember org secrets are already available to Bots |
+| Human access | Separate `use`, `configure`, and `share` lists |
+| Bot grants | Read/message only the specialists needed for the handoff |
+| Review cadence | Monthly owner review of resources, personal grants, and secrets |
+
+Review and revocation are part of the design, not cleanup: people who can share the Bot can revoke grants from **Resources**; members can remove sign-ins/plugins they personally granted; asking the Bot to remove access shows a confirmation card first. For PR provenance, prefer the default Bot-authored PRs with the Bot note while the fleet is young. **Open pull requests as me** is per-person and can make shared ownership harder to audit.
+
+
 ## Step 4 — The roll-up thread
 
 This is the single most important instruction — it converts 20 Bots' worth of interruptions into one habit:
