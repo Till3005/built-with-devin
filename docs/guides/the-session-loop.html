@@ -47,7 +47,7 @@
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guides</a> · <a data-lang-link="ja" href="ja/the-session-loop.html">日本語</a> · <a data-lang-link="pt" href="pt/the-session-loop.html">Português</a> · <a data-lang-link="zh" href="zh/the-session-loop.html">中文</a></p>
 <div class="guide-meta"><span class="meta-chip">Start here</span><span class="meta-chip">Updated 2026-12-03</span></div>
-<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#the-loop-most-people-skip-half-of">The loop most people skip half of</a></li><li class="d2"><a href="#understand-deepwiki-and-ask-devin-before-you-spend-an-acu">Understand: DeepWiki and Ask Devin before you spend an ACU</a></li><li class="d2"><a href="#delegate-the-step-you-already-know">Delegate — the step you already know</a></li><li class="d2"><a href="#choose-the-delegation-surface">Choose the delegation surface</a></li><li class="d2"><a href="#review-a-second-agent-on-every-pr">Review: a second agent on every PR</a></li><li class="d2"><a href="#learn-session-insights-and-the-acu-meter">Learn: Session Insights and the ACU meter</a></li><li class="d2"><a href="#make-the-next-session-cheaper-the-official-best-practice-loop">Make the next session cheaper — the official best-practice loop</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
+<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#the-loop-most-people-skip-half-of">The loop most people skip half of</a></li><li class="d2"><a href="#understand-deepwiki-and-ask-devin-before-you-spend-an-acu">Understand: DeepWiki and Ask Devin before you spend an ACU</a></li><li class="d2"><a href="#delegate-the-step-you-already-know">Delegate — the step you already know</a></li><li class="d2"><a href="#choose-the-delegation-surface">Choose the delegation surface</a></li><li class="d2"><a href="#review-a-second-agent-on-every-pr">Review: a second agent on every PR</a></li><li class="d2"><a href="#learn-session-insights-and-the-acu-meter">Learn: Session Insights and the ACU meter</a></li><li class="d2"><a href="#make-the-next-session-cheaper-the-official-best-practice-loop">Make the next session cheaper — the official best-practice loop</a></li><li class="d2"><a href="#efficiency-controls-model-choice-and-parallelism">Efficiency controls — model choice and parallelism</a></li><li class="d2"><a href="#hands-on-loop-drill-one-task-four-artifacts">Hands-on loop drill — one task, four artifacts</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
 <h1>Guide 19 — The session loop: research, delegate, review, and what it costs</h1>
 <p><strong>Goal:</strong> Run the full Devin loop end to end — understand the codebase before you brief, delegate a scoped session, get an independent review on the PR, and read Session Insights so the next loop is cheaper.
 <strong>Level:</strong> Start here (pairs with <a href="talking-to-devin.html">Guide 18</a>)
@@ -108,6 +108,69 @@
 <li>If sessions repeatedly classify as L/XL, split the work into smaller focused sessions before tuning anything else.</li>
 </ol>
 <p>Community reports point at the same operating constraints from the fleet side. Ryan Carson's solo fleet scaled through named playbooks plus a paper P0 list because <em>human attention</em>, not agent throughput, was the bottleneck. The 100 Days operator learned the cost side: Bot setup burned a third of the weekly quota in two days. The combined rule: before scaling agents, decide where decisions accumulate, where cost is reviewed, and which repeated lesson becomes a Skill.</p>
+<h2 id="efficiency-controls-model-choice-and-parallelism">Efficiency controls — model choice and parallelism<a class="hlink" href="#efficiency-controls-model-choice-and-parallelism" aria-hidden="true">#</a></h2>
+<p>Model choice is a cost-control decision, not a preference menu:</p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Use when</th>
+<th>Boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adaptive</td>
+<td>Mixed routine work where automatic routing should choose the efficient model</td>
+<td>In CLI/Desktop it may need enterprise enablement; do not use it when you need one fixed model for comparison or compliance</td>
+</tr>
+<tr>
+<td>Fusion</td>
+<td>Complex work that needs frontier planning but has substantial mechanical implementation</td>
+<td>Paid CLI/Desktop feature; lead and sidekick bill at their own rates; not available on legacy/credit plans</td>
+</tr>
+<tr>
+<td>Fixed model</td>
+<td>Benchmarking, regulated workflows, or reproducing a prior result</td>
+<td>You own the cost/quality tradeoff explicitly</td>
+</tr>
+</tbody>
+</table>
+<p>Parallelism is also a design decision. Use parallel sessions only when the work partitions cleanly: independent modules, jobs, files, or services, each with its own verification. Before launching lanes, write a small lane table — input, owner session, output artifact, verification command, merge order. If two lanes can edit the same file or migration ordering matters, serialize them or assign one integrator lane. Official migration examples pair parallel sessions with Skills so every lane applies the same conversion rules.</p>
+<h2 id="hands-on-loop-drill-one-task-four-artifacts">Hands-on loop drill — one task, four artifacts<a class="hlink" href="#hands-on-loop-drill-one-task-four-artifacts" aria-hidden="true">#</a></h2>
+<p>Run this drill before delegating larger work. Pick a real but bounded task that should fit an XS/S session.</p>
+<table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>Exact action</th>
+<th>Acceptance check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Understand</td>
+<td>Ask DeepWiki/Ask Devin where the behavior lives and which existing pattern to follow</td>
+<td>Paste one cited file/path into the brief</td>
+</tr>
+<tr>
+<td>Delegate</td>
+<td>Start one session with the eight-gate brief from Guide 18</td>
+<td>The session completes without an avoidable clarification</td>
+</tr>
+<tr>
+<td>Review</td>
+<td>Run CI plus Devin Review on the resulting PR</td>
+<td>Every finding is fixed, dismissed with a reason, or escalated before merge</td>
+</tr>
+<tr>
+<td>Learn</td>
+<td>Open Session Insights and record size, ACUs, user messages, and one recommended improvement</td>
+<td>Save one reusable improvement as a Skill, knowledge fix, blueprint fix, or next-brief edit</td>
+</tr>
+</tbody>
+</table>
+<p>The drill passes only when all four artifacts exist. If size is L/XL, split the next attempt before tuning the prompt. If user messages are high but ACUs are low, treat it as missing context or slow human feedback. If ACUs are high with few messages, inspect retries, dead ends, and machine setup. If the same failure appears twice, fix the environment or knowledge layer instead of re-running the same brief.</p>
 <h2 id="verify-it">Verify it<a class="hlink" href="#verify-it" aria-hidden="true">#</a></h2>
 <ul>
 <li><label><input type="checkbox"> You can answer "where does X live and what calls it" from DeepWiki/Ask Devin <em>without</em> starting a session.</label></li>
@@ -134,6 +197,7 @@
 <li><a href="https://docs.devin.ai/work-with-devin/deepwiki">DeepWiki</a> + <a href="https://docs.devin.ai/work-with-devin/ask-devin">Ask Devin</a> — indexing, effort levels, Plan mode, <a href="https://deepwiki.com">deepwiki.com</a> for public repos</li>
 <li><a href="https://docs.devin.ai/work-with-devin/devin-review">Devin Review</a> — <code>/devin review</code>, auto-review, <a href="https://devin.ai/blog/devin-review-2">Review 2.0 cost cut</a></li>
 <li><a href="https://docs.devin.ai/product-guides/session-insights">Session Insights</a> — XS–XL sizing, ACU/message metrics, API</li>
+<li><a href="https://docs.devin.ai/cli/adaptive.md">Adaptive</a> + <a href="https://docs.devin.ai/cli/fusion.md">Fusion</a> + <a href="https://docs.devin.ai/use-cases/examples/java-upgrades.md">Java upgrades with parallel sessions</a> — model routing, lead/sidekick cost shape, and lane design</li>
 <li>Next: <a href="talking-to-devin.html">Guide 18 — Talking to Devin</a> if you haven't · <a href="playbooks-and-knowledge.html">Guide 9 — Playbooks</a> to make the improved brief permanent</li>
 <li><a href="https://docs.devin.ai/work-with-devin/stacked-prs">Stacked PRs docs</a> — ordered bottom-up GitHub stacks, atomic merge, limitations</li>
 <li><a href="https://docs.devin.ai/release-notes/overview">Release notes — Nov 23, 2026</a> — automation <code>Run now</code> and Preflight secret dependency warnings</li>

@@ -34,9 +34,9 @@
       "guides": [
         "guides/the-session-loop.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P0",
-      "notes": "The loop is explained, but there is no dedicated hands-on lab for DeepWiki, Ask Devin, and Devin Review."
+      "notes": "Guide 19 now includes a hands-on Understand → Delegate → Review → Learn drill with concrete artifacts and acceptance checks."
     },
     {
       "id": "first-session-delegation",
@@ -64,9 +64,9 @@
       "guides": [
         "guides/the-session-loop.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P0",
-      "notes": "Guide 19 now distills official Session Insights best practices and community cost/attention constraints; a standalone efficiency lab would still help."
+      "notes": "Guide 19 now covers Session Insights metrics, official cost-reduction practices, community constraints, and a measurable efficiency drill."
     },
     {
       "id": "prompting-and-delegation",

@@ -47,7 +47,7 @@
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← ガイド</a> · <a data-lang-link="en" href="../the-session-loop.html">English</a> · <a data-lang-link="pt" href="../pt/the-session-loop.html">Português</a> · <a data-lang-link="zh" href="../zh/the-session-loop.html">中文</a></p>
 <div class="guide-meta"><span class="meta-chip">ここから</span><span class="meta-chip">更新 2026-12-03</span></div>
-<details class="toc" open><summary>このページの目次</summary><ol><li class="d2"><a href="#大半の人が半分しか回さないループ">大半の人が半分しか回さないループ</a></li><li class="d2"><a href="#理解-最初の-acu-を使う前に-deepwiki-と-ask-devin">理解：最初の ACU を使う前に DeepWiki と Ask Devin</a></li><li class="d2"><a href="#委任-もう知っているステップ">委任——もう知っているステップ</a></li><li class="d2"><a href="#委任インターフェースを選ぶ">委任インターフェースを選ぶ</a></li><li class="d2"><a href="#レビュー-すべての-pr-に第二のエージェント">レビュー：すべての PR に第二のエージェント</a></li><li class="d2"><a href="#学習-session-insights-と-acu-メーター">学習：Session Insights と ACU メーター</a></li><li class="d2"><a href="#次のセッションを安くする-公式ベストプラクティスのループ">次のセッションを安くする——公式ベストプラクティスのループ</a></li><li class="d2"><a href="#確認リスト">確認リスト</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#理解度チェック">理解度チェック</a></li><li class="d2"><a href="#出典">出典</a></li></ol></details>
+<details class="toc" open><summary>このページの目次</summary><ol><li class="d2"><a href="#大半の人が半分しか回さないループ">大半の人が半分しか回さないループ</a></li><li class="d2"><a href="#理解-最初の-acu-を使う前に-deepwiki-と-ask-devin">理解：最初の ACU を使う前に DeepWiki と Ask Devin</a></li><li class="d2"><a href="#委任-もう知っているステップ">委任——もう知っているステップ</a></li><li class="d2"><a href="#委任インターフェースを選ぶ">委任インターフェースを選ぶ</a></li><li class="d2"><a href="#レビュー-すべての-pr-に第二のエージェント">レビュー：すべての PR に第二のエージェント</a></li><li class="d2"><a href="#学習-session-insights-と-acu-メーター">学習：Session Insights と ACU メーター</a></li><li class="d2"><a href="#次のセッションを安くする-公式ベストプラクティスのループ">次のセッションを安くする——公式ベストプラクティスのループ</a></li><li class="d2"><a href="#効率コントロール-モデル選択と並列化">効率コントロール——モデル選択と並列化</a></li><li class="d2"><a href="#ハンズオンループ演習-1-つのタスク-4-つの-artifact">ハンズオンループ演習——1 つのタスク、4 つの artifact</a></li><li class="d2"><a href="#確認リスト">確認リスト</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#理解度チェック">理解度チェック</a></li><li class="d2"><a href="#出典">出典</a></li></ol></details>
 <h1>ガイド 19 — セッションの全ループ：リサーチ、委任、レビュー、そしてコスト</h1>
 <p><strong>目標：</strong> Devin の全ループを端から端まで回す——ブリーフを書く前にインデックスでコードベースを理解し、スコープされたセッションを委任し、独立レビューを PR に通し、Session Insights を読んで次のループを安くする。
 <strong>レベル：</strong> 入門（<a href="talking-to-devin.html">ガイド 18</a> とペア）
@@ -108,6 +108,69 @@
 <li>セッションが繰り返し L/XL に分類されるなら、他の調整より先に、小さく焦点の絞られたセッションへ分割します。</li>
 </ol>
 <p>コミュニティの実戦レポートも、fleet 側では同じ制約を示しています。Ryan Carson の一人 fleet が機能したのは、命名された playbook と紙の P0 リストがあったからで、ボトルネックは agent の throughput ではなく<em>人間の注意力</em>でした。100 Days の運用者はコスト側を学びました。Bot の初期構築だけで 2 日間に週次クォータの 3 分の 1 を消費したのです。統合すると、agent を増やす前に「判断をどこに集約するか」「コストをどこで振り返るか」「どの繰り返し知見を Skill に昇格するか」を決める、というルールになります。</p>
+<h2 id="効率コントロール-モデル選択と並列化">効率コントロール——モデル選択と並列化<a class="hlink" href="#効率コントロール-モデル選択と並列化" aria-hidden="true">#</a></h2>
+<p>モデル選択は好みではなく、コスト管理の決定です。</p>
+<table>
+<thead>
+<tr>
+<th>モード</th>
+<th>使う場面</th>
+<th>境界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adaptive</td>
+<td>日常的な混合作業で、効率の良いモデルへ自動 routing させたい場合</td>
+<td>CLI/Desktop では enterprise 管理者の有効化が必要なことがある。比較や compliance のため固定モデルが必要な場合は使わない</td>
+</tr>
+<tr>
+<td>Fusion</td>
+<td>frontier 級の計画が必要だが、実装の多くが機械的な複雑タスク</td>
+<td>有料 CLI/Desktop 機能。lead と sidekick はそれぞれの料率で課金。legacy/credit plan では利用不可</td>
+</tr>
+<tr>
+<td>固定モデル</td>
+<td>benchmark、規制対象 workflow、過去結果の再現</td>
+<td>コスト/品質の tradeoff を自分で明示的に負う</td>
+</tr>
+</tbody>
+</table>
+<p>並列化も設計判断です。作業がきれいに分割できる場合だけ parallel sessions を使います。独立した module、job、file、service で、各 lane に独自の検証があることが条件です。起動前に小さな lane 表を書きます——input、担当 session、output artifact、検証 command、merge 順。2 つの lane が同じ file を編集する可能性がある場合、または migration の順序に依存関係がある場合は、直列化するか integrator lane を 1 つ置きます。公式 migration 例では parallel sessions と Skills を組み合わせ、すべての lane が同じ conversion rule を適用します。</p>
+<h2 id="ハンズオンループ演習-1-つのタスク-4-つの-artifact">ハンズオンループ演習——1 つのタスク、4 つの artifact<a class="hlink" href="#ハンズオンループ演習-1-つのタスク-4-つの-artifact" aria-hidden="true">#</a></h2>
+<p>大きな仕事を委任する前に、この演習を実行します。実際の、しかし境界が明確で XS/S session に収まるはずのタスクを選んでください。</p>
+<table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>実行すること</th>
+<th>合格条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>理解</td>
+<td>DeepWiki/Ask Devin に、挙動がどこにあり、どの既存パターンに従うべきかを聞く</td>
+<td>引用付きの file/path を brief に貼る</td>
+</tr>
+<tr>
+<td>委任</td>
+<td>Guide 18 の 8 ゲート brief で session を 1 つ開始する</td>
+<td>avoidable な確認なしに session が完了する</td>
+</tr>
+<tr>
+<td>レビュー</td>
+<td>生成された PR で CI + Devin Review を実行する</td>
+<td>merge 前にすべての finding を修正、理由付きで却下、または人間へ escalation する</td>
+</tr>
+<tr>
+<td>学習</td>
+<td>Session Insights を開き、size、ACU、user messages、改善提案 1 件を記録する</td>
+<td>再利用できる改善 1 件を Skill、knowledge 修正、blueprint 修正、または次の brief 編集として保存する</td>
+</tr>
+</tbody>
+</table>
+<p>4 つの artifact がすべて存在して初めて合格です。size が L/XL なら、prompt を調整する前に次回は分割してください。user messages が多く ACU が低いなら、context 不足または人間の feedback が遅い可能性を疑います。ACU が高く messages が少ないなら、retry、dead end、machine setup を確認します。同じ失敗が 2 回出たら、同じ brief を再実行せず environment か knowledge layer を直してください。</p>
 <h2 id="確認リスト">確認リスト<a class="hlink" href="#確認リスト" aria-hidden="true">#</a></h2>
 <ul>
 <li><label><input type="checkbox"> セッションを立てずに、DeepWiki/Ask Devin で「X はどこにあり、何が呼ぶか」を答えられる。</label></li>
@@ -137,6 +200,7 @@
 <li>次へ：<a href="talking-to-devin.html">ガイド 18 — Devin との話し方</a> をまだなら · <a href="playbooks-and-knowledge.html">ガイド 9 — Playbooks</a> で改善したブリーフを永続化</li>
 <li><a href="https://docs.devin.ai/work-with-devin/stacked-prs">Stacked PRs docs</a> — GitHub の bottom-up stack、atomic merge、制限</li>
 <li><a href="https://docs.devin.ai/release-notes/overview">Release notes — 2026-11-23</a> — automation の <code>Run now</code> と Preflight secret 依存警告</li>
+<li><a href="https://docs.devin.ai/cli/adaptive.md">Adaptive</a> + <a href="https://docs.devin.ai/cli/fusion.md">Fusion</a> + <a href="https://docs.devin.ai/use-cases/examples/java-upgrades.md">parallel sessions を使う Java upgrade 例</a> — モデル routing、lead/sidekick のコスト構造、lane 設計</li>
 </ul>
 <section class="related"><h3>同じステージ — ステージ0 · 基礎</h3><p><a href="talking-to-devin.html">ガイド 18 — Devin への伝え方：プロンプトの教義</a> · <a href="devin-desktop.html">ガイド 17 — Devin Desktop</a> · <a href="devin-cli.html">ガイド 12 — Devin CLI と拡張性</a> · <a href="bots-101-first-bot.html">ガイド 1 — 初めての Bot</a> · <a href="official-cookbook.html">ガイド 13 — 公式ユースケース・クックブック</a></p></section>
 <nav class="guide-pager"><a class="pg-prev" href="talking-to-devin.html"><span class="pg-dir">← 前へ</span><span class="pg-t">ガイド 18 — Devin への伝え方：プロンプトの教義</span></a><a class="pg-next" href="devin-desktop.html"><span class="pg-dir">次へ →</span><span class="pg-t">ガイド 17 — Devin Desktop</span></a></nav>

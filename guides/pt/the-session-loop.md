@@ -75,6 +75,33 @@ Session Insights não é só um painel de autópsia; as boas práticas oficiais 
 Os relatos da comunidade apontam as mesmas restrições no lado das frotas. A frota solo de Ryan Carson escalou com playbooks nomeados e uma lista P0 em papel porque o gargalo era a *atenção humana*, não a vazão dos agentes. O operador do 100 Days aprendeu o lado do custo: a configuração inicial dos Bots queimou um terço da cota semanal em dois dias. A regra combinada: antes de escalar agentes, decida onde decisões se acumulam, onde custo é revisto e qual aprendizado repetido vira Skill.
 
 
+## Controles de eficiência — escolha de modelo e paralelismo
+
+Escolha de modelo é uma decisão de custo, não um menu de preferências:
+
+| Modo | Use quando | Limite |
+| --- | --- | --- |
+| Adaptive | Trabalho rotineiro misto em que o roteamento automático deve escolher o modelo eficiente | Em CLI/Desktop pode exigir habilitação enterprise; não use quando precisa de um modelo fixo para comparação ou compliance |
+| Fusion | Trabalho complexo que precisa de planejamento frontier, mas tem bastante implementação mecânica | Recurso pago de CLI/Desktop; lead e sidekick cobram nas próprias tarifas; indisponível em planos legacy/credit |
+| Modelo fixo | Benchmarks, fluxos regulados ou reprodução de resultado anterior | Você assume explicitamente o tradeoff custo/qualidade |
+
+Paralelismo também é decisão de design. Use sessões paralelas só quando o trabalho se divide limpo: módulos, jobs, arquivos ou serviços independentes, cada lane com verificação própria. Antes de lançar, escreva uma pequena tabela de lanes — input, sessão responsável, artifact de saída, comando de verificação, ordem de merge. Se duas lanes podem editar o mesmo arquivo ou a ordem da migração importa, serialize ou crie uma lane integradora. Os exemplos oficiais de migração combinam sessões paralelas com Skills para que todas as lanes apliquem as mesmas regras de conversão.
+
+
+## Exercício prático do loop — uma tarefa, quatro artefatos
+
+Execute este exercício antes de delegar trabalho maior. Escolha uma tarefa real, mas delimitada, que deveria caber numa sessão XS/S.
+
+| Artefato | Ação exata | Critério de aceite |
+| --- | --- | --- |
+| Entender | Pergunte ao DeepWiki/Ask Devin onde o comportamento vive e qual padrão existente seguir | Cole um arquivo/caminho citado no brief |
+| Delegar | Inicie uma sessão com o brief de oito portões do Guia 18 | A sessão termina sem esclarecimento evitável |
+| Revisar | Rode CI + Devin Review no PR resultante | Todo finding é corrigido, rejeitado com motivo ou escalado antes do merge |
+| Aprender | Abra Session Insights e registre tamanho, ACUs, mensagens do usuário e uma melhoria recomendada | Salve uma melhoria reutilizável como Skill, correção de knowledge, correção de blueprint ou edição do próximo brief |
+
+O exercício só passa quando os quatro artefatos existem. Se o tamanho for L/XL, divida a próxima tentativa antes de ajustar o prompt. Se houver muitas mensagens do usuário e poucos ACUs, suspeite de contexto faltante ou feedback humano lento. Se houver muitos ACUs e poucas mensagens, inspecione retries, becos e machine setup. Se a mesma falha aparecer duas vezes, corrija ambiente ou knowledge em vez de rodar o mesmo brief de novo.
+
+
 ## Checklist de verificação
 
 - [ ] Você responde "onde mora X e quem o chama" pelo DeepWiki/Ask Devin *sem* abrir sessão.
@@ -104,3 +131,4 @@ Os relatos da comunidade apontam as mesmas restrições no lado das frotas. A fr
 - Próximo: [Guia 18 — Falando com o Devin](talking-to-devin.md) se ainda não leu · [Guia 9 — Playbooks](playbooks-and-knowledge.md) para fixar o brief melhorado
 - [Stacked PRs docs](https://docs.devin.ai/work-with-devin/stacked-prs) — stacks GitHub bottom-up, merge atômico, limitações
 - [Release notes — 23 nov 2026](https://docs.devin.ai/release-notes/overview) — `Run now` em automações e aviso de dependência de secret em Preflight
+- [Adaptive](https://docs.devin.ai/cli/adaptive.md) + [Fusion](https://docs.devin.ai/cli/fusion.md) + [exemplo de upgrade Java com sessões paralelas](https://docs.devin.ai/use-cases/examples/java-upgrades.md) — roteamento de modelo, formato de custo lead/sidekick e desenho de lanes

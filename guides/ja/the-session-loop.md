@@ -75,6 +75,33 @@ Session Insights は事後分析ビューアだけではありません。公式
 コミュニティの実戦レポートも、fleet 側では同じ制約を示しています。Ryan Carson の一人 fleet が機能したのは、命名された playbook と紙の P0 リストがあったからで、ボトルネックは agent の throughput ではなく*人間の注意力*でした。100 Days の運用者はコスト側を学びました。Bot の初期構築だけで 2 日間に週次クォータの 3 分の 1 を消費したのです。統合すると、agent を増やす前に「判断をどこに集約するか」「コストをどこで振り返るか」「どの繰り返し知見を Skill に昇格するか」を決める、というルールになります。
 
 
+## 効率コントロール——モデル選択と並列化
+
+モデル選択は好みではなく、コスト管理の決定です。
+
+| モード | 使う場面 | 境界 |
+| --- | --- | --- |
+| Adaptive | 日常的な混合作業で、効率の良いモデルへ自動 routing させたい場合 | CLI/Desktop では enterprise 管理者の有効化が必要なことがある。比較や compliance のため固定モデルが必要な場合は使わない |
+| Fusion | frontier 級の計画が必要だが、実装の多くが機械的な複雑タスク | 有料 CLI/Desktop 機能。lead と sidekick はそれぞれの料率で課金。legacy/credit plan では利用不可 |
+| 固定モデル | benchmark、規制対象 workflow、過去結果の再現 | コスト/品質の tradeoff を自分で明示的に負う |
+
+並列化も設計判断です。作業がきれいに分割できる場合だけ parallel sessions を使います。独立した module、job、file、service で、各 lane に独自の検証があることが条件です。起動前に小さな lane 表を書きます——input、担当 session、output artifact、検証 command、merge 順。2 つの lane が同じ file を編集する可能性がある場合、または migration の順序に依存関係がある場合は、直列化するか integrator lane を 1 つ置きます。公式 migration 例では parallel sessions と Skills を組み合わせ、すべての lane が同じ conversion rule を適用します。
+
+
+## ハンズオンループ演習——1 つのタスク、4 つの artifact
+
+大きな仕事を委任する前に、この演習を実行します。実際の、しかし境界が明確で XS/S session に収まるはずのタスクを選んでください。
+
+| Artifact | 実行すること | 合格条件 |
+| --- | --- | --- |
+| 理解 | DeepWiki/Ask Devin に、挙動がどこにあり、どの既存パターンに従うべきかを聞く | 引用付きの file/path を brief に貼る |
+| 委任 | Guide 18 の 8 ゲート brief で session を 1 つ開始する |  avoidable な確認なしに session が完了する |
+| レビュー | 生成された PR で CI + Devin Review を実行する | merge 前にすべての finding を修正、理由付きで却下、または人間へ escalation する |
+| 学習 | Session Insights を開き、size、ACU、user messages、改善提案 1 件を記録する | 再利用できる改善 1 件を Skill、knowledge 修正、blueprint 修正、または次の brief 編集として保存する |
+
+4 つの artifact がすべて存在して初めて合格です。size が L/XL なら、prompt を調整する前に次回は分割してください。user messages が多く ACU が低いなら、context 不足または人間の feedback が遅い可能性を疑います。ACU が高く messages が少ないなら、retry、dead end、machine setup を確認します。同じ失敗が 2 回出たら、同じ brief を再実行せず environment か knowledge layer を直してください。
+
+
 ## 確認リスト
 
 - [ ] セッションを立てずに、DeepWiki/Ask Devin で「X はどこにあり、何が呼ぶか」を答えられる。
@@ -104,3 +131,4 @@ Session Insights は事後分析ビューアだけではありません。公式
 - 次へ：[ガイド 18 — Devin との話し方](talking-to-devin.md) をまだなら · [ガイド 9 — Playbooks](playbooks-and-knowledge.md) で改善したブリーフを永続化
 - [Stacked PRs docs](https://docs.devin.ai/work-with-devin/stacked-prs) — GitHub の bottom-up stack、atomic merge、制限
 - [Release notes — 2026-11-23](https://docs.devin.ai/release-notes/overview) — automation の `Run now` と Preflight secret 依存警告
+- [Adaptive](https://docs.devin.ai/cli/adaptive.md) + [Fusion](https://docs.devin.ai/cli/fusion.md) + [parallel sessions を使う Java upgrade 例](https://docs.devin.ai/use-cases/examples/java-upgrades.md) — モデル routing、lead/sidekick のコスト構造、lane 設計

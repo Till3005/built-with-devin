@@ -75,6 +75,33 @@ Session Insights is not just a post-mortem viewer; the official best practices m
 Community reports point at the same operating constraints from the fleet side. Ryan Carson's solo fleet scaled through named playbooks plus a paper P0 list because *human attention*, not agent throughput, was the bottleneck. The 100 Days operator learned the cost side: Bot setup burned a third of the weekly quota in two days. The combined rule: before scaling agents, decide where decisions accumulate, where cost is reviewed, and which repeated lesson becomes a Skill.
 
 
+## Efficiency controls — model choice and parallelism
+
+Model choice is a cost-control decision, not a preference menu:
+
+| Mode | Use when | Boundary |
+| --- | --- | --- |
+| Adaptive | Mixed routine work where automatic routing should choose the efficient model | In CLI/Desktop it may need enterprise enablement; do not use it when you need one fixed model for comparison or compliance |
+| Fusion | Complex work that needs frontier planning but has substantial mechanical implementation | Paid CLI/Desktop feature; lead and sidekick bill at their own rates; not available on legacy/credit plans |
+| Fixed model | Benchmarking, regulated workflows, or reproducing a prior result | You own the cost/quality tradeoff explicitly |
+
+Parallelism is also a design decision. Use parallel sessions only when the work partitions cleanly: independent modules, jobs, files, or services, each with its own verification. Before launching lanes, write a small lane table — input, owner session, output artifact, verification command, merge order. If two lanes can edit the same file or migration ordering matters, serialize them or assign one integrator lane. Official migration examples pair parallel sessions with Skills so every lane applies the same conversion rules.
+
+
+## Hands-on loop drill — one task, four artifacts
+
+Run this drill before delegating larger work. Pick a real but bounded task that should fit an XS/S session.
+
+| Artifact | Exact action | Acceptance check |
+| --- | --- | --- |
+| Understand | Ask DeepWiki/Ask Devin where the behavior lives and which existing pattern to follow | Paste one cited file/path into the brief |
+| Delegate | Start one session with the eight-gate brief from Guide 18 | The session completes without an avoidable clarification |
+| Review | Run CI plus Devin Review on the resulting PR | Every finding is fixed, dismissed with a reason, or escalated before merge |
+| Learn | Open Session Insights and record size, ACUs, user messages, and one recommended improvement | Save one reusable improvement as a Skill, knowledge fix, blueprint fix, or next-brief edit |
+
+The drill passes only when all four artifacts exist. If size is L/XL, split the next attempt before tuning the prompt. If user messages are high but ACUs are low, treat it as missing context or slow human feedback. If ACUs are high with few messages, inspect retries, dead ends, and machine setup. If the same failure appears twice, fix the environment or knowledge layer instead of re-running the same brief.
+
+
 ## Verify it
 
 - [ ] You can answer "where does X live and what calls it" from DeepWiki/Ask Devin *without* starting a session.
@@ -101,6 +128,7 @@ Community reports point at the same operating constraints from the fleet side. R
 - [DeepWiki](https://docs.devin.ai/work-with-devin/deepwiki) + [Ask Devin](https://docs.devin.ai/work-with-devin/ask-devin) — indexing, effort levels, Plan mode, [deepwiki.com](https://deepwiki.com) for public repos
 - [Devin Review](https://docs.devin.ai/work-with-devin/devin-review) — `/devin review`, auto-review, [Review 2.0 cost cut](https://devin.ai/blog/devin-review-2)
 - [Session Insights](https://docs.devin.ai/product-guides/session-insights) — XS–XL sizing, ACU/message metrics, API
+- [Adaptive](https://docs.devin.ai/cli/adaptive.md) + [Fusion](https://docs.devin.ai/cli/fusion.md) + [Java upgrades with parallel sessions](https://docs.devin.ai/use-cases/examples/java-upgrades.md) — model routing, lead/sidekick cost shape, and lane design
 - Next: [Guide 18 — Talking to Devin](talking-to-devin.md) if you haven't · [Guide 9 — Playbooks](playbooks-and-knowledge.md) to make the improved brief permanent
 - [Stacked PRs docs](https://docs.devin.ai/work-with-devin/stacked-prs) — ordered bottom-up GitHub stacks, atomic merge, limitations
 - [Release notes — Nov 23, 2026](https://docs.devin.ai/release-notes/overview) — automation `Run now` and Preflight secret dependency warnings
