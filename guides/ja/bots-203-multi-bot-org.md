@@ -162,7 +162,7 @@ Jenny はこれを **1 日 4 回**運用し、**絵文字で**答える。規律
 - [Introducing Devin Bots](https://devin.ai/blog/introducing-devin-bots) — SuperJennyStack の数値、grant ハンドオフの亜種
 - [Jenny Xu の一次投稿](https://www.linkedin.com/posts/xujennyc_i-used-to-have-50-prs-a-week-now-i-have-activity-7528501881103601665-TXX5) — 自己申告の収益 6 倍と運用詳細
 - [BotSpeak 記事](https://x.com/xujennyc/status/2123111543105868166) — Bot 間プロトコルと注意力効果の数値
-- [Bot マーケットプレイス](https://devin.ai/bots/templates) — SuperJennyStack コミュニティテンプレート + 公式テンプレート 18 種
+- [Bot マーケットプレイス](https://devin.ai/bots/templates) — SuperJennyStack コミュニティテンプレート + 公式テンプレート 22 種
 - [Bots ドキュメント](https://docs.devin.ai/work-with-devin/bots) — grants、メモリ、[アクセスとセキュリティ](https://docs.devin.ai/work-with-devin/bots/access-and-security)
 - [Org Charts ローンチ](https://devincentral.com/news/editorial-cognition-launches-org-charts-canvas-for-unified-devin-bot-m) — フリートキャンバス（11/25）：成果・進捗・要対応項目を 1 ビューに集約
 - 関連：[ガイド 5 — 参照基盤スウォーム](bots-204-reference-grounded-swarm.md) *運用*ではなく*執筆*するスウォーム向け
