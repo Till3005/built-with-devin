@@ -2,28 +2,14 @@
   {
     "file": "README.md",
     "official_urls_not_in_inventory": [
-      "https://cognition.com/blog/devin-annual-performance-review-2025",
-      "https://cognition.com/blog/dotnet-migration-with-devin",
-      "https://cognition.com/blog/how-to-automate-failure-triages-and-10x-test-generation-what-weve-learned-deploying-ai-across-hilsil-workflows",
-      "https://cognition.com/blog/swe-2-1",
-      "https://cognition.com/blog/swe-2-flash",
       "https://devin.ai/bots/templates",
-      "https://docs.devin.ai",
       "https://docs.devin.ai/cli/changelog/stable",
       "https://docs.devin.ai/cli/index.md",
-      "https://docs.devin.ai/desktop/changelog",
       "https://docs.devin.ai/ja/work-with-devin/bots",
-      "https://docs.devin.ai/product-guides/automations",
-      "https://docs.devin.ai/product-guides/session-insights",
-      "https://docs.devin.ai/product-guides/skills",
-      "https://docs.devin.ai/release-notes/overview",
       "https://docs.devin.ai/sdk",
       "https://docs.devin.ai/tutorial-library",
       "https://docs.devin.ai/use-cases/best-practices.md",
       "https://docs.devin.ai/use-cases/gallery/index.md",
-      "https://docs.devin.ai/work-with-devin/bots",
-      "https://docs.devin.ai/work-with-devin/bots/access-and-security",
-      "https://docs.devin.ai/work-with-devin/bots/templates",
       "https://docs.devin.ai/zh/work-with-devin/bots",
       "https://learndevin.com"
     ]
@@ -31,65 +17,43 @@
   {
     "file": "docs/index.html",
     "official_urls_not_in_inventory": [
-      "https://docs.devin.ai",
-      "https://docs.devin.ai/cli/index.md",
-      "https://docs.devin.ai/product-guides/automations",
-      "https://docs.devin.ai/release-notes/overview",
-      "https://docs.devin.ai/work-with-devin/bots"
+      "https://docs.devin.ai/cli/index.md"
     ]
   },
   {
     "file": "docs/economics.md",
-    "official_urls_not_in_inventory": [
-      "https://cognition.com/blog/devin-annual-performance-review-2025"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "docs/devin-bots-anatomy.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/work-with-devin/bots",
-      "https://docs.devin.ai/work-with-devin/bots/access-and-security"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "docs/reproducing-devin-bots.md",
     "official_urls_not_in_inventory": [
-      "https://devin.ai/bots/templates",
-      "https://docs.devin.ai/work-with-devin/bots"
+      "https://devin.ai/bots/templates"
     ]
   },
   {
     "file": "guides/api-automation.md",
     "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/api-reference/common-flows",
-      "https://docs.devin.ai/api-reference/getting-started/teams-quickstart",
-      "https://docs.devin.ai/api-reference/overview",
-      "https://docs.devin.ai/api-reference/release-notes",
-      "https://docs.devin.ai/api-reference/v3/automations/post-organizations-automations",
       "https://docs.devin.ai/sdk"
     ]
   },
   {
     "file": "guides/automations-101-event-driven.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/product-guides/automations",
-      "https://docs.devin.ai/release-notes/overview"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/bot-outcome-prompts.md",
     "official_urls_not_in_inventory": [
-      "https://devin.ai/bots/templates",
-      "https://docs.devin.ai/work-with-devin/bots"
+      "https://devin.ai/bots/templates"
     ]
   },
   {
     "file": "guides/bots-101-first-bot.md",
     "official_urls_not_in_inventory": [
-      "https://devin.ai/bots/templates",
-      "https://docs.devin.ai/product-guides/memory",
-      "https://docs.devin.ai/release-notes/2026",
-      "https://docs.devin.ai/work-with-devin/bots"
+      "https://devin.ai/bots/templates"
     ]
   },
   {
@@ -98,16 +62,12 @@
   },
   {
     "file": "guides/bots-202-scheduled-sentinel.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/product-guides/automations"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/bots-203-multi-bot-org.md",
     "official_urls_not_in_inventory": [
-      "https://devin.ai/bots/templates",
-      "https://docs.devin.ai/work-with-devin/bots",
-      "https://docs.devin.ai/work-with-devin/bots/access-and-security"
+      "https://devin.ai/bots/templates"
     ]
   },
   {
@@ -116,15 +76,11 @@
   },
   {
     "file": "guides/community-field-reports.md",
-    "official_urls_not_in_inventory": [
-      "https://cognition.com/blog/devin-annual-performance-review-2025"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/design-with-devin.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/essential-guidelines/instructing-devin-effectively"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/devin-apps.md",
@@ -136,49 +92,32 @@
       "https://docs.devin.ai/cli/essential-commands.md",
       "https://docs.devin.ai/cli/extensibility/index.md",
       "https://docs.devin.ai/cli/index.md",
-      "https://docs.devin.ai/cli/introducing-devin-cli.md",
-      "https://docs.devin.ai/work-with-devin/local-hands"
+      "https://docs.devin.ai/cli/introducing-devin-cli.md"
     ]
   },
   {
     "file": "guides/devin-desktop.md",
     "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/cli/changelog/stable",
-      "https://docs.devin.ai/desktop/changelog",
-      "https://docs.devin.ai/release-notes/2026",
-      "https://docs.devin.ai/work-with-devin/local-hands"
+      "https://docs.devin.ai/cli/changelog/stable"
     ]
   },
   {
     "file": "guides/dynamic-workflows.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/product-guides/skills",
-      "https://docs.devin.ai/work-with-devin/advanced-capabilities",
-      "https://docs.devin.ai/work-with-devin/devin-mcp",
-      "https://docs.devin.ai/work-with-devin/dynamic-workflows"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/enterprise-playbook.md",
     "official_urls_not_in_inventory": [
-      "https://docs.devin.ai",
-      "https://docs.devin.ai/cloud/outposts/overview",
-      "https://docs.devin.ai/onboard-devin/environment/blueprint-reference",
-      "https://docs.devin.ai/release-notes/2026",
       "https://learndevin.com/course/devin-for-admins"
     ]
   },
   {
     "file": "guides/living-evals.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/work-with-devin/testing-and-recordings"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/migrations-at-scale.md",
     "official_urls_not_in_inventory": [
-      "https://cognition.com/blog/dotnet-migration-with-devin",
-      "https://docs.devin.ai",
       "https://docs.devin.ai/use-cases/best-practices.md",
       "https://docs.devin.ai/use-cases/examples/cobol-modernization.md",
       "https://docs.devin.ai/use-cases/examples/java-upgrades.md",
@@ -186,8 +125,7 @@
       "https://docs.devin.ai/use-cases/examples/nosql-to-sql.md",
       "https://docs.devin.ai/use-cases/examples/sas-to-pyspark.md",
       "https://docs.devin.ai/use-cases/gallery/index.md",
-      "https://docs.devin.ai/use-cases/migration-modernization.md",
-      "https://docs.devin.ai/work-with-devin/stacked-prs"
+      "https://docs.devin.ai/use-cases/migration-modernization.md"
     ]
   },
   {
@@ -200,31 +138,19 @@
   },
   {
     "file": "guides/playbooks-and-knowledge.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai",
-      "https://docs.devin.ai/product-guides/memory"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/security-profiles-cloud-oidc.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/api-reference/v3/security-profiles/list-organizations-security-profiles",
-      "https://docs.devin.ai/cloud/outposts/overview",
-      "https://docs.devin.ai/product-guides/oidc",
-      "https://docs.devin.ai/product-guides/security-profiles"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/skills-and-plugins.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/product-guides/skills",
-      "https://docs.devin.ai/release-notes/overview"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/talking-to-devin.md",
     "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/essential-guidelines/instructing-devin-effectively",
       "https://docs.devin.ai/tutorial-library",
       "https://learndevin.com"
     ]
@@ -232,12 +158,6 @@
   {
     "file": "guides/the-session-loop.md",
     "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/product-guides/session-insights",
-      "https://docs.devin.ai/release-notes/overview",
-      "https://docs.devin.ai/work-with-devin/ask-devin",
-      "https://docs.devin.ai/work-with-devin/deepwiki",
-      "https://docs.devin.ai/work-with-devin/devin-review",
-      "https://docs.devin.ai/work-with-devin/stacked-prs",
       "https://learndevin.com"
     ]
   }
