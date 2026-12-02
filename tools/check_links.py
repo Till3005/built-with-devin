@@ -1,13 +1,42 @@
 #!/usr/bin/env python3
-"""Check generated guide HTML links against the local Pages tree."""
+"""Check local Markdown links and generated guide HTML links."""
 import re
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 
-DOCS = Path(__file__).resolve().parent.parent / "docs"
+ROOT = Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs"
 SITE = "https://till3005.github.io/built-with-devin/"
 PLACEHOLDER = re.compile(r"\{[A-Za-z_]\w*\}")
+MD_TARGET = re.compile(r"\]\(\s*(?:<([^>]+)>|([^\s)]+))")
+
+
+def markdown_errors(path):
+    fence = None
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        marker = re.match(r"^ {0,3}(`{3,}|~{3,})(.*)$", line)
+        if marker:
+            token, rest = marker.groups()
+            if fence is None:
+                fence = token
+                continue
+            if token.startswith(fence) and not rest.strip():
+                fence = None
+                continue
+        if fence:
+            continue
+        for angle, bare in MD_TARGET.findall(line):
+            target = angle or bare
+            if PLACEHOLDER.search(unquote(target)):
+                yield number, f"unresolved placeholder: {target}"
+                continue
+            parts = urlsplit(target)
+            if not (parts.scheme or parts.netloc) and parts.path:
+                local = unquote(parts.path)
+                candidate = ROOT / local.lstrip("/") if local.startswith("/") else path.parent / local
+                if not candidate.exists():
+                    yield number, f"missing local target: {target}"
 
 
 class Links(HTMLParser):
@@ -22,7 +51,7 @@ class Links(HTMLParser):
         )
 
 
-def errors(page):
+def html_errors(page):
     parser = Links()
     parser.feed(page.read_text(encoding="utf-8"))
     for line, target in parser.targets:
@@ -54,16 +83,27 @@ def sitemap_errors(pages):
 
 
 def main():
-    pages = sorted((DOCS / "guides").rglob("*.html"))
     failures = 0
-    for page in pages:
-        for line, error in errors(page):
+
+    markdown_pages = sorted((ROOT / "guides").rglob("*.md"))
+    markdown_pages += [ROOT / "CURRICULUM.md"] + sorted(ROOT.glob("CURRICULUM.*.md"))
+    for path in markdown_pages:
+        for line, error in markdown_errors(path):
             failures += 1
+            print(f"{path.relative_to(ROOT)}:{line}: {error}")
+    print(f"Checked {len(markdown_pages)} Markdown pages")
+
+    html_pages = sorted((DOCS / "guides").rglob("*.html"))
+    html_failures = 0
+    for page in html_pages:
+        for line, error in html_errors(page):
+            html_failures += 1
             print(f"{page.relative_to(DOCS)}:{line}: {error}")
-    for error in sitemap_errors(pages):
-        failures += 1
+    for error in sitemap_errors(html_pages):
+        html_failures += 1
         print(error)
-    print(f"Checked {len(pages)} guide HTML pages: {failures} link errors")
+    print(f"Checked {len(html_pages)} guide HTML pages: {html_failures} link errors")
+    failures += html_failures
     return int(bool(failures))
 
 

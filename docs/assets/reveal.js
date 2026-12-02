@@ -59,22 +59,24 @@
   window.addEventListener("resize", placePill);
 
   // ---------------- Built ↔ Build mode switching ----------------
+  const initialStats = statsEl ? Array.from(statsEl.querySelectorAll(".stat")).map(el => [
+    el.querySelector("b").textContent.trim(), el.querySelector("span").textContent.trim()]) : [];
   const MODES = {
     built: {
       eyebrow: "Community registry · unofficial",
       title: "Everything built with Devin, verified.",
       lede: "A living registry of real work: named bot deployments, shipped products, enterprise case studies and the tools around them. Every entry links to a source.",
-      stats: [["11", "Bot deployments"], ["33", "Enterprise cases"], ["4", "Shipped products"], ["28", "Tools & integrations"], ["19", "Field reports"]],
+      stats: initialStats,
       repo: "https://github.com/Till3005/built-with-devin",
       cta: "GitHub",
     },
     build: {
-      eyebrow: "The sister repo · 17 field-tested guides",
+      eyebrow: "Integrated curriculum · 23 field-tested guides",
       title: "Learn to build with Devin.",
       lede: "Every pattern reverse-engineered from a named deployment — the four bot recipes, the platform tracks, and the workflows the numbers came from. In four languages.",
-      stats: [["15", "Guides"], ["3", "Tracks"], ["6", "Languages"], ["16", "Official bot templates"], ["40+", "Cookbook recipes"]],
-      repo: "https://github.com/Till3005/build-with-devin",
-      cta: "Tutorials repo",
+      stats: [["23", "Guides"], ["4", "Stages"], ["4", "Languages"], ["16", "Official bot templates"], ["40+", "Cookbook recipes"]],
+      repo: "https://github.com/Till3005/built-with-devin/blob/main/CURRICULUM.md",
+      cta: "Curriculum",
     },
   };
 

@@ -7,8 +7,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 -m pip install -r tools/requirements.txt
       - run: python3 tools/sync.py
+      - run: python3 tools/audit_curriculum.py
       - run: python3 tools/verify_bot_fleet.py
+      - run: python3 tools/build_guides.py
+      - run: python3 tools/export_registry.py
+      - name: generated artifacts are committed
+        run: |
+          status=$(git status --porcelain -- docs/registry.json docs/feed.xml docs/sitemap.xml docs/guides)
+          if [ -n "$status" ]; then
+            echo "$status"
+            git diff -- docs/registry.json docs/feed.xml docs/sitemap.xml docs/guides
+            exit 1
+          fi
       - run: python3 tools/check_links.py
-      - run: python3 -m pip install markdown==3.9
       - run: python3 -m unittest discover -s tools

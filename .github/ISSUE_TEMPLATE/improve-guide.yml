@@ -1,0 +1,37 @@
+name: Improve a guide
+description: Report a curriculum correction, stale product behavior, or missing evidence
+title: "Guide: "
+labels: [curriculum]
+body:
+  - type: input
+    id: guide
+    attributes:
+      label: Guide
+      description: Guide number, filename, or URL.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Product behavior changed
+        - Source or link is broken
+        - Step does not reproduce
+        - Translation parity problem
+        - Missing evidence or weak claim
+        - Other correction
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Link the official docs, named deployment, reproduction output, or exact failure. No unsupported guesses.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_fix
+    attributes:
+      label: Proposed fix
+      description: Smallest correction you would make. If unsure, say what needs verification first.

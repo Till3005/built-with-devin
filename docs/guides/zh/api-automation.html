@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/api-automation.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/api-automation.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "指南 22 — 用 API 自动化 Devin", "description": "从代码里创建、驱动、观察 Devin 会话——开通一个最小权限的 service user、调 v3 REST API、管理组织知识、排程周期会话。", "inLanguage": "zh", "url": "https://till3005.github.io/built-with-devin/guides/zh/api-automation.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "指南 22 — 用 API 自动化 Devin", "description": "从代码里创建、驱动、观察 Devin 会话——开通一个最小权限的 service user、调 v3 REST API、管理组织知识、排程周期会话。", "inLanguage": "zh", "url": "https://till3005.github.io/built-with-devin/guides/zh/api-automation.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-30"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -40,13 +40,13 @@
       <span class="mode-pill" aria-hidden="true"></span>
     </div>
     <button id="theme-toggle" aria-label="Toggle theme"></button>
-    <a class="cta" href="https://github.com/Till3005/build-with-devin/blob/main/guides/zh/api-automation.md">GitHub</a>
+    <a class="cta" href="https://github.com/Till3005/built-with-devin/blob/main/guides/zh/api-automation.md">GitHub</a>
   </div>
 </div></nav>
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← 指南</a> · <a data-lang-link="en" href="../api-automation.html">English</a> · <a data-lang-link="ja" href="../ja/api-automation.html">日本語</a> · <a data-lang-link="pt" href="../pt/api-automation.html">Português</a></p>
-<div class="guide-meta"><span class="meta-chip">中级</span></div>
+<div class="guide-meta"><span class="meta-chip">中级</span><span class="meta-chip">更新于 2026-11-30</span></div>
 <details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#什么时候用">什么时候用</a></li><li class="d2"><a href="#心智模型">心智模型</a></li><li class="d2"><a href="#第-1-步-开通最小权限-service-user">第 1 步 — 开通最小权限 service user</a></li><li class="d2"><a href="#第-2-步-第一个会话">第 2 步 — 第一个会话</a></li><li class="d2"><a href="#第-3-步-轮询与取回产物">第 3 步 — 轮询与取回产物</a></li><li class="d2"><a href="#第-4-步-知识与上下文即代码">第 4 步 — 知识与上下文即代码</a></li><li class="d2"><a href="#第-5-步-用-automations-排周期会话">第 5 步 — 用 automations 排周期会话</a></li><li class="d2"><a href="#已弃用面-别在上面建东西">已弃用面——别在上面建东西</a></li><li class="d2"><a href="#会话归属">会话归属</a></li><li class="d2"><a href="#sdk-替代方案">SDK 替代方案</a></li><li class="d2"><a href="#验证">验证</a></li><li class="d2"><a href="#坑">坑</a></li><li class="d2"><a href="#知识检查">知识检查</a></li><li class="d2"><a href="#来源">来源</a></li><li class="d2"><a href="#变更记录">变更记录</a></li></ol></details>
 <h1>指南 22 — 用 API 自动化 Devin</h1>
 <p><strong>目标：</strong> 从代码里创建、驱动、观察 Devin 会话——开通一个最小权限的 service user、调 v3 REST API、管理组织知识、排程周期会话。
@@ -191,7 +191,7 @@ curl -X POST &quot;.../sessions/$SESSION_ID/messages&quot; \
 <section class="related"><h3>同阶段 — 二阶 · 规模化</h3><p><a href="bots-201-product-owner.html">指南 2 — 产品所有制 Bot</a> · <a href="bots-202-scheduled-sentinel.html">指南 3 — 定时哨兵 Bot</a> · <a href="bots-203-multi-bot-org.html">指南 4 — 多 Bot 组织</a> · <a href="bots-204-reference-grounded-swarm.html">指南 5 — 参考基准锚定的 swarm</a> · <a href="migrations-at-scale.html">指南 11 — 规模化迁移</a> · <a href="living-evals.html">指南 15 — 生产 trace 驱动的&quot;活&quot;评测集</a> · <a href="enterprise-playbook.html">指南 7 — 企业级铺开模式</a> · <a href="dynamic-workflows.html">指南 20 — Dynamic Workflows</a> · <a href="security-profiles-cloud-oidc.html">指南 21 — Security Profiles 与 Cloud OIDC</a></p></section>
 <nav class="guide-pager"><a class="pg-prev" href="security-profiles-cloud-oidc.html"><span class="pg-dir">← 上一篇</span><span class="pg-t">指南 21 — Security Profiles 与 Cloud OIDC</span></a><a class="pg-next" href="community-field-reports.html"><span class="pg-dir">下一篇 →</span><span class="pg-t">指南 14 — 社区实战报告</span></a></nav>
 </article>
-<footer><div class="wrap foot-base"><span data-i18n="foot.note">非官方社区项目——与 Cognition AI 无关。</span><span><a href="../../index.html">built-with-devin</a> · <a href="https://github.com/Till3005/build-with-devin">build-with-devin</a></span></div></footer>
+<footer><div class="wrap foot-base"><span data-i18n="foot.note">非官方社区项目——与 Cognition AI 无关。</span><span><a href="../../index.html">built-with-devin</a> · <a href="https://github.com/Till3005/built-with-devin/blob/main/CURRICULUM.md">build-with-devin curriculum</a></span></div></footer>
 </main>
 <script src="../../assets/theme.js"></script>
 <script src="../../assets/i18n.js"></script>

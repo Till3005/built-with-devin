@@ -11,7 +11,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
-<sub>Curated by [@darega0mae](https://x.com/darega0mae) · 姉妹チュートリアル：[build-with-devin](https://github.com/Till3005/build-with-devin) · [プロジェクトを追加](CONTRIBUTING.md)</sub>
+<sub>Curated by [@darega0mae](https://x.com/darega0mae) · チュートリアル：[Build with Devin curriculum](CURRICULUM.ja.md) · [プロジェクトを追加](CONTRIBUTING.md)</sub>
 
 <sub>**17** 件の実証済み Bot 導入 · **46** 件のエンタープライズ事例 · **9** 件の公開プロダクト · **47** 件のツール・統合 · **43** 件の実践レポート</sub>
 
@@ -25,6 +25,7 @@
 
 ## 目次
 
+- [Build with Devin カリキュラム](#build-with-devin-カリキュラム) —— 4 言語・23 の実証済みガイド
 - [Devin Bots —— 公式プロダクト](#devin-bots----公式プロダクト) —— 導入実績、再利用可能なパターン、公式データ、18 テンプレートのマーケットプレイス
 - [Devin で作られたプロダクト](#devin-で作られたプロダクト) —— Devin がコードを書いた出荷済みソフトウェア
 - [エンタープライズ導入](#エンタープライズ導入) —— 具体的な数字つきの公開顧客事例
@@ -34,6 +35,10 @@
 - [パターンと実践記事](#パターンと実践記事) —— 記録された実際の使用例
 - [コミュニティメディア](#コミュニティメディア)
 - [公式リソース](#公式リソース)
+
+## Build with Devin カリキュラム
+
+以前は `build-with-devin` として独立保守されていたチュートリアル集は、このリポジトリに統合されました。[CURRICULUM.ja.md](CURRICULUM.ja.md) から始めるか、レンダリング済みの[ガイド索引](https://till3005.github.io/built-with-devin/guides/ja/index.html)を参照してください。**23** 本の evidence-backed ガイド、**4** ステージ、**4** 言語。すべて実名デプロイから逆算しています。
 
 ## Devin Bots —— 公式プロダクト
 
@@ -117,7 +122,7 @@ flowchart LR
 | DevinDash | DoorDash でチームの食事を注文——営業中の店を探し、カートを組み、注文まで実行（遊び心テンプレート；Bot がコード以外の雑務もこなす証明） |
 | Poke | あなたのテキストにいた Poke が、いまは本物のエンジニアリングをやる——バグを直し、PR を開き、レビューを追う（買収されたスタートアップ、いまやテンプレートに） |
 
-**[→ 再現ガイド：実証済みのすべての Bot を再構築する方法](docs/reproducing-devin-bots.md)** —— 姉妹リポジトリ **[build-with-devin](https://github.com/Till3005/build-with-devin)** の拡張チュートリアル版も
+**[→ 再現ガイド：実証済みのすべての Bot を再構築する方法](docs/reproducing-devin-bots.md)** —— 拡張チュートリアル版は統合済みの **[Build with Devin カリキュラム](CURRICULUM.ja.md)** にあります
 
 サイト：**[till3005.github.io/built-with-devin](https://till3005.github.io/built-with-devin/)**（Devin スタイルのレジストリページ）· 深掘り：**[Devin Bot の解剖](docs/devin-bots-anatomy.md)**（実証済み 6 つの機構 + 数字が実際に示すこと）· **[Devin の経済学](docs/economics.md)**（公開済みのコスト/リターン数値を一冊に —— [サイト版](https://till3005.github.io/built-with-devin/economics)も）
 

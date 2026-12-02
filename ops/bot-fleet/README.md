@@ -2,8 +2,7 @@
 
 This directory is the control plane for the four-Bot fleet that maintains:
 
-- `Till3005/built-with-devin`, the verified registry.
-- `Till3005/build-with-devin`, the systematic curriculum.
+- `Till3005/built-with-devin`, the unified verified registry and Build with Devin curriculum.
 
 The fleet is intentionally small. Each Bot owns one outcome, writes through pull requests, and escalates judgment calls instead of guessing.
 
@@ -11,7 +10,7 @@ The fleet is intentionally small. Each Bot owns one outcome, writes through pull
 
 | Bot | Owns | Writes | Must escalate |
 | --- | --- | --- | --- |
-| Editor-in-Chief | Editorial quality, release rhythm, cross-repo arbitration | Triage comments, release checklists, small editorial PRs | Curriculum restructure, disputed claims, external posts, permission expansion |
+| Editor-in-Chief | Editorial quality, release rhythm, registry-curriculum coherence | Triage comments, release checklists, small editorial PRs | Curriculum restructure, disputed claims, external posts, permission expansion |
 | Source Scout | Official and community source discovery | Candidate intake notes with source URLs, claims, hard numbers, and confidence | Paywalled or ambiguous sources, unsupported numbers |
 | Registry Maintainer | `built-with-devin` accuracy and machine-readable exports | Registry entry PRs, link fixes, generated `docs/` artifacts | New evidence categories, weak evidence, large taxonomy changes |
 | Growth Ops | Build-in-public operations and Ambassador evidence | Article/social drafts, video scripts, distribution plans, evidence reports | External posting, unverified claims, sensitive-data handling, official-facing statements |

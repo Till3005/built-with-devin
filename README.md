@@ -11,7 +11,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
-<sub>Curated by [@darega0mae](https://x.com/darega0mae) · Sister tutorials: [build-with-devin](https://github.com/Till3005/build-with-devin) · [Add your project](CONTRIBUTING.md)</sub>
+<sub>Curated by [@darega0mae](https://x.com/darega0mae) · Tutorials: [Build with Devin curriculum](CURRICULUM.md) · [Add your project](CONTRIBUTING.md)</sub>
 
 <sub>**17** documented Bot deployments · **46** enterprise case studies · **9** shipped products · **47** tools & integrations · **43** field reports</sub>
 
@@ -25,6 +25,7 @@
 
 ## Contents
 
+- [Build with Devin curriculum](#build-with-devin-curriculum) — 23 evidence-backed guides in four languages
 - [Devin Bots — official product](#devin-bots--official-product) — deployments, reusable patterns, results, the 18-template marketplace
 - [Products built with Devin](#products-built-with-devin) — shipped software where Devin wrote the code
 - [Enterprise deployments](#enterprise-deployments) — published customer cases with hard numbers
@@ -34,6 +35,10 @@
 - [Patterns & write-ups](#patterns--write-ups) — documented real-world usage
 - [Community media](#community-media)
 - [Official resources](#official-resources)
+
+## Build with Devin curriculum
+
+The tutorial collection formerly maintained as `build-with-devin` now lives in this repository. Start with [CURRICULUM.md](CURRICULUM.md) or browse the rendered [guides index](https://till3005.github.io/built-with-devin/guides/): **23** evidence-backed guides in **4** stages and **4** languages, every pattern reverse-engineered from a named deployment.
 
 ## Devin Bots — official product
 
@@ -117,7 +122,7 @@ Sixteen ready-made Bots on the [public marketplace](https://devin.ai/bots/templa
 | DevinDash | Orders food for your team on DoorDash — finds what's open, builds the cart, places the order (the novelty template; proof Bots run non-code errands) |
 | Poke | The Poke from your texts doing real engineering — fixes the bug, opens the PR, chases the review (the acquired startup, now a template) |
 
-**[→ Reproduction guide: how to rebuild every documented Bot](docs/reproducing-devin-bots.md)** — and its expanded tutorial form in the sister repo **[build-with-devin](https://github.com/Till3005/build-with-devin)**
+**[→ Reproduction guide: how to rebuild every documented Bot](docs/reproducing-devin-bots.md)** — and its expanded tutorial form in the integrated **[Build with Devin curriculum](CURRICULUM.md)**
 
 Site: **[till3005.github.io/built-with-devin](https://till3005.github.io/built-with-devin/)** (Devin-styled registry page) · Deep dives: **[Anatomy of a Devin Bot](docs/devin-bots-anatomy.md)** (the six documented mechanisms + what the numbers actually show) · **[The economics of Devin](docs/economics.md)** (every published cost/return figure in one ledger — also [on the site](https://till3005.github.io/built-with-devin/economics))
 

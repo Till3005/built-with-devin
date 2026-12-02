@@ -11,7 +11,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
-<sub>Curado por [@darega0mae](https://x.com/darega0mae) · Tutoriais irmãos: [build-with-devin](https://github.com/Till3005/build-with-devin) · [Adicione seu projeto](CONTRIBUTING.md)</sub>
+<sub>Curado por [@darega0mae](https://x.com/darega0mae) · Tutoriais: [Build with Devin curriculum](CURRICULUM.pt.md) · [Adicione seu projeto](CONTRIBUTING.md)</sub>
 
 <sub>**17** implantações de Bot documentadas · **46** casos corporativos · **9** produtos lançados · **47** ferramentas e integrações · **43** relatos de campo</sub>
 
@@ -25,6 +25,7 @@
 
 ## Sumário
 
+- [Currículo Build with Devin](#currículo-build-with-devin) — 23 guias verificados em quatro idiomas
 - [Devin Bots — produto oficial](#devin-bots----produto-oficial) — implantações, padrões reutilizáveis, resultados, o marketplace de 18 templates
 - [Produtos construídos com Devin](#produtos-construídos-com-devin) — software lançado cujo código foi escrito pelo Devin
 - [Implantações corporativas](#implantações-corporativas) — casos de clientes publicados com números concretos
@@ -34,6 +35,10 @@
 - [Padrões e artigos](#padrões-e-artigos) — uso real documentado
 - [Mídia da comunidade](#mídia-da-comunidade)
 - [Recursos oficiais](#recursos-oficiais)
+
+## Currículo Build with Devin
+
+A coleção de tutoriais antes mantida como `build-with-devin` agora vive neste repositório. Comece em [CURRICULUM.pt.md](CURRICULUM.pt.md) ou navegue pelo [índice de guias](https://till3005.github.io/built-with-devin/guides/pt/index.html): **23** guias baseados em evidências, em **4** estágios e **4** idiomas — cada padrão derivado de uma implantação nomeada.
 
 ## Devin Bots — produto oficial
 
@@ -117,7 +122,7 @@ Dezoito Bots prontos no [marketplace público](https://devin.ai/bots/templates) 
 | DevinDash | Pede comida para seu time no DoorDash — acha o que está aberto, monta o carrinho e finaliza o pedido (o template divertido; prova de que Bots fazem tarefas fora do código) |
 | Poke | O Poke dos seus textos fazendo engenharia de verdade — corrige o bug, abre o PR, cobra o review (a startup adquirida, agora um template) |
 
-**[→ Guia de reprodução: como reconstruir cada Bot documentado](docs/reproducing-devin-bots.md)** — e sua forma tutorial expandida no repositório irmão **[build-with-devin](https://github.com/Till3005/build-with-devin)**
+**[→ Guia de reprodução: como reconstruir cada Bot documentado](docs/reproducing-devin-bots.md)** — e sua forma tutorial expandida no **[currículo Build with Devin](CURRICULUM.pt.md)** integrado
 
 Site: **[till3005.github.io/built-with-devin](https://till3005.github.io/built-with-devin/)** (página de registro no estilo Devin) · Deep dives: **[Anatomia de um Devin Bot](docs/devin-bots-anatomy.md)** (os seis mecanismos documentados + o que os números realmente mostram) · **[A economia do Devin](docs/economics.md)** (cada número de custo/retorno publicado num só livro-razão — também [no site](https://till3005.github.io/built-with-devin/economics))
 

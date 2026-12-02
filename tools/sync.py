@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Single-source-of-truth sync for built-with-devin.
 
-README.md (English) is the source of truth. This script:
-  1. Counts real entries per section in README.md.
+README.md (English) is the registry source of truth; CURRICULUM.md is the
+curriculum source of truth. This script:
+  1. Counts real registry entries per section in README.md.
   2. Rewrites the stats line in every README.<lang>.md and docs/index.html.
-  3. Checks every external URL in README.md also appears in each translated
-     README (link parity). Exits 1 on any drift; --write to fix stats in place.
+  3. Counts curriculum guides and rewrites the stats line in CURRICULUM.<lang>.md.
+  4. Checks registry external-link parity and curriculum guide-link parity.
+  Exits 1 on any drift; --write to fix stats in place.
 
 Usage: python3 tools/sync.py [--write]
 """
@@ -41,6 +43,30 @@ def counts(md):
     return {'bots': len(dep), 'enterprise': len(ent), 'products': len(prod),
             'tools': tools, 'reports': reports}
 
+
+CURRICULUM_STATS = {
+    'en': ('guides ·',
+           "**{g}** guides · **{s}** stages · every pattern reverse-engineered from a named, documented deployment"),
+    'zh': ('篇指南',
+           "**{g}** 篇指南 · **{s}** 个阶段 · 每个模式都逆向自实名、有据可查的部署"),
+    'ja': ('ガイド ·',
+           "**{g}** ガイド · **{s}** ステージ · すべてのパターンは実名・実証済みの導入から逆算"),
+    'pt': ('guias ·',
+           "**{g}** guias · **{s}** estágios · todo padrão derivado de uma implantação nomeada e documentada"),
+}
+
+GUIDE_LINK = re.compile(r'guides/[a-z0-9/-]+\.mdx?\b')
+
+def guide_links(md):
+    return sorted(set(GUIDE_LINK.findall(md)))
+
+def curriculum_counts():
+    guides = sorted((ROOT / 'guides').glob('*.md'))
+    curriculum = (ROOT / 'CURRICULUM.md').read_text()
+    guide_section = re.search(r'^## Guides\n(.*?)(?=^## )', curriculum, re.M | re.S)
+    stages = len(re.findall(r'^### ', guide_section.group(1), re.M)) if guide_section else 0
+    return {'guides': len(guides), 'stages': stages}
+
 def stats_line(c):
     return (f"**{c['bots']}** documented Bot deployments · **{c['enterprise']}** enterprise case studies · "
             f"**{c['products']}** shipped products · **{c['tools']}** tools & integrations · **{c['reports']}** field reports")
@@ -60,12 +86,22 @@ STATS = {
 }
 
 def rewrite_stats(t, anchor, new_line):
-    """Replace the <sub>...</sub> line containing anchor with the new stats line."""
-    pat = re.compile(r'<sub>[^\n]*' + re.escape(anchor) + r'[^\n]*</sub>')
-    m = pat.search(t)
-    if not m:
+    """Replace stats lines containing anchor, collapsing accidental duplicates."""
+    pat = re.compile(r'^<sub>(?=[^\n]*\*\*\d+\*\*)[^\n]*' + re.escape(anchor) + r'[^\n]*</sub>$', re.M)
+    replacement = '<sub>' + new_line + '</sub>'
+    matches = list(pat.finditer(t))
+    if not matches:
         return t, False
-    return pat.sub('<sub>' + new_line + '</sub>', t, count=1), m.group(0) != '<sub>' + new_line + '</sub>'
+    parts, last, emitted = [], 0, False
+    for match in matches:
+        parts.append(t[last:match.start()])
+        if not emitted:
+            parts.append(replacement)
+            emitted = True
+        last = match.end()
+    parts.append(t[last:])
+    rewritten = ''.join(parts)
+    return rewritten, rewritten != t
 
 def urls(md):
     return set(re.findall(r'https?://[^)\s>]+', md))
@@ -154,6 +190,40 @@ def main():
     if '--write' in sys.argv:
         import subprocess
         subprocess.run([sys.executable, str(ROOT / 'tools/export_registry.py')], check=True)
+
+    # curriculum stats + guide-link parity
+    cc = curriculum_counts()
+    print(f"curriculum counts: {cc}")
+    for lang in ('en',) + tuple(LANGS):
+        filename = 'CURRICULUM.md' if lang == 'en' else f'CURRICULUM.{lang}.md'
+        path = ROOT / filename
+        if not path.exists():
+            drift.append(f'{filename}: missing file')
+            continue
+        text = path.read_text()
+        anchor, template = CURRICULUM_STATS[lang]
+        want = template.format(g=cc['guides'], s=cc['stages'])
+        text2, changed = rewrite_stats(text, anchor, want)
+        if changed:
+            if '--write' in sys.argv:
+                path.write_text(text2)
+            else:
+                drift.append(f'{filename}: stats line stale')
+
+    curriculum_en = (ROOT / 'CURRICULUM.md').read_text()
+    en_guide_links = guide_links(curriculum_en)
+    for lang in LANGS:
+        path = ROOT / f'CURRICULUM.{lang}.md'
+        if not path.exists():
+            continue
+        lang_links = set(guide_links(path.read_text()))
+        for guide in en_guide_links:
+            want = f'guides/{lang}/' + guide.split('/')[-1]
+            if want not in lang_links:
+                drift.append(f'CURRICULUM.{lang}.md: missing {want}')
+        for guide in lang_links:
+            if guide.startswith(f'guides/{lang}/') and not (ROOT / guide).exists():
+                drift.append(f'missing file: {guide}')
 
     # link parity: every en URL must exist in each lang README
     en_urls = urls(en) - {'https://till3005.github.io/built-with-devin/'}
