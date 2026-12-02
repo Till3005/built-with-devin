@@ -49,7 +49,7 @@ CURRICULUM_STATS = {
            "**{g}** guides · **{s}** stages · every pattern reverse-engineered from a named, documented deployment"),
     'zh': ('篇指南',
            "**{g}** 篇指南 · **{s}** 个阶段 · 每个模式都逆向自实名、有据可查的部署"),
-    'ja': ('ガイド',
+    'ja': ('ガイド ·',
            "**{g}** ガイド · **{s}** ステージ · すべてのパターンは実名・実証済みの導入から逆算"),
     'pt': ('guias ·',
            "**{g}** guias · **{s}** estágios · todo padrão derivado de uma implantação nomeada e documentada"),
@@ -86,12 +86,22 @@ STATS = {
 }
 
 def rewrite_stats(t, anchor, new_line):
-    """Replace the <sub>...</sub> line containing anchor with the new stats line."""
-    pat = re.compile(r'<sub>[^\n]*' + re.escape(anchor) + r'[^\n]*</sub>')
-    m = pat.search(t)
-    if not m:
+    """Replace stats lines containing anchor, collapsing accidental duplicates."""
+    pat = re.compile(r'^<sub>(?=[^\n]*\*\*\d+\*\*)[^\n]*' + re.escape(anchor) + r'[^\n]*</sub>$', re.M)
+    replacement = '<sub>' + new_line + '</sub>'
+    matches = list(pat.finditer(t))
+    if not matches:
         return t, False
-    return pat.sub('<sub>' + new_line + '</sub>', t, count=1), m.group(0) != '<sub>' + new_line + '</sub>'
+    parts, last, emitted = [], 0, False
+    for match in matches:
+        parts.append(t[last:match.start()])
+        if not emitted:
+            parts.append(replacement)
+            emitted = True
+        last = match.end()
+    parts.append(t[last:])
+    rewritten = ''.join(parts)
+    return rewritten, rewritten != t
 
 def urls(md):
     return set(re.findall(r'https?://[^)\s>]+', md))
