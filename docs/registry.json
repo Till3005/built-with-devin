@@ -242,7 +242,7 @@
         }
       ],
       "updated_on": "2026-11-24",
-      "added_on": "2026-11-23"
+      "added_on": "2026-11-24"
     },
     {
       "name": "GTM Engineering fleet",
@@ -256,7 +256,7 @@
         }
       ],
       "updated_on": "2026-11-25",
-      "added_on": "2026-11-24"
+      "added_on": "2026-11-25"
     }
   ],
   "bot_templates": [
@@ -360,7 +360,7 @@
       "name": "DevinDash",
       "does": "Orders food for your team on DoorDash — finds what's open, builds the cart, places the order (the novelty template; proof Bots run non-code errands)",
       "updated_on": "2026-11-23",
-      "added_on": "2026-11-24"
+      "added_on": "2026-11-23"
     },
     {
       "name": "CI Doctor",
@@ -390,7 +390,7 @@
       "name": "Poke",
       "does": "The Poke from your texts doing real engineering — fixes the bug, opens the PR, chases the review (the acquired startup, now a template)",
       "updated_on": "2026-11-23",
-      "added_on": "2026-11-18"
+      "added_on": "2026-11-23"
     }
   ],
   "products": [
@@ -492,7 +492,7 @@
         }
       ],
       "updated_on": "2026-11-20",
-      "added_on": "2026-11-18"
+      "added_on": "2026-11-20"
     },
     {
       "name": "CosmosOS + NEXI",
@@ -1015,7 +1015,7 @@
         }
       ],
       "updated_on": "2026-11-18",
-      "added_on": "2026-11-18"
+      "added_on": "2026-11-19"
     },
     {
       "company": "Mercor",
@@ -1028,7 +1028,7 @@
         }
       ],
       "updated_on": "2026-11-19",
-      "added_on": "2026-11-18"
+      "added_on": "2026-11-19"
     },
     {
       "company": "Hippo",
@@ -1041,7 +1041,7 @@
         }
       ],
       "updated_on": "2026-11-19",
-      "added_on": "2026-11-18"
+      "added_on": "2026-11-19"
     },
     {
       "company": "Zeb",
@@ -1127,7 +1127,7 @@
         }
       ],
       "updated_on": null,
-      "added_on": null
+      "added_on": "2026-11-20"
     },
     {
       "company": "Gap Inc.",

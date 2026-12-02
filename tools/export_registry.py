@@ -101,24 +101,71 @@ def line_updated(dates, lines, needle, prefix):
     return None
 
 
-def first_indexed_date(name, fallback):
-    """First commit that introduced this registry entry name.
+_REGISTRY_MEMBERSHIP = None
 
-    RSS publication dates must not move when an existing entry is edited.
-    For a brand-new uncommitted entry there is no history yet; use the
-    same day-precision fallback as the line blame so the pre-commit render
-    and the post-commit CI render agree.
-    """
+
+def parsed_registry_names(text):
+    """Names represented in README's registry sections for one revision."""
+    found = set()
     try:
-        out = subprocess.run(
-            ["git", "log", "--reverse", "--format=%cs", f"-S{name}", "--", "README.md"],
-            cwd=ROOT, capture_output=True, text=True, check=True,
-        ).stdout.splitlines()
-        if out:
-            return out[0]
+        dep = rows(section_between(text, "### Documented deployments", "### "))
+        found.update(("bot", strip_md(r[0])) for r in dep)
     except Exception:
         pass
-    return fallback
+    try:
+        tpl = rows(section_between(text, "### Official template library", "## "))
+        found.update(("template", strip_md(r[0])) for r in tpl)
+    except Exception:
+        pass
+    try:
+        prod_sec = section_between(text, "## Products built with Devin", "### Side quests")
+        found.update(("product", strip_md(m.group(1)))
+                     for m in re.finditer(r"^- \*\*(.+?)\*\* — (.+?)$", prod_sec, re.M))
+    except Exception:
+        pass
+    try:
+        ent = rows(section_between(text, "## Enterprise deployments", "## "))
+        found.update(("enterprise", strip_md(r[0])) for r in ent)
+    except Exception:
+        pass
+    return found
+
+
+def registry_membership_dates():
+    """First UTC date each entry appeared in a registry section.
+
+    Plain pickaxe search is not enough: names can be mentioned in prose
+    before they are indexed. Parse the registry sections at each README
+    revision instead, and use commit timestamps rather than localized `%cs`
+    output so dates do not depend on the committer timezone.
+    """
+    global _REGISTRY_MEMBERSHIP
+    if _REGISTRY_MEMBERSHIP is not None:
+        return _REGISTRY_MEMBERSHIP
+    membership = {}
+    try:
+        out = subprocess.run(
+            ["git", "rev-list", "--reverse", "--format=%H %ct", "HEAD", "--", "README.md"],
+            cwd=ROOT, capture_output=True, text=True, check=True,
+        ).stdout.splitlines()
+        revisions = [line.split() for line in out if re.match(r"^[0-9a-f]{40} \d+$", line)]
+        for commit, ts in revisions:
+            show = subprocess.run(
+                ["git", "show", f"{commit}:README.md"],
+                cwd=ROOT, capture_output=True, text=True, check=True,
+            ).stdout
+            date = datetime.fromtimestamp(int(ts), timezone.utc).strftime("%Y-%m-%d")
+            for key in parsed_registry_names(show):
+                membership.setdefault(key, date)
+    except Exception:
+        pass
+    _REGISTRY_MEMBERSHIP = membership
+    return membership
+
+
+def first_indexed_date(kind, name, fallback):
+    """First date the entry was indexed, or the current blame date if new."""
+    return registry_membership_dates().get((kind, name), fallback)
 
 
 def write_sitemap():
@@ -189,14 +236,14 @@ def main():
         "results": strip_md(r[3]),
         "sources": cell_links(r[3]) + cell_links(r[0]),
         "updated_on": line_updated(dates, lines, strip_md(r[0]), "|"),
-        "added_on": first_indexed_date(strip_md(r[0]), line_updated(dates, lines, strip_md(r[0]), "|")),
+        "added_on": first_indexed_date("bot", strip_md(r[0]), line_updated(dates, lines, strip_md(r[0]), "|")),
     } for r in dep]
 
     # Official template library
     tpl = rows(section_between(text, "### Official template library", "## "))
     templates = [{"name": strip_md(r[0]), "does": strip_md(r[1]),
                   "updated_on": line_updated(dates, lines, strip_md(r[0]), "|"),
-                  "added_on": first_indexed_date(strip_md(r[0]), line_updated(dates, lines, strip_md(r[0]), "|"))} for r in tpl]
+                  "added_on": first_indexed_date("template", strip_md(r[0]), line_updated(dates, lines, strip_md(r[0]), "|"))} for r in tpl]
 
     # Products built with Devin (bulleted list)
     prod_sec = section_between(text, "## Products built with Devin", "### Side quests")
@@ -207,7 +254,7 @@ def main():
             "description": strip_md(m.group(2)),
             "sources": cell_links(m.group(0)),
             "updated_on": line_updated(dates, lines, strip_md(m.group(1)), "-"),
-            "added_on": first_indexed_date(strip_md(m.group(1)), line_updated(dates, lines, strip_md(m.group(1)), "-")),
+            "added_on": first_indexed_date("product", strip_md(m.group(1)), line_updated(dates, lines, strip_md(m.group(1)), "-")),
         })
 
     # Enterprise deployments
@@ -218,7 +265,7 @@ def main():
         "result": strip_md(r[2]),
         "sources": cell_links(r[0]) + cell_links(r[2]),
         "updated_on": line_updated(dates, lines, strip_md(r[0]), "|"),
-        "added_on": first_indexed_date(strip_md(r[0]), line_updated(dates, lines, strip_md(r[0]), "|")),
+        "added_on": first_indexed_date("enterprise", strip_md(r[0]), line_updated(dates, lines, strip_md(r[0]), "|")),
     } for r in ent]
 
     data = {
