@@ -26,7 +26,7 @@
 ## 目次
 
 - [Build with Devin カリキュラム](#build-with-devin-カリキュラム) —— 4 言語・23 の実証済みガイド
-- [Devin Bots —— 公式プロダクト](#devin-bots----公式プロダクト) —— 導入実績、再利用可能なパターン、公式データ、18 テンプレートのマーケットプレイス
+- [Devin Bots —— 公式プロダクト](#devin-bots----公式プロダクト) —— 導入実績、再利用可能なパターン、公式データ、22 テンプレートのマーケットプレイス
 - [Devin で作られたプロダクト](#devin-で作られたプロダクト) —— Devin がコードを書いた出荷済みソフトウェア
 - [エンタープライズ導入](#エンタープライズ導入) —— 具体的な数字つきの公開顧客事例
 - [Bots と接続面](#bots-と接続面) —— Discord、Telegram、Slack 等への Devin 組み込み
@@ -99,7 +99,7 @@ flowchart LR
 
 ### 公式テンプレートライブラリ
 
-[公開マーケットプレイス](https://devin.ai/bots/templates)にある 18 の既製 Bot（[テンプレートドキュメント](https://docs.devin.ai/work-with-devin/bots/templates)——テンプレートから作った Bot は接続・シークレット・メモリを一切持たない；「Share as template」で自分のものを公開できる）に加え、**SuperJennyStack** などのコミュニティテンプレート：
+[公開マーケットプレイス](https://devin.ai/bots/templates)にある 22 の既製 Bot（[テンプレートドキュメント](https://docs.devin.ai/work-with-devin/bots/templates)——テンプレートから作った Bot は接続・シークレット・メモリを一切持たない；「Share as template」で自分のものを公開できる）に加え、**SuperJennyStack** などのコミュニティテンプレート：
 
 | テンプレート | 役割 |
 | --- | --- |
@@ -120,6 +120,10 @@ flowchart LR
 | Technical Writer | マージ後に `main` と同期したリポジトリ wiki と図を維持 |
 | Compliance Engineer | コードから統制証跡を収集し、統制が失効したら警告 |
 | DevinDash | DoorDash でチームの食事を注文——営業中の店を探し、カートを組み、注文まで実行（遊び心テンプレート；Bot がコード以外の雑務もこなす証明） |
+| CI Doctor | stress-run と timing evidence で flaky test と slow build を修正し、既存修正を重複させない |
+| Customer Lead | 顧客からの質問と follow-up を追跡し、morning brief を用意し、人間が送る返信 draft を作成 |
+| PR Shepherd | PR を merge 可能な状態に整え、現在の human approval を確認し、merge 前に author へ確認 |
+| Release Tester | test result をレビューし、failure を再現し、regression を修正しながら実証済み test catalog を構築 |
 | Poke | あなたのテキストにいた Poke が、いまは本物のエンジニアリングをやる——バグを直し、PR を開き、レビューを追う（買収されたスタートアップ、いまやテンプレートに） |
 
 **[→ 再現ガイド：実証済みのすべての Bot を再構築する方法](docs/reproducing-devin-bots.md)** —— 拡張チュートリアル版は統合済みの **[Build with Devin カリキュラム](CURRICULUM.ja.md)** にあります

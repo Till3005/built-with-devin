@@ -50,6 +50,8 @@ Live review of `https://devin.ai` showed these reusable public-site patterns:
 - Added cache-busted stylesheet references for the static pages touched in this pass.
 - Added `tools/audit_site_sources.py` to CI; it checks 271 first-party references across 28 public files against the official inventory and the verified dynamic/localized URL list.
 
+- 2026-12-03 numeric spot-check: official Bot template marketplace now renders 22 templates (3 featured + 19 additional); site/template counts updated from stale 16/18 and missing CI Doctor, Customer Lead, PR Shepherd, Release Tester rows added.
+
 ### Remaining audit queue
 
 - Claim-by-claim numeric verification for enterprise case studies and community outcomes.
