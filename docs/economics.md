@@ -12,7 +12,7 @@ A running ledger of the *published, auditable* cost/return numbers — the thing
 | Number | Deployment | Context |
 | --- | --- | --- |
 | **~$17/hour** of engineering output | [Compiled Health](https://devin.ai/customers/compiledhealth) | ~430 measured engineer-hours delivered by Devin in two weeks — "≈ +4 engineers" on a 4-person team; 2 researchers brought the larger benchmark near completion in 2 months |
-| **20× cost savings** | [Nubank](https://devin.ai/customers/nubank) | Migration program vs. the same work staffed conventionally; 8–12× engineering efficiency alongside |
+| **20× cost savings** | [Nubank](https://devin.ai/customers/nubank) | Migration program vs. the same work staffed conventionally; migration delivered 8–12× faster |
 | **85% reduction in legacy-app refresh time** | [The Citation Group](https://devin.ai/customers/thecitationgroup) | ROI-measured rollout; 271 merged PRs at an 80% merge rate in the first 3 months |
 | **50% engineering efficiency gain** | The Citation Group | Same study |
 | **37% net cost saving** vs a conventional rebuild | [Odyssey Logistics](https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving) | Cognizant-delivered Access/VBA → cloud-native TMS; fixed budget, accelerated timeline, delivery throughput up ~⅓ |
@@ -25,12 +25,12 @@ A running ledger of the *published, auditable* cost/return numbers — the thing
 | ~100 PRs/day from a small team | [Melius](https://devin.ai/customers/melius) |
 | 1,800+ PRs in 6 weeks from an 8-person team | [Tavrn](https://devin.ai/customers/tavrn) (HIPAA-restricted fleet) |
 | 50 → 170 weekly backend PRs in four weeks | [Común](https://devin.ai/customers/comun) (13-person fintech) |
-| 80 merged PRs/week, 10,000+ engineer-hours saved | [Ramp](https://devin.ai/customers/ramp) |
+| 80 merged PRs/week, 10,000+ engineer-hours saved each month | [Ramp](https://devin.ai/customers/ramp) |
 | 92% of merged PRs authored by Devin | [EBANX](https://devin.ai/customers/ebanx) |
 | 30% more PRs per engineer vs. Claude Code alone | [Latent Health](https://devin.ai/customers/latent) |
 | ~2× user-story output in three months | [GE Aerospace](https://devin.ai/customers/geaerospace) |
 | 2× engineering throughput; 4× faster automation rollout | [Rohlik Group](https://devin.ai/customers/rohlikgroup) |
-| 1,000+ monthly active users, up 4.3× in four months; 78% PR merge rate | [Endava](https://devin.ai/customers/endava) (2,000+ employees provisioned) | |
+| 1,000+ monthly active users, up 4.3× in four months; 78% PR merge rate | [Endava](https://devin.ai/customers/endava) (2,000+ employees provisioned) |
 | **93% of merged code Devin-originated**; alert→investigation 35s | [Tavrn](https://devin.ai/customers/tavrn) |
 | 20–40 bugs/alerts first-passed daily in ~5 min; Sentry noise −50% | [Crosby](https://devin.ai/customers/crosby) |
 | 25% of total code volume — tied top contributor | [Hamming](https://devin.ai/customers/hamming) |

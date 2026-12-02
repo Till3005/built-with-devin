@@ -173,27 +173,27 @@ flowchart LR
 | [Wayfair](https://devin.ai/customers/wayfair) | 全组织云端 agent | 1,600+ 工程师全员投入 |
 | [The Access Group](https://devin.ai/customers/access-group) | 250 个产品、2,000+ 工程师的 Devin | 工程产出 5× |
 | [EBANX](https://devin.ai/customers/ebanx) | Devin 当主要作者 | **92% 的合并 PR 出自 Devin** |
-| [Gumroad](https://devin.ai/customers/gumroad) | 核心仓库上的 Devin | Devin 是该仓库的**头号贡献者**：1,500+ 合并 PR |
+| [Gumroad](https://devin.ai/customers/gumroad) | 多个高活跃仓库上的 Devin | **7 个最活跃仓库中 5 个的头号贡献者**；合并 1,583 个 PR，约 10 个/天，合并率 85% |
 | [Finch](https://devin.ai/customers/finch) | Slack→Linear 接入 → 日志/追踪调查 → 浏览器实测 → 当天出 PR | **合并 3,000 个 PR，省约 20 个工程师月**；上 Devin 前每天 20 个请求只能处理 3–4 个——「最大的解锁是并行能力」|
-| [Comarch](https://devin.ai/customers/comarch) | 20 年、千万行 ERP 重建 | 全系统现代化进行中 |
-| [AngelList](https://devin.ai/customers/angellist) | 事故分诊 + 数据迁移 | Devin Oncall **70%** 事故首轮定位根因，而他们自建的 Claude SDK agent「Sky」只有 **20%**——每周约 20 起事故、50% 端到端办结（[Oncall 案例](https://devin.ai/customers/angellist-oncall)）；Redshift→Snowflake 快 5.2× |
+| [Comarch](https://devin.ai/customers/comarch) | 20 年、千万行 ERP 重建 | 现代化周期从 5 年压到 18 个月（**快 3.3×**）；合并 PR **提升 2.8×**；epic 周期 80.5→13.5 天；测试覆盖率 60%→100% |
+| [AngelList](https://devin.ai/customers/angellist) | 事故分诊 + 数据迁移 | Devin Oncall 首轮根因定位 **70% 事故**，自研 agent 为 **20%**；每周约 20 起事故，最近一周 **50% 端到端处理**（[Oncall 案例](https://devin.ai/customers/angellist-oncall)）；Redshift→Snowflake 快 5.2× |
 | [Modal](https://devin.ai/customers/modal) | 事故响应 | 80% 的事故在工程师打开线程前已完成初查 |
-| [Reducto](https://devin.ai/customers/reducto) | Devin Oncall 当一线响应 | 工程师几乎不再被 page |
+| [Reducto](https://devin.ai/customers/reducto) | Devin Oncall 当一线响应 | 工程师每周被 page 从 **3–5 次降到约 0**；一次事故比生产告警提前 **10–15 分钟**暴露 |
 | [Eight Sleep](https://devin.ai/customers/eight-sleep) | 全公司 Devin（含非工程师） | **交付量 8×**；客服经理 1 小时内自建端到端 pipeline+看板；利润预测模型迭代约一周后月度回测误差 <10% |
 | [Exa](https://devin.ai/customers/exa) | 端到端交付；仓库做成完全云端可自举 | 工程师本地不拉代码也能上生产；一个多周会话把测试系统契约滚过 **~30–40 个 PR**；新工程师从没配过本地环境 |
 | [RV Tech](https://devin.ai/customers/rvtech) | Rivian × VW 合资，软件定义汽车 | **测试生成 10×**（模块化 Playbook 日产 1–2 → 10–15 个）；定时故障分类流水线每月在约 4,000 个工单上省回 **2,000–4,000 工程小时**；并行 agent 15 分钟内分类 52 个工单（[HIL/SIL 部署复盘](https://cognition.com/blog/how-to-automate-failure-triages-and-10x-test-generation-what-weve-learned-deploying-ai-across-hilsil-workflows)，厂商口径）|
 | [Melius](https://devin.ai/customers/melius) | 以云端会话为主界面；每日 automation 清扫停滞超 7 天的 PR、修测试、@人 | **~100 PR/天**；8 人团队「干出 100 人的活」|
 | [Hamming](https://devin.ai/customers/hamming) | 「Devinable」任务框架——有界+规格清晰+客观评估；代码库为 agent 优化（函数式>OOP、eval 驱动） | **占总代码量 25%**，与两位人类工程师并列第一贡献者 |
 | [Airbyte](https://devin.ai/customers/airbyte) | 连接器维护 | 维持 700+ 连接器运行 |
-| [Litera](https://devin.ai/customers/litera) | QE Evolution——专职 Devin agent 嵌进各 scrum 团队；设「AI composer」岗位 | **回归周期缩短 90%**；ILTACON 前 3 周交付 5 个产品；30 天 90+ 工程师活跃；~250 人「跑出一千人的速度」|
-| [Ramp](https://devin.ai/customers/ramp) | 技术债清理 | **每周 80 个合并 PR，省 10,000+ 工程师小时**；由一个小而熟 Devin 的团队运营 |
+| [Litera](https://devin.ai/customers/litera) | QE Evolution——专职 Devin agent 嵌进各 scrum 团队；设「AI composer」岗位 | **回归周期提速 93%**；3 周交付 5 个主要产品；30 天 90+ 工程师活跃；~250 人「跑出一千人的速度」|
+| [Ramp](https://devin.ai/customers/ramp) | 技术债清理 | **每周 80 个合并 PR，每月省 10,000+ 工程师小时**；由小型 Devin 熟练团队运营 |
 | [Linktree](https://devin.ai/customers/linktree) | 功能 + 客户 bug 流水线 | 上月 ~300 个 PR 撰写 / ~100 合并；团队的条件反射变成了 "can I just Devin it?" |
 | [Bilt](https://devin.ai/customers/bilt) | 全组织铺开 | 2 月以来 800+ 合并 PR，周均 ~117；发布后**其 Devin Bots 单周合并 ~1,600 PR**——工程 VP Will Laughlin（[Bots 评价](https://devin.ai/bots)）|
 | [Rohlik Group](https://devin.ai/customers/rohlikgroup) | agent 驱动的杂货零售 | 工程吞吐 2×；含仓储机器人在内的自动化上线快 4×；50+ MCP 集成 |
 | [Crosby](https://devin.ai/customers/crosby) | AI 原生律所；automation 为每条 Slack bug 报告+Sentry 告警起会话；律师评审反馈由 Devin 归类分组 | 每天 20–40 个 bug/告警首查，~5 分钟/个；**Sentry 告警噪声 −50%**；法务团队扩 5×，值班仍 1 名工程师 |
 | [Endava](https://devin.ai/customers/endava) | 企业级全员配置 | 2,000+ 员工已配置；**月活用户 1,000+，四个月增长 4.3×**；PR 合并率 78% |
 | [Tavrn](https://devin.ai/customers/tavrn) | HIPAA 租户内（SSO/权限范围/审计日志）Slack 派舰队，跨工程/运营/客服/销售；每日 automation 重查质检失败案 | 8 人队打出 50 人交付；**6 周 1,800+ PR**（已评审合并率 ~80%）；**上月合并代码 93% 由 Devin 产出**；告警→调查中位 **35 秒** |
-| [Itaú](https://devin.ai/customers/itau) | 巴西最大银行全 SDLC 铺开 | 59 个服务 .NET→Java 迁移**提速 6×、成本 1/5**；800 个 SQL Server 对象迁移 **5×**；~70% SonarQube/Fortify/Veracode 漏洞自动修复；**30 万+ 仓库**持续更新的文档；测试覆盖率 ~50%→~90+%；千人候补名单后，**17,000 人技术组织的 75%** 在用 |
+| [Itaú](https://devin.ai/customers/itau) | 巴西最大银行全 SDLC 铺开 | 59 个服务 .NET→Java 迁移**提速 6×、成本 1/5**；800 个 SQL Server 对象迁移 **5×**；~70% 安全漏洞自动修复；**30 万+ 仓库**文档持续更新；测试覆盖率 ~50%→~90+%；千人候补后，17,000 人技术组织中 **75% 的团队**在用 |
 | [Ripple Treasury](https://devin.ai/customers/ripple) | 自动化 bug 分诊（"Guardians 2.0"）+ 非工程人员的代码库问答 | 未分诊积压 **−75%**，每日修 bug 0.5→1.5（**3×**），取消每周两次分诊会；70 名非工程同事在用——4,600+ 次问答 ≈ **省 2,300 工程师小时** |
 | [WPP Enterprise Solutions](https://devin.ai/customers/wpp-enterprise-solutions) | 固定总价客户交付的底座 | 真实项目实测 **SDLC 效率提升 30–40%**；Halfords 重构以**少 25% 时间交付 110% 范围**、99.97% 可用性；测试框架迁移 80 人日→8（**10×**）；九个月周活工程师 **4×** |
 | [Basis](https://devin.ai/customers/basis) | 会计 AI 创业公司的长任务云代理 | Slack 里 @ 的请求 ~15 分钟后交付；工程师睡前挂 ~10 个 Devin 任务——"目前最好的云代理基础设施"（联创） |
