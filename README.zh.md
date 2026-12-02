@@ -11,7 +11,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
-<sub>维护者 [@darega0mae](https://x.com/darega0mae) · 姊妹教程库：[build-with-devin](https://github.com/Till3005/build-with-devin) · [收录你的项目](CONTRIBUTING.md)</sub>
+<sub>维护者 [@darega0mae](https://x.com/darega0mae) · 教程体系：[Build with Devin curriculum](CURRICULUM.zh.md) · [收录你的项目](CONTRIBUTING.md)</sub>
 
 <sub>**17** 个有据可查的 Bot 部署 · **46** 个企业案例 · **9** 个已发布产品 · **47** 个工具与集成 · **43** 篇实战报告</sub>
 
@@ -25,6 +25,7 @@
 
 ## 目录
 
+- [Build with Devin 教程体系](#build-with-devin-教程体系) —— 23 篇四语言实证指南
 - [Devin Bots —— 官方产品](#devin-bots----官方产品) —— 部署实录、可复用模式、官方数据、18 个官方模板
 - [用 Devin 做出的产品](#用-devin-做出的产品) —— 代码由 Devin 撰写的已发布软件
 - [企业级部署](#企业级部署) —— 带硬指标的公开客户案例
@@ -34,6 +35,10 @@
 - [模式与实战文章](#模式与实战文章) —— 有据可查的真实用法
 - [社区媒体](#社区媒体)
 - [官方资源](#官方资源)
+
+## Build with Devin 教程体系
+
+原先独立维护的 `build-with-devin` 教程集现已并入本仓库。从 [CURRICULUM.zh.md](CURRICULUM.zh.md) 开始，或直接浏览站点上的[指南索引](https://till3005.github.io/built-with-devin/guides/zh/index.html)：**23** 篇证据驱动指南，覆盖 **4** 个阶段、**4** 种语言，每个模式都逆向自实名部署。
 
 ## Devin Bots —— 官方产品
 
@@ -117,7 +122,7 @@ flowchart LR
 | DevinDash | 在 DoorDash 上给团队订餐——找营业中的店、组购物车、下单（玩票模板；同时证明 Bot 能干非写码杂务） |
 | Poke | 你短信里那个 Poke，现在干真工程——修 bug、开 PR、催 review（被收购的创业公司，如今成了模板） |
 
-**[→ 复现指南：如何重建每一个有据可查的 Bot](docs/reproducing-devin-bots.md)** —— 扩展教程版在姊妹库 **[build-with-devin](https://github.com/Till3005/build-with-devin)**
+**[→ 复现指南：如何重建每一个有据可查的 Bot](docs/reproducing-devin-bots.md)** —— 扩展教程版见已并入本库的 **[Build with Devin 教程体系](CURRICULUM.zh.md)**
 
 站点：**[till3005.github.io/built-with-devin](https://till3005.github.io/built-with-devin/)**（Devin 风格的注册页）· 深度文档：**[Devin Bot 解剖](docs/devin-bots-anatomy.md)**（六个有据可查的机制 + 数字真正说明了什么）· **[Devin 经济学](docs/economics.md)**（所有已发表的成本/回报数字汇一册 —— 另有[在线版](https://till3005.github.io/built-with-devin/economics)）
 

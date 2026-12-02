@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Render build-with-devin guides into static HTML pages for the Pages site.
+"""Render Build with Devin curriculum guides into static HTML pages for the Pages site.
 
-Source of truth stays the markdown in ../build-with-devin/guides/{,zh,ja,pt}/.
+Source of truth stays the markdown in guides/{,zh,ja,pt}/ inside this repository.
 Output: docs/guides/<name>.html and docs/guides/<lang>/<name>.html — same site chrome,
 same i18n runtime, plus a prose stylesheet (assets/guides.css).
 
 Per-guide chrome: language switcher, per-section anchor links, a collapsible
 "on this page" TOC, an "Updated <date>" stamp (last git commit on the source),
 and a localized prev/next curriculum pager. Per-language index pages are built
-from each language's README guide table (number, title, pitch, level) with a
+from each language's CURRICULUM guide table (number, title, pitch, level) with a
 client-side filter box.
 
 Run:  python3 tools/build_guides.py   (from the repo root)
@@ -19,9 +19,14 @@ from urllib.parse import unquote, urlsplit
 import markdown
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT.parent / "build-with-devin" / "guides"
+SRC = ROOT / "guides"
 OUT = ROOT / "docs" / "guides"
 SITE = "https://till3005.github.io/built-with-devin"
+
+try:
+    LEGACY_DATES = json.loads((ROOT / "ops/curriculum/legacy-source-dates.json").read_text(encoding="utf-8")).get("dates", {})
+except Exception:
+    LEGACY_DATES = {}
 
 PAGE = """<!DOCTYPE html>
 <html lang="{lang}">
@@ -61,7 +66,7 @@ PAGE = """<!DOCTYPE html>
       <span class="mode-pill" aria-hidden="true"></span>
     </div>
     <button id="theme-toggle" aria-label="Toggle theme"></button>
-    <a class="cta" href="https://github.com/Till3005/build-with-devin/blob/main/guides/{mdsrc}">GitHub</a>
+    <a class="cta" href="https://github.com/Till3005/built-with-devin/blob/main/{mdsrc}">GitHub</a>
   </div>
 </div></nav>
 <main>
@@ -73,7 +78,7 @@ PAGE = """<!DOCTYPE html>
 {related}
 {pager}
 </article>
-<footer><div class="wrap foot-base"><span data-i18n="foot.note">{foot_note}</span><span><a href="{rel}index.html">built-with-devin</a> · <a href="https://github.com/Till3005/build-with-devin">build-with-devin</a></span></div></footer>
+<footer><div class="wrap foot-base"><span data-i18n="foot.note">{foot_note}</span><span><a href="{rel}index.html">built-with-devin</a> · <a href="https://github.com/Till3005/built-with-devin/blob/main/CURRICULUM.md">build-with-devin curriculum</a></span></div></footer>
 </main>
 <script src="{rel}assets/theme.js"></script>
 <script src="{rel}assets/i18n.js"></script>
@@ -168,13 +173,35 @@ def toc_html(items, lang: str) -> str:
 
 def last_updated(md_path: Path) -> str:
     try:
-        rel = md_path.relative_to(SRC.parent)
+        rel = md_path.relative_to(SRC.parent).as_posix()
         out = subprocess.run(
-            ["git", "-C", str(SRC.parent), "log", "-1", "--format=%cs", "--", str(rel)],
+            ["git", "-C", str(SRC.parent), "log", "-1", "--format=%cs", "--", rel],
             capture_output=True, text=True, timeout=10)
-        return out.stdout.strip()
+        dates = [d for d in (out.stdout.strip(), LEGACY_DATES.get(rel, "")) if d]
+        return max(dates) if dates else ""
     except Exception:
-        return ""
+        return LEGACY_DATES.get(md_path.relative_to(SRC.parent).as_posix(), "")
+
+
+def existing_date_modified(out_path: Path) -> str:
+    """Keep the last rendered date when a migrated source file has no git history yet."""
+    texts = []
+    if out_path.exists():
+        texts.append(out_path.read_text(encoding="utf-8"))
+    try:
+        rel = out_path.relative_to(ROOT)
+        prior = subprocess.run(
+            ["git", "-C", str(ROOT), "show", f"HEAD:{rel.as_posix()}"],
+            capture_output=True, text=True, timeout=10)
+        if prior.returncode == 0:
+            texts.append(prior.stdout)
+    except Exception:
+        pass
+    for text in texts:
+        match = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"', text)
+        if match:
+            return match.group(1)
+    return ""
 
 
 def hreflang_block(page_rel: str, langs: list) -> str:
@@ -208,8 +235,8 @@ def jsonld_index(lang: str, canonical: str, order: list, titles: dict) -> str:
 
 
 def stages_for(lang: str):
-    """Parse '### <stage>' sections in a language's README → [(title, blurb, [stems])]."""
-    name = "README.md" if lang == "en" else f"README.{lang}.md"
+    """Parse '### <stage>' sections in a language's curriculum index → [(title, blurb, [stems])]."""
+    name = "CURRICULUM.md" if lang == "en" else f"CURRICULUM.{lang}.md"
     p = SRC.parent / name
     if not p.exists():
         return []
@@ -274,7 +301,7 @@ def render(md_path: Path, out_path: Path, rel: str, lang: str, alt: str, mdsrc: 
     body = rewrite_guide_links(body, md_path, lang)
     body, items = anchorize(body)
     toc = toc_html(items, lang)
-    upd = last_updated(md_path)
+    upd = last_updated(md_path) or existing_date_modified(out_path)
     chips = []
     if level:
         chips.append(f'<span class="meta-chip">{html_.escape(level)}</span>')
@@ -299,8 +326,8 @@ def render(md_path: Path, out_path: Path, rel: str, lang: str, alt: str, mdsrc: 
 
 
 def readme_table(lang: str) -> dict:
-    """Parse a language's README guide table → {stem: {num,title,pitch,level}}."""
-    name = "README.md" if lang == "en" else f"README.{lang}.md"
+    """Parse a language's curriculum guide table → {stem: {num,title,pitch,level}}."""
+    name = "CURRICULUM.md" if lang == "en" else f"CURRICULUM.{lang}.md"
     p = SRC.parent / name
     if not p.exists():
         return {}
@@ -424,7 +451,7 @@ def index_body(lang: str, order: list, tables: dict, titles: dict, stages: list,
 def main():
     en_files = sorted(SRC.glob("*.md"))
     stems = {p.stem for p in en_files}
-    readme = (SRC.parent / "README.md").read_text(encoding="utf-8")
+    readme = (SRC.parent / "CURRICULUM.md").read_text(encoding="utf-8")
     order = [s for s in re.findall(r'guides/(?:[a-z]{2}/)?([a-z0-9-]+)\.md', readme) if s in stems]
     order += sorted(stems - set(order))
     media = {d.parent.name for d in (OUT.parent / "assets" / "guides").glob("*/walkthrough-poster.webp")}
@@ -446,7 +473,7 @@ def main():
         mirrors = [l for l in lang_dirs if (SRC / l / en.name).exists()]
         alts = " · ".join(f'<a data-lang-link="{l}" href="{l}/{en.stem}.html">{LANG_LABEL[l]}</a>' for l in mirrors)
         alt_en = f" · {alts}" if alts else ""
-        render(en, OUT / f"{en.stem}.html", "../", "en", alt_en, en.name, "index.html",
+        render(en, OUT / f"{en.stem}.html", "../", "en", alt_en, f"guides/{en.name}", "index.html",
                pager_for(en.stem, order, en_titles, "en"),
                related_html(en.stem, "en", stages["en"], en_titles), mirrors=mirrors,
                level=tables["en"].get(en.stem, {}).get("level", ""))
@@ -455,7 +482,7 @@ def main():
             alt_l = f' · <a data-lang-link="en" href="../{en.stem}.html">English</a>' + "".join(
                 f' · <a data-lang-link="{o}" href="../{o}/{en.stem}.html">{LANG_LABEL[o]}</a>' for o in mirrors if o != l)
             render(SRC / l / en.name, OUT / l / f"{en.stem}.html", "../../", l, alt_l,
-                   f"{l}/{en.name}", "index.html",
+                   f"guides/{l}/{en.name}", "index.html",
                    pager_for(en.stem, order, lt, l),
                    related_html(en.stem, l, stages[l] or stages["en"], lt), mirrors=mirrors,
                    level=tables[l].get(en.stem, tables["en"].get(en.stem, {})).get("level", ""))
@@ -474,7 +501,7 @@ def main():
         out = OUT / "index.html" if l == "en" else OUT / l / "index.html"
         out.write_text(PAGE.format(
             ogimage=f"{SITE}/assets/img/og-build.png?v=3", lang=l, etitle=GUIDES_LABEL[l], edesc=IDX_DESC[l].format(n=len(order)),
-            rel=rel, body=body, alt=alt, mdsrc="../", page=("index.html" if l == "en" else f"{l}/index.html"),
+            rel=rel, body=body, alt=alt, mdsrc=("CURRICULUM.md" if l == "en" else f"CURRICULUM.{l}.md"), page=("index.html" if l == "en" else f"{l}/index.html"),
             pager="", crumb=f"{rel}index.html", related="",
             canonical=canonical, hreflang=hreflang_block("index.html", langs),
             jsonld=jsonld_index(l, canonical, order, lt),

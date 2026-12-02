@@ -33,7 +33,7 @@ python3 tools/sync.py
 
 `tools/sync.py --write` may exit nonzero after rewriting files. Rerun it without `--write` and treat that second run as the verification.
 
-When guide HTML must be regenerated, install the tool dependencies and use `tools/build_guides.py` with a sibling checkout of `build-with-devin`:
+When guide HTML must be regenerated, install the tool dependencies and use `tools/build_guides.py` — the guide sources now live in this repository:
 
 ```bash
 python3 -m pip install -r tools/requirements.txt

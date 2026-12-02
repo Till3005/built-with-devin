@@ -102,8 +102,12 @@ def line_updated(dates, lines, needle, prefix):
 
 
 def write_sitemap():
-    urls = [("", "docs/index.html"), ("/economics.html", "docs/economics.html"),
+    urls = [("", "docs/index.html"), ("/economics.html", "docs/economics.md"),
+            ("/devin-bots-anatomy.html", "docs/devin-bots-anatomy.md"),
+            ("/reproducing-devin-bots.html", "docs/reproducing-devin-bots.md"),
             ("/guides/", "docs/guides/index.html")]
+    for lang in ("zh", "ja", "pt"):
+        urls.append((f"/guides/{lang}/", f"docs/guides/{lang}/index.html"))
     for slug in sorted(p.stem for p in (DOCS / "guides").glob("*.html") if p.stem != "index"):
         urls.append((f"/guides/{slug}.html", f"docs/guides/{slug}.html"))
         for lang in ("zh", "ja", "pt"):
@@ -120,8 +124,12 @@ def write_sitemap():
 
 
 def write_feed(entries):
-    """RSS 2.0 feed of the 25 most recently indexed entries."""
-    now = format_datetime(datetime.now(timezone.utc))
+    """RSS 2.0 feed of the 25 most recently indexed entries.
+
+    Deterministic: regenerating an unchanged feed produces unchanged XML.
+    """
+    latest = max((e.get("updated_on") for e in entries if e.get("updated_on")), default=None)
+    now = format_datetime(datetime.strptime(latest, "%Y-%m-%d").replace(tzinfo=timezone.utc)) if latest else format_datetime(datetime.now(timezone.utc))
     anchors = {"bot": "#deployments", "product": "#products",
                "enterprise": "#enterprise", "template": "#deep"}
     items = []

@@ -18,14 +18,13 @@ REQUIRED_BOT_FIELDS = {
     "write_scope",
     "may_not_do",
 }
-REGISTRY_REPO = "Till3005/built-with-devin"
-CURRICULUM_REPO = "Till3005/build-with-devin"
-VALID_REPOS = {REGISTRY_REPO, CURRICULUM_REPO}
+CANONICAL_REPO = "Till3005/built-with-devin"
+VALID_REPOS = {CANONICAL_REPO}
 EXPECTED_BOTS = {
-    "bwd-editor": {REGISTRY_REPO, CURRICULUM_REPO},
-    "bwd-scout": {REGISTRY_REPO, CURRICULUM_REPO},
-    "bwd-registry": {REGISTRY_REPO},
-    "bwd-growth": {REGISTRY_REPO, CURRICULUM_REPO},
+    "bwd-editor": {CANONICAL_REPO},
+    "bwd-scout": {CANONICAL_REPO},
+    "bwd-registry": {CANONICAL_REPO},
+    "bwd-growth": {CANONICAL_REPO},
 }
 EXPECTED_PROMPTS = {
     "bwd-editor": "prompts/editor-in-chief.md",

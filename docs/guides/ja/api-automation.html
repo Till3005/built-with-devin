@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/api-automation.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/api-automation.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "ガイド 22 — API で Devin を自動化する", "description": "コードから Devin セッションを作成・操縦・観測する——最小権限の service user を発行し、v3 REST API を駆動し、組織ナレッジを管理し、定期セッションをスケジュールする。", "inLanguage": "ja", "url": "https://till3005.github.io/built-with-devin/guides/ja/api-automation.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "ガイド 22 — API で Devin を自動化する", "description": "コードから Devin セッションを作成・操縦・観測する——最小権限の service user を発行し、v3 REST API を駆動し、組織ナレッジを管理し、定期セッションをスケジュールする。", "inLanguage": "ja", "url": "https://till3005.github.io/built-with-devin/guides/ja/api-automation.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-30"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -40,13 +40,13 @@
       <span class="mode-pill" aria-hidden="true"></span>
     </div>
     <button id="theme-toggle" aria-label="Toggle theme"></button>
-    <a class="cta" href="https://github.com/Till3005/build-with-devin/blob/main/guides/ja/api-automation.md">GitHub</a>
+    <a class="cta" href="https://github.com/Till3005/built-with-devin/blob/main/guides/ja/api-automation.md">GitHub</a>
   </div>
 </div></nav>
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← ガイド</a> · <a data-lang-link="en" href="../api-automation.html">English</a> · <a data-lang-link="pt" href="../pt/api-automation.html">Português</a> · <a data-lang-link="zh" href="../zh/api-automation.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">中級</span></div>
+<div class="guide-meta"><span class="meta-chip">中級</span><span class="meta-chip">更新 2026-11-30</span></div>
 <details class="toc" open><summary>このページの目次</summary><ol><li class="d2"><a href="#いつ使うか">いつ使うか</a></li><li class="d2"><a href="#メンタルモデル">メンタルモデル</a></li><li class="d2"><a href="#ステップ-1-最小権限-service-user-の発行">ステップ 1 — 最小権限 service user の発行</a></li><li class="d2"><a href="#ステップ-2-最初のセッション">ステップ 2 — 最初のセッション</a></li><li class="d2"><a href="#ステップ-3-ポーリングと成果物の回収">ステップ 3 — ポーリングと成果物の回収</a></li><li class="d2"><a href="#ステップ-4-ナレッジとコンテキストをコード化">ステップ 4 — ナレッジとコンテキストをコード化</a></li><li class="d2"><a href="#ステップ-5-automations-で定期セッション">ステップ 5 — automations で定期セッション</a></li><li class="d2"><a href="#非推奨面-その上に構築しない">非推奨面——その上に構築しない</a></li><li class="d2"><a href="#セッション帰属">セッション帰属</a></li><li class="d2"><a href="#sdk-という選択肢">SDK という選択肢</a></li><li class="d2"><a href="#検証">検証</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#知識チェック">知識チェック</a></li><li class="d2"><a href="#ソース">ソース</a></li><li class="d2"><a href="#変更履歴">変更履歴</a></li></ol></details>
 <h1>ガイド 22 — API で Devin を自動化する</h1>
 <p><strong>目標：</strong> コードから Devin セッションを作成・操縦・観測する——最小権限の service user を発行し、v3 REST API を駆動し、組織ナレッジを管理し、定期セッションをスケジュールする。
@@ -191,7 +191,7 @@ curl -X POST &quot;.../sessions/$SESSION_ID/messages&quot; \
 <section class="related"><h3>同じステージ — ステージ2 · スケール</h3><p><a href="bots-201-product-owner.html">ガイド 2 — プロダクトオーナー Bot</a> · <a href="bots-202-scheduled-sentinel.html">ガイド 3 — 定期監視 Bot</a> · <a href="bots-203-multi-bot-org.html">ガイド 4 — マルチ Bot 組織</a> · <a href="bots-204-reference-grounded-swarm.html">ガイド 5 — 参照基盤スウォーム</a> · <a href="migrations-at-scale.html">ガイド 11 — スケールする移行</a> · <a href="living-evals.html">ガイド 15 — 本番トレースから育つリビング eval</a> · <a href="enterprise-playbook.html">ガイド 7 — エンタープライズ導入パターン</a> · <a href="dynamic-workflows.html">ガイド 20 — Dynamic Workflows</a> · <a href="security-profiles-cloud-oidc.html">ガイド 21 — Security Profiles と Cloud OIDC</a></p></section>
 <nav class="guide-pager"><a class="pg-prev" href="security-profiles-cloud-oidc.html"><span class="pg-dir">← 前へ</span><span class="pg-t">ガイド 21 — Security Profiles と Cloud OIDC</span></a><a class="pg-next" href="community-field-reports.html"><span class="pg-dir">次へ →</span><span class="pg-t">ガイド 14 — コミュニティ実践レポート</span></a></nav>
 </article>
-<footer><div class="wrap foot-base"><span data-i18n="foot.note">非公式コミュニティプロジェクト——Cognition AI とは無関係。</span><span><a href="../../index.html">built-with-devin</a> · <a href="https://github.com/Till3005/build-with-devin">build-with-devin</a></span></div></footer>
+<footer><div class="wrap foot-base"><span data-i18n="foot.note">非公式コミュニティプロジェクト——Cognition AI とは無関係。</span><span><a href="../../index.html">built-with-devin</a> · <a href="https://github.com/Till3005/built-with-devin/blob/main/CURRICULUM.md">build-with-devin curriculum</a></span></div></footer>
 </main>
 <script src="../../assets/theme.js"></script>
 <script src="../../assets/i18n.js"></script>
