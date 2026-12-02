@@ -12,7 +12,7 @@ jobs:
       - run: python3 -m pip install -r tools/requirements.txt
       - run: python3 tools/sync.py
       - run: python3 tools/audit_curriculum.py
-    - run: python3 tools/audit_site_sources.py
+      - run: python3 tools/audit_site_sources.py
       - run: python3 tools/verify_bot_fleet.py
       - run: python3 tools/build_guides.py
       - run: python3 tools/export_registry.py
