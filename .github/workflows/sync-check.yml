@@ -15,6 +15,13 @@ jobs:
       - run: python3 tools/verify_bot_fleet.py
       - run: python3 tools/build_guides.py
       - run: python3 tools/export_registry.py
-      - run: git diff --exit-code -- docs/registry.json docs/feed.xml docs/sitemap.xml docs/guides
+      - name: generated artifacts are committed
+        run: |
+          status=$(git status --porcelain -- docs/registry.json docs/feed.xml docs/sitemap.xml docs/guides)
+          if [ -n "$status" ]; then
+            echo "$status"
+            git diff -- docs/registry.json docs/feed.xml docs/sitemap.xml docs/guides
+            exit 1
+          fi
       - run: python3 tools/check_links.py
       - run: python3 -m unittest discover -s tools
