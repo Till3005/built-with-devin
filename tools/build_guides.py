@@ -6,7 +6,7 @@ Output: docs/guides/<name>.html and docs/guides/<lang>/<name>.html — same site
 same i18n runtime, plus a prose stylesheet (assets/guides.css).
 
 Per-guide chrome: language switcher, per-section anchor links, a collapsible
-"on this page" TOC, an "Updated <date>" stamp (last git commit on the source),
+"on this page" TOC, an "Updated <date>" stamp (the source-controlled editorial date),
 and a localized prev/next curriculum pager. Per-language index pages are built
 from each language's CURRICULUM guide table (number, title, pitch, level) with a
 client-side filter box.
@@ -24,12 +24,10 @@ OUT = ROOT / "docs" / "guides"
 SITE = "https://till3005.github.io/built-with-devin"
 
 try:
-    LEGACY_SOURCE = json.loads((ROOT / "ops/curriculum/legacy-source-dates.json").read_text(encoding="utf-8"))
-    LEGACY_DATES = LEGACY_SOURCE.get("dates", {})
-    MIGRATION_DATE = LEGACY_SOURCE.get("migration_committed_on", "")
+    SOURCE_METADATA = json.loads((ROOT / "ops/curriculum/source-dates.json").read_text(encoding="utf-8"))
+    SOURCE_DATES = SOURCE_METADATA.get("dates", {})
 except Exception:
-    LEGACY_DATES = {}
-    MIGRATION_DATE = ""
+    SOURCE_DATES = {}
 
 PAGE = """<!DOCTYPE html>
 <html lang="{lang}">
@@ -175,18 +173,17 @@ def toc_html(items, lang: str) -> str:
 
 
 def last_updated(md_path: Path) -> str:
+    """Read the editorial freshness date checked in beside the curriculum.
+
+    Git commit dates cannot be embedded in committed generated artifacts: a
+    pre-commit render necessarily uses the previous commit, while CI renders
+    after the new commit. Keep freshness source-controlled instead.
+    """
     try:
         rel = md_path.relative_to(SRC.parent).as_posix()
-        out = subprocess.run(
-            ["git", "-C", str(SRC.parent), "log", "-1", "--format=%cs", "--", rel],
-            capture_output=True, text=True, timeout=10)
-        git_date = out.stdout.strip()
-        legacy_date = LEGACY_DATES.get(rel, "")
-        if legacy_date and (not git_date or git_date <= MIGRATION_DATE):
-            return legacy_date
-        return git_date or legacy_date
     except Exception:
-        return LEGACY_DATES.get(md_path.relative_to(SRC.parent).as_posix(), "")
+        return ""
+    return SOURCE_DATES.get(rel, "")
 
 
 def existing_date_modified(out_path: Path) -> str:

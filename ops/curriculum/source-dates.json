@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "purpose": "Pre-merge last-commit dates imported from Till3005/build-with-devin. For files unchanged since the migration commit, these dates remain the freshness signal; later post-merge commits supersede them.",
+  "purpose": "Source-controlled editorial freshness date for every curriculum guide. Update the entries for every touched language whenever guide content changes; generated HTML reads these dates rather than git commit dates so output is stable before and after commit.",
   "dates": {
     "guides/api-automation.md": "2026-11-30",
     "guides/automations-101-event-driven.md": "2026-11-29",
@@ -94,6 +94,5 @@
     "guides/zh/skills-and-plugins.md": "2026-11-29",
     "guides/zh/talking-to-devin.md": "2026-11-29",
     "guides/zh/the-session-loop.md": "2026-11-26"
-  },
-  "migration_committed_on": "2026-12-02"
+  }
 }

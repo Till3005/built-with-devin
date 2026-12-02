@@ -14,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ("zh", "ja", "pt")
 COVERAGE = ROOT / "ops" / "curriculum" / "coverage.json"
+SOURCE_DATES = ROOT / "ops" / "curriculum" / "source-dates.json"
 VALID_STATUSES = {"covered", "partial", "gap", "watch"}
 GUIDE_LINK = re.compile(r"guides/[a-z0-9/-]+\.mdx?\b")
 
@@ -141,6 +142,27 @@ def audit_guides():
     return errors, warnings, len(guides)
 
 
+def audit_source_dates():
+    if not SOURCE_DATES.exists():
+        return [f"missing source-date registry: {SOURCE_DATES.relative_to(ROOT)}"]
+    try:
+        dates = json.loads(SOURCE_DATES.read_text()).get("dates", {})
+    except json.JSONDecodeError as exc:
+        return [f"source-date registry is invalid JSON: {exc}"]
+
+    errors = []
+    actual = {p.relative_to(ROOT).as_posix() for p in (ROOT / "guides").rglob("*.md")}
+    recorded = set(dates)
+    for rel in sorted(actual - recorded):
+        errors.append(f"source-date registry missing {rel}")
+    for rel in sorted(recorded - actual):
+        errors.append(f"source-date registry has stale entry {rel}")
+    for rel in sorted(actual & recorded):
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(dates.get(rel, ""))):
+            errors.append(f"source-date registry {rel}: invalid date {dates.get(rel)!r}")
+    return errors
+
+
 def audit_coverage():
     errors = []
     rows = []
@@ -192,6 +214,7 @@ def main():
     errors, warnings, guide_count = audit_guides()
     coverage_errors, rows = audit_coverage()
     errors.extend(coverage_errors)
+    errors.extend(audit_source_dates())
 
     counts = {status: 0 for status in sorted(VALID_STATUSES)}
     for row in rows:
