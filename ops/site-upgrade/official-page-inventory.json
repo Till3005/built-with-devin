@@ -2799,6 +2799,731 @@
       "section": "api",
       "title": "Get User Usage Analysis (Beta)",
       "url": "https://docs.devin.ai/api-reference/v2/user-usage/get-user-usage-analysis-beta.md"
+    },
+    {
+      "section": "root",
+      "title": "Cloud (111 pages)",
+      "url": "https://docs.devin.ai/_llms/en/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "Desktop (99 pages)",
+      "url": "https://docs.devin.ai/_llms/en/desktop.txt"
+    },
+    {
+      "section": "root",
+      "title": "API (350 pages)",
+      "url": "https://docs.devin.ai/_llms/en/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "Quickstart",
+      "url": "https://docs.devin.ai/cli/index.md"
+    },
+    {
+      "section": "root",
+      "title": "Introducing Devin CLI",
+      "url": "https://docs.devin.ai/cli/introducing-devin-cli.md"
+    },
+    {
+      "section": "root",
+      "title": "Essential Commands",
+      "url": "https://docs.devin.ai/cli/essential-commands.md"
+    },
+    {
+      "section": "root",
+      "title": "Subagents",
+      "url": "https://docs.devin.ai/cli/subagents.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin Cloud in the Devin CLI",
+      "url": "https://docs.devin.ai/cli/cloud.md"
+    },
+    {
+      "section": "root",
+      "title": "SSH into Devin Cloud sessions",
+      "url": "https://docs.devin.ai/cli/ssh.md"
+    },
+    {
+      "section": "root",
+      "title": "Hand off to cloud Devins",
+      "url": "https://docs.devin.ai/cli/handoff.md"
+    },
+    {
+      "section": "root",
+      "title": "Models",
+      "url": "https://docs.devin.ai/cli/models.md"
+    },
+    {
+      "section": "root",
+      "title": "Adaptive",
+      "url": "https://docs.devin.ai/cli/adaptive.md"
+    },
+    {
+      "section": "root",
+      "title": "Fusion in Devin CLI",
+      "url": "https://docs.devin.ai/cli/fusion.md"
+    },
+    {
+      "section": "root",
+      "title": "Sandbox",
+      "url": "https://docs.devin.ai/cli/sandbox.md"
+    },
+    {
+      "section": "root",
+      "title": "Troubleshooting",
+      "url": "https://docs.devin.ai/cli/troubleshooting.md"
+    },
+    {
+      "section": "root",
+      "title": "JetBrains",
+      "url": "https://docs.devin.ai/cli/acp/jetbrains.md"
+    },
+    {
+      "section": "root",
+      "title": "Zed",
+      "url": "https://docs.devin.ai/cli/acp/zed.md"
+    },
+    {
+      "section": "root",
+      "title": "Xcode",
+      "url": "https://docs.devin.ai/cli/acp/xcode.md"
+    },
+    {
+      "section": "root",
+      "title": "Extensibility Overview",
+      "url": "https://docs.devin.ai/cli/extensibility/index.md"
+    },
+    {
+      "section": "root",
+      "title": "Configuration",
+      "url": "https://docs.devin.ai/cli/extensibility/configuration.md"
+    },
+    {
+      "section": "root",
+      "title": "Rules & AGENTS.md",
+      "url": "https://docs.devin.ai/cli/extensibility/rules.md"
+    },
+    {
+      "section": "root",
+      "title": "MCP Overview",
+      "url": "https://docs.devin.ai/cli/extensibility/mcp/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "MCP Configuration",
+      "url": "https://docs.devin.ai/cli/extensibility/mcp/configuration.md"
+    },
+    {
+      "section": "root",
+      "title": "Skills Overview",
+      "url": "https://docs.devin.ai/cli/extensibility/skills/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Creating Skills",
+      "url": "https://docs.devin.ai/cli/extensibility/skills/creating-skills.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin CLI plugins",
+      "url": "https://docs.devin.ai/cli/extensibility/plugins/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Quickstart: team marketplace",
+      "url": "https://docs.devin.ai/cli/extensibility/plugins/quickstart.md"
+    },
+    {
+      "section": "root",
+      "title": "Hooks",
+      "url": "https://docs.devin.ai/cli/extensibility/hooks/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Lifecycle Hooks",
+      "url": "https://docs.devin.ai/cli/extensibility/hooks/lifecycle-hooks.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin Auth",
+      "url": "https://docs.devin.ai/cli/enterprise/devin-auth.md"
+    },
+    {
+      "section": "root",
+      "title": "Legacy Windsurf Auth",
+      "url": "https://docs.devin.ai/cli/enterprise/windsurf-auth.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin CLI Team Settings",
+      "url": "https://docs.devin.ai/cli/enterprise/team-settings.md"
+    },
+    {
+      "section": "root",
+      "title": "System Configuration",
+      "url": "https://docs.devin.ai/cli/enterprise/system-config.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin CLI Controls",
+      "url": "https://docs.devin.ai/cli/enterprise/controls.md"
+    },
+    {
+      "section": "root",
+      "title": "Commands & Flags",
+      "url": "https://docs.devin.ai/cli/reference/commands.md"
+    },
+    {
+      "section": "root",
+      "title": "Keyboard Shortcuts",
+      "url": "https://docs.devin.ai/cli/reference/keyboard-shortcuts.md"
+    },
+    {
+      "section": "root",
+      "title": "Terminal Compatibility",
+      "url": "https://docs.devin.ai/cli/reference/terminal-compatibility.md"
+    },
+    {
+      "section": "root",
+      "title": "Configuration File",
+      "url": "https://docs.devin.ai/cli/reference/configuration/config-file.md"
+    },
+    {
+      "section": "root",
+      "title": "Configuration Import",
+      "url": "https://docs.devin.ai/cli/reference/configuration/read-config-from.md"
+    },
+    {
+      "section": "root",
+      "title": "Configuration Precedence",
+      "url": "https://docs.devin.ai/cli/reference/configuration/global-vs-local.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin CLI permissions",
+      "url": "https://docs.devin.ai/cli/reference/permissions.md"
+    },
+    {
+      "section": "root",
+      "title": "Changelog (Stable)",
+      "url": "https://docs.devin.ai/cli/changelog/stable.md"
+    },
+    {
+      "section": "root",
+      "title": "Getting Started with Devin Enterprise",
+      "url": "https://docs.devin.ai/enterprise/getting-started/get-started.md"
+    },
+    {
+      "section": "root",
+      "title": "Understanding Organizations",
+      "url": "https://docs.devin.ai/enterprise/getting-started/organizations.md"
+    },
+    {
+      "section": "root",
+      "title": "Enterprise Deployment",
+      "url": "https://docs.devin.ai/enterprise/deployment/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Dedicated Deployment Private Networking",
+      "url": "https://docs.devin.ai/enterprise/deployment/dedicated_saas_private_networking.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin Connect",
+      "url": "https://docs.devin.ai/enterprise/deployment/devin-connect.md"
+    },
+    {
+      "section": "root",
+      "title": "Enterprise environment overview",
+      "url": "https://docs.devin.ai/enterprise/environment-management/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin environment rollout health",
+      "url": "https://docs.devin.ai/enterprise/environment-management/rollout.md"
+    },
+    {
+      "section": "root",
+      "title": "Best practices",
+      "url": "https://docs.devin.ai/enterprise/environment-management/best-practices.md"
+    },
+    {
+      "section": "root",
+      "title": "Local Agent Controls",
+      "url": "https://docs.devin.ai/enterprise/local/controls.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin enterprise user limits and usage tiers",
+      "url": "https://docs.devin.ai/enterprise/features/usage-policies.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin Coach: usage efficiency coaching",
+      "url": "https://docs.devin.ai/enterprise/features/devin-coach.md"
+    },
+    {
+      "section": "root",
+      "title": "Git Integrations",
+      "url": "https://docs.devin.ai/enterprise/integrations/git-integrations.md"
+    },
+    {
+      "section": "root",
+      "title": "GitHub Enterprise Server Integration",
+      "url": "https://docs.devin.ai/enterprise/integrations/github-enterprise-server.md"
+    },
+    {
+      "section": "root",
+      "title": "GitLab Self-Managed Integration",
+      "url": "https://docs.devin.ai/enterprise/integrations/gitlab-self-managed.md"
+    },
+    {
+      "section": "root",
+      "title": "Azure DevOps",
+      "url": "https://docs.devin.ai/enterprise/integrations/azure-devops.md"
+    },
+    {
+      "section": "root",
+      "title": "Azure DevOps (Service Principal)",
+      "url": "https://docs.devin.ai/enterprise/integrations/azure-devops-service-principal.md"
+    },
+    {
+      "section": "root",
+      "title": "Artifacts",
+      "url": "https://docs.devin.ai/enterprise/integrations/artifacts/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Enterprise security",
+      "url": "https://docs.devin.ai/enterprise/security-access/security/enterprise-security.md"
+    },
+    {
+      "section": "root",
+      "title": "Customer Managed Keys",
+      "url": "https://docs.devin.ai/enterprise/security-access/security/customer-managed-keys.md"
+    },
+    {
+      "section": "root",
+      "title": "Custom Roles & RBAC",
+      "url": "https://docs.devin.ai/enterprise/security-access/custom-roles.md"
+    },
+    {
+      "section": "root",
+      "title": "Personal Analytics",
+      "url": "https://docs.devin.ai/enterprise/security-access/personal-analytics.md"
+    },
+    {
+      "section": "root",
+      "title": "IP Access Lists",
+      "url": "https://docs.devin.ai/enterprise/security-access/ip-access-lists.md"
+    },
+    {
+      "section": "root",
+      "title": "SSO Onboarding Guide",
+      "url": "https://docs.devin.ai/enterprise/security-access/sso/guide.md"
+    },
+    {
+      "section": "root",
+      "title": "Okta SSO Setup",
+      "url": "https://docs.devin.ai/enterprise/security-access/sso/okta.md"
+    },
+    {
+      "section": "root",
+      "title": "Entra ID SSO Setup",
+      "url": "https://docs.devin.ai/enterprise/security-access/sso/azure.md"
+    },
+    {
+      "section": "root",
+      "title": "SAML SSO Setup",
+      "url": "https://docs.devin.ai/enterprise/security-access/sso/saml.md"
+    },
+    {
+      "section": "root",
+      "title": "OIDC SSO Setup",
+      "url": "https://docs.devin.ai/enterprise/security-access/sso/oidc.md"
+    },
+    {
+      "section": "root",
+      "title": "SCIM Setup",
+      "url": "https://docs.devin.ai/enterprise/security-access/scim.md"
+    },
+    {
+      "section": "root",
+      "title": "IdP Group Integration",
+      "url": "https://docs.devin.ai/enterprise/security-access/idp-groups.md"
+    },
+    {
+      "section": "root",
+      "title": "Trust Center",
+      "url": "https://docs.devin.ai/enterprise/security-access/trust-center.md"
+    },
+    {
+      "section": "root",
+      "title": "AI Guardrails",
+      "url": "https://docs.devin.ai/enterprise/features/ai-guardrails.md"
+    },
+    {
+      "section": "root",
+      "title": "Attribution Filtering",
+      "url": "https://docs.devin.ai/enterprise/features/attribution-filtering.md"
+    },
+    {
+      "section": "root",
+      "title": "Overview",
+      "url": "https://docs.devin.ai/use-cases/index.md"
+    },
+    {
+      "section": "root",
+      "title": "Best Practices",
+      "url": "https://docs.devin.ai/use-cases/best-practices.md"
+    },
+    {
+      "section": "root",
+      "title": "Java Upgrades",
+      "url": "https://docs.devin.ai/use-cases/examples/java-upgrades.md"
+    },
+    {
+      "section": "root",
+      "title": "COBOL Modernization",
+      "url": "https://docs.devin.ai/use-cases/examples/cobol-modernization.md"
+    },
+    {
+      "section": "root",
+      "title": "Clear Engineering Backlogs",
+      "url": "https://docs.devin.ai/use-cases/examples/clear-engineering-backlogs.md"
+    },
+    {
+      "section": "root",
+      "title": "SAS to PySpark Migration",
+      "url": "https://docs.devin.ai/use-cases/examples/sas-to-pyspark.md"
+    },
+    {
+      "section": "root",
+      "title": "JavaScript to TypeScript Migration",
+      "url": "https://docs.devin.ai/use-cases/examples/javascript-to-typescript.md"
+    },
+    {
+      "section": "root",
+      "title": "NoSQL to SQL Migration",
+      "url": "https://docs.devin.ai/use-cases/examples/nosql-to-sql.md"
+    },
+    {
+      "section": "root",
+      "title": "Testing & Refactoring",
+      "url": "https://docs.devin.ai/use-cases/testing-refactoring.md"
+    },
+    {
+      "section": "root",
+      "title": "Data & Analysis",
+      "url": "https://docs.devin.ai/use-cases/data-analysis.md"
+    },
+    {
+      "section": "root",
+      "title": "Web Scraping & Automation",
+      "url": "https://docs.devin.ai/use-cases/web-scraping.md"
+    },
+    {
+      "section": "root",
+      "title": "Interactive Applications",
+      "url": "https://docs.devin.ai/use-cases/interactive-applications.md"
+    },
+    {
+      "section": "root",
+      "title": "Migration & Modernization",
+      "url": "https://docs.devin.ai/use-cases/migration-modernization.md"
+    },
+    {
+      "section": "root",
+      "title": "API Integration",
+      "url": "https://docs.devin.ai/use-cases/tutorials/api-integration.md"
+    },
+    {
+      "section": "root",
+      "title": "Code Coverage",
+      "url": "https://docs.devin.ai/use-cases/tutorials/code-coverage.md"
+    },
+    {
+      "section": "root",
+      "title": "Containerization",
+      "url": "https://docs.devin.ai/use-cases/tutorials/containerization.md"
+    },
+    {
+      "section": "root",
+      "title": "Managing Frontend Components",
+      "url": "https://docs.devin.ai/use-cases/tutorials/frontend-components.md"
+    },
+    {
+      "section": "root",
+      "title": "MCP Use Cases",
+      "url": "https://docs.devin.ai/use-cases/tutorials/mcp-use-cases.md"
+    },
+    {
+      "section": "root",
+      "title": "Use Cases",
+      "url": "https://docs.devin.ai/use-cases/gallery/index.md"
+    },
+    {
+      "section": "root",
+      "title": "Introduction",
+      "url": "https://docs.devin.ai/federal/introduction.md"
+    },
+    {
+      "section": "root",
+      "title": "Getting Started",
+      "url": "https://docs.devin.ai/federal/getting-started.md"
+    },
+    {
+      "section": "root",
+      "title": "Groups",
+      "url": "https://docs.devin.ai/federal/groups.md"
+    },
+    {
+      "section": "root",
+      "title": "Model Provisioning",
+      "url": "https://docs.devin.ai/federal/model-provisioning.md"
+    },
+    {
+      "section": "root",
+      "title": "ACU Limits",
+      "url": "https://docs.devin.ai/federal/acu-limits.md"
+    },
+    {
+      "section": "root",
+      "title": "Security",
+      "url": "https://docs.devin.ai/federal/security.md"
+    },
+    {
+      "section": "root",
+      "title": "Compliance and Availability",
+      "url": "https://docs.devin.ai/federal/compliance.md"
+    },
+    {
+      "section": "root",
+      "title": "Billing and Procurement",
+      "url": "https://docs.devin.ai/federal/usage-and-billing.md"
+    },
+    {
+      "section": "root",
+      "title": "Federal FAQs",
+      "url": "https://docs.devin.ai/federal/faqs.md"
+    },
+    {
+      "section": "root",
+      "title": "Federal Changelog",
+      "url": "https://docs.devin.ai/federal/changelog.md"
+    },
+    {
+      "section": "root",
+      "title": "API Overview",
+      "url": "https://docs.devin.ai/federal/api/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "ACU Consumption",
+      "url": "https://docs.devin.ai/federal/api/acu-consumption.md"
+    },
+    {
+      "section": "root",
+      "title": "Group Management",
+      "url": "https://docs.devin.ai/federal/api/group-management.md"
+    },
+    {
+      "section": "root",
+      "title": "User ACU Caps",
+      "url": "https://docs.devin.ai/federal/api/acu-caps.md"
+    },
+    {
+      "section": "root",
+      "title": "Python SDK",
+      "url": "https://docs.devin.ai/federal/api/python-sdk.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin Desktop and CLI",
+      "url": "https://docs.devin.ai/federal/air-gapped/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Install Air-Gapped Devin Desktop",
+      "url": "https://docs.devin.ai/federal/air-gapped/install.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin License File",
+      "url": "https://docs.devin.ai/federal/air-gapped/license.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin Models File",
+      "url": "https://docs.devin.ai/federal/air-gapped/models-file.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin SSO with Your IdP",
+      "url": "https://docs.devin.ai/federal/air-gapped/sso.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin Network and Certificates",
+      "url": "https://docs.devin.ai/federal/air-gapped/network-and-certificates.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin On-Disk Formats",
+      "url": "https://docs.devin.ai/federal/air-gapped/on-disk-formats.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin Error Code Reference",
+      "url": "https://docs.devin.ai/federal/air-gapped/error-codes.md"
+    },
+    {
+      "section": "root",
+      "title": "Troubleshoot Air-Gapped Devin: doctor Runbook",
+      "url": "https://docs.devin.ai/federal/air-gapped/troubleshooting.md"
+    },
+    {
+      "section": "root",
+      "title": "Update Air-Gapped Devin Desktop and CLI",
+      "url": "https://docs.devin.ai/federal/air-gapped/updates.md"
+    },
+    {
+      "section": "root",
+      "title": "English / Cloud (111 pages)",
+      "url": "https://docs.devin.ai/_llms/en/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "English / Desktop (99 pages)",
+      "url": "https://docs.devin.ai/_llms/en/desktop.txt"
+    },
+    {
+      "section": "root",
+      "title": "English / API (350 pages)",
+      "url": "https://docs.devin.ai/_llms/en/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "Spanish (640 pages)",
+      "url": "https://docs.devin.ai/_llms/es.txt"
+    },
+    {
+      "section": "root",
+      "title": "Spanish / Cloud (109 pages)",
+      "url": "https://docs.devin.ai/_llms/es/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "Spanish / Escritorio (97 pages)",
+      "url": "https://docs.devin.ai/_llms/es/escritorio.txt"
+    },
+    {
+      "section": "root",
+      "title": "Spanish / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/es/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "Japanese (640 pages)",
+      "url": "https://docs.devin.ai/_llms/ja.txt"
+    },
+    {
+      "section": "root",
+      "title": "Japanese / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/ja/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "Chinese (640 pages)",
+      "url": "https://docs.devin.ai/_llms/zh.txt"
+    },
+    {
+      "section": "root",
+      "title": "Chinese / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/zh/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "French (640 pages)",
+      "url": "https://docs.devin.ai/_llms/fr.txt"
+    },
+    {
+      "section": "root",
+      "title": "French / Cloud (109 pages)",
+      "url": "https://docs.devin.ai/_llms/fr/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "French / Desktop (97 pages)",
+      "url": "https://docs.devin.ai/_llms/fr/desktop.txt"
+    },
+    {
+      "section": "root",
+      "title": "French / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/fr/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "German (640 pages)",
+      "url": "https://docs.devin.ai/_llms/de.txt"
+    },
+    {
+      "section": "root",
+      "title": "German / Cloud (109 pages)",
+      "url": "https://docs.devin.ai/_llms/de/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "German / Desktop (97 pages)",
+      "url": "https://docs.devin.ai/_llms/de/desktop.txt"
+    },
+    {
+      "section": "root",
+      "title": "German / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/de/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "Brazilian Portuguese (640 pages)",
+      "url": "https://docs.devin.ai/_llms/pt-br.txt"
+    },
+    {
+      "section": "root",
+      "title": "Brazilian Portuguese / Cloud (109 pages)",
+      "url": "https://docs.devin.ai/_llms/pt-br/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "Brazilian Portuguese / Desktop (97 pages)",
+      "url": "https://docs.devin.ai/_llms/pt-br/desktop.txt"
+    },
+    {
+      "section": "root",
+      "title": "Brazilian Portuguese / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/pt-br/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "Italian (640 pages)",
+      "url": "https://docs.devin.ai/_llms/it.txt"
+    },
+    {
+      "section": "root",
+      "title": "Italian / Cloud (109 pages)",
+      "url": "https://docs.devin.ai/_llms/it/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "Italian / Desktop (97 pages)",
+      "url": "https://docs.devin.ai/_llms/it/desktop.txt"
+    },
+    {
+      "section": "root",
+      "title": "Italian / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/it/api.txt"
     }
   ],
   "devin_pages": [
@@ -4975,6 +5700,146 @@
     {
       "url": "https://cognition.com/team-spotlights/willy-xiao",
       "lastmod": "2026-10-22T18:23:40.032Z"
+    }
+  ],
+  "learndevin_pages": [
+    {
+      "url": "https://learndevin.com/"
+    },
+    {
+      "url": "https://learndevin.com/changelog"
+    },
+    {
+      "url": "https://learndevin.com/certifications/basics"
+    },
+    {
+      "url": "https://learndevin.com/certifications/certified"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-what-is-devin"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-where-devin-fits"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-from-driving-to-delegating"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-two-mental-models"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-when-cloud-wins"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-agents-as-workforce"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-what-changes-for-your-team"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101/lesson/r-welcome"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101/lesson/r-deepwiki"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101/lesson/r-ask"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101/lesson/r-first-session"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101/lesson/r-devin-review"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101/lesson/s-devin-loop"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/v-context-management"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/r-rules"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/r-skills-rules"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/r-playbooks"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/r-plugins"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/r-when-to-use-which"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/s-context-management"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/r-how-to-prompt"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103/lesson/r-what-an-acu-buys"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103/lesson/r-one-task-one-session"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103/lesson/r-where-your-usage-lives"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103/lesson/r-choosing-a-mode"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103/lesson/r-reading-session-insights"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103/lesson/s-session-post-mortem"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-admin-mental-model"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-users-roles-sso"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-connections-integrations"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/s-admin-setup"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-environments-at-scale"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-secrets-security"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-acu-cost-governance"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-context-at-scale"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-analytics-roi-rollout"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/s-admin-governance"
     }
   ]
 }

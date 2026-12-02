@@ -3,22 +3,15 @@
     "file": "README.md",
     "official_urls_not_in_inventory": [
       "https://devin.ai/bots/templates",
-      "https://docs.devin.ai/cli/changelog/stable",
-      "https://docs.devin.ai/cli/index.md",
       "https://docs.devin.ai/ja/work-with-devin/bots",
       "https://docs.devin.ai/sdk",
       "https://docs.devin.ai/tutorial-library",
-      "https://docs.devin.ai/use-cases/best-practices.md",
-      "https://docs.devin.ai/use-cases/gallery/index.md",
-      "https://docs.devin.ai/zh/work-with-devin/bots",
-      "https://learndevin.com"
+      "https://docs.devin.ai/zh/work-with-devin/bots"
     ]
   },
   {
     "file": "docs/index.html",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/cli/index.md"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "docs/economics.md",
@@ -88,18 +81,11 @@
   },
   {
     "file": "guides/devin-cli.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/cli/essential-commands.md",
-      "https://docs.devin.ai/cli/extensibility/index.md",
-      "https://docs.devin.ai/cli/index.md",
-      "https://docs.devin.ai/cli/introducing-devin-cli.md"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/devin-desktop.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/cli/changelog/stable"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/dynamic-workflows.md",
@@ -107,9 +93,7 @@
   },
   {
     "file": "guides/enterprise-playbook.md",
-    "official_urls_not_in_inventory": [
-      "https://learndevin.com/course/devin-for-admins"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/living-evals.md",
@@ -117,24 +101,11 @@
   },
   {
     "file": "guides/migrations-at-scale.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/use-cases/best-practices.md",
-      "https://docs.devin.ai/use-cases/examples/cobol-modernization.md",
-      "https://docs.devin.ai/use-cases/examples/java-upgrades.md",
-      "https://docs.devin.ai/use-cases/examples/javascript-to-typescript.md",
-      "https://docs.devin.ai/use-cases/examples/nosql-to-sql.md",
-      "https://docs.devin.ai/use-cases/examples/sas-to-pyspark.md",
-      "https://docs.devin.ai/use-cases/gallery/index.md",
-      "https://docs.devin.ai/use-cases/migration-modernization.md"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/official-cookbook.md",
-    "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/use-cases/best-practices.md",
-      "https://docs.devin.ai/use-cases/gallery/index.md",
-      "https://docs.devin.ai/use-cases/index.md"
-    ]
+    "official_urls_not_in_inventory": []
   },
   {
     "file": "guides/playbooks-and-knowledge.md",
@@ -151,14 +122,11 @@
   {
     "file": "guides/talking-to-devin.md",
     "official_urls_not_in_inventory": [
-      "https://docs.devin.ai/tutorial-library",
-      "https://learndevin.com"
+      "https://docs.devin.ai/tutorial-library"
     ]
   },
   {
     "file": "guides/the-session-loop.md",
-    "official_urls_not_in_inventory": [
-      "https://learndevin.com"
-    ]
+    "official_urls_not_in_inventory": []
   }
 ]
