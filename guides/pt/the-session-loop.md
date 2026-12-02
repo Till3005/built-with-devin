@@ -75,6 +75,20 @@ Session Insights não é só um painel de autópsia; as boas práticas oficiais 
 Os relatos da comunidade apontam as mesmas restrições no lado das frotas. A frota solo de Ryan Carson escalou com playbooks nomeados e uma lista P0 em papel porque o gargalo era a *atenção humana*, não a vazão dos agentes. O operador do 100 Days aprendeu o lado do custo: a configuração inicial dos Bots queimou um terço da cota semanal em dois dias. A regra combinada: antes de escalar agentes, decida onde decisões se acumulam, onde custo é revisto e qual aprendizado repetido vira Skill.
 
 
+## Exercício prático do loop — uma tarefa, quatro artefatos
+
+Execute este exercício antes de delegar trabalho maior. Escolha uma tarefa real, mas delimitada, que deveria caber numa sessão XS/S.
+
+| Artefato | Ação exata | Critério de aceite |
+| --- | --- | --- |
+| Entender | Pergunte ao DeepWiki/Ask Devin onde o comportamento vive e qual padrão existente seguir | Cole um arquivo/caminho citado no brief |
+| Delegar | Inicie uma sessão com o brief de oito portões do Guia 18 | A sessão termina sem esclarecimento evitável |
+| Revisar | Rode CI + Devin Review no PR resultante | Todo finding é corrigido, rejeitado com motivo ou escalado antes do merge |
+| Aprender | Abra Session Insights e registre tamanho, ACUs, mensagens do usuário e uma melhoria recomendada | Salve uma melhoria reutilizável como Skill, correção de knowledge, correção de blueprint ou edição do próximo brief |
+
+O exercício só passa quando os quatro artefatos existem. Se o tamanho for L/XL, divida a próxima tentativa antes de ajustar o prompt. Se houver muitas mensagens do usuário e poucos ACUs, suspeite de contexto faltante ou feedback humano lento. Se houver muitos ACUs e poucas mensagens, inspecione retries, becos e machine setup. Se a mesma falha aparecer duas vezes, corrija ambiente ou knowledge em vez de rodar o mesmo brief de novo.
+
+
 ## Checklist de verificação
 
 - [ ] Você responde "onde mora X e quem o chama" pelo DeepWiki/Ask Devin *sem* abrir sessão.

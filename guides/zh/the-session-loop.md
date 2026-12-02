@@ -75,6 +75,20 @@ Session Insights 不只是事后分析器；官方最佳实践的重点是让它
 社区实战报告从 fleet 侧给出了同一组约束。Ryan Carson 的一人 fleet 靠命名 playbook 和纸质 P0 列表扩展，因为瓶颈是*人的注意力*，不是 agent 吞吐量。100 Days 运营者则学到了成本侧教训：Bot 初始搭建两天就烧掉每周配额三分之一。合并成一条规则：放大 agent 规模前，先决定决策在哪里汇总、成本在哪里复盘、哪条重复经验应该升级成 Skill。
 
 
+## 实操演练——一个任务，四个产物
+
+在委托更大的工作前先跑这个演练。选一个真实但边界清晰、应该能放进 XS/S session 的任务。
+
+| 产物 | 具体动作 | 验收标准 |
+| --- | --- | --- |
+| 理解 | 用 DeepWiki/Ask Devin 问清行为在哪里、应该沿用哪个已有模式 | brief 里贴入一个带来源的文件/路径 |
+| 委托 | 用 Guide 18 的八道质量门启动一个 session | session 完成，没有发生本可避免的澄清 |
+| 审查 | 对产出的 PR 跑 CI + Devin Review | 合并前每个 finding 都被修复、带理由驳回或升级给人判断 |
+| 复盘 | 打开 Session Insights，记录 size、ACU、用户消息数和一条改进建议 | 把一条可复用改进落成 Skill、knowledge 修正、blueprint 修正或下一版 brief 修改 |
+
+只有四个产物都存在，演练才算通过。如果 size 是 L/XL，下次先拆任务再调 prompt。如果用户消息很多但 ACU 低，优先怀疑上下文缺失或人类反馈慢。如果 ACU 高但消息少，检查重试、死路和 machine setup。同一个失败出现第二次时，修环境或 knowledge 层，不要原样重跑同一个 brief。
+
+
 ## 验收清单
 
 - [ ] 不开会话，你就能从 DeepWiki/Ask Devin 答出"X 在哪、谁调它"。

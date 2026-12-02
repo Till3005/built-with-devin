@@ -75,6 +75,20 @@ Session Insights は事後分析ビューアだけではありません。公式
 コミュニティの実戦レポートも、fleet 側では同じ制約を示しています。Ryan Carson の一人 fleet が機能したのは、命名された playbook と紙の P0 リストがあったからで、ボトルネックは agent の throughput ではなく*人間の注意力*でした。100 Days の運用者はコスト側を学びました。Bot の初期構築だけで 2 日間に週次クォータの 3 分の 1 を消費したのです。統合すると、agent を増やす前に「判断をどこに集約するか」「コストをどこで振り返るか」「どの繰り返し知見を Skill に昇格するか」を決める、というルールになります。
 
 
+## ハンズオンループ演習——1 つのタスク、4 つの artifact
+
+大きな仕事を委任する前に、この演習を実行します。実際の、しかし境界が明確で XS/S session に収まるはずのタスクを選んでください。
+
+| Artifact | 実行すること | 合格条件 |
+| --- | --- | --- |
+| 理解 | DeepWiki/Ask Devin に、挙動がどこにあり、どの既存パターンに従うべきかを聞く | 引用付きの file/path を brief に貼る |
+| 委任 | Guide 18 の 8 ゲート brief で session を 1 つ開始する |  avoidable な確認なしに session が完了する |
+| レビュー | 生成された PR で CI + Devin Review を実行する | merge 前にすべての finding を修正、理由付きで却下、または人間へ escalation する |
+| 学習 | Session Insights を開き、size、ACU、user messages、改善提案 1 件を記録する | 再利用できる改善 1 件を Skill、knowledge 修正、blueprint 修正、または次の brief 編集として保存する |
+
+4 つの artifact がすべて存在して初めて合格です。size が L/XL なら、prompt を調整する前に次回は分割してください。user messages が多く ACU が低いなら、context 不足または人間の feedback が遅い可能性を疑います。ACU が高く messages が少ないなら、retry、dead end、machine setup を確認します。同じ失敗が 2 回出たら、同じ brief を再実行せず environment か knowledge layer を直してください。
+
+
 ## 確認リスト
 
 - [ ] セッションを立てずに、DeepWiki/Ask Devin で「X はどこにあり、何が呼ぶか」を答えられる。

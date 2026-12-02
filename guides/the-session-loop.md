@@ -75,6 +75,20 @@ Session Insights is not just a post-mortem viewer; the official best practices m
 Community reports point at the same operating constraints from the fleet side. Ryan Carson's solo fleet scaled through named playbooks plus a paper P0 list because *human attention*, not agent throughput, was the bottleneck. The 100 Days operator learned the cost side: Bot setup burned a third of the weekly quota in two days. The combined rule: before scaling agents, decide where decisions accumulate, where cost is reviewed, and which repeated lesson becomes a Skill.
 
 
+## Hands-on loop drill — one task, four artifacts
+
+Run this drill before delegating larger work. Pick a real but bounded task that should fit an XS/S session.
+
+| Artifact | Exact action | Acceptance check |
+| --- | --- | --- |
+| Understand | Ask DeepWiki/Ask Devin where the behavior lives and which existing pattern to follow | Paste one cited file/path into the brief |
+| Delegate | Start one session with the eight-gate brief from Guide 18 | The session completes without an avoidable clarification |
+| Review | Run CI plus Devin Review on the resulting PR | Every finding is fixed, dismissed with a reason, or escalated before merge |
+| Learn | Open Session Insights and record size, ACUs, user messages, and one recommended improvement | Save one reusable improvement as a Skill, knowledge fix, blueprint fix, or next-brief edit |
+
+The drill passes only when all four artifacts exist. If size is L/XL, split the next attempt before tuning the prompt. If user messages are high but ACUs are low, treat it as missing context or slow human feedback. If ACUs are high with few messages, inspect retries, dead ends, and machine setup. If the same failure appears twice, fix the environment or knowledge layer instead of re-running the same brief.
+
+
 ## Verify it
 
 - [ ] You can answer "where does X live and what calls it" from DeepWiki/Ask Devin *without* starting a session.
