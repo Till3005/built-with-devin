@@ -164,7 +164,7 @@ Jenny **每天 4 次**跑这个、**用 emoji** 回答。纪律：你从不直�
 - [Introducing Devin Bots](https://devin.ai/blog/introducing-devin-bots) — SuperJennyStack 数字、grant 交接变体
 - [Jenny Xu 第一手帖子](https://www.linkedin.com/posts/xujennyc_i-used-to-have-50-prs-a-week-now-i-have-activity-7528501881103601665-TXX5)——自报收入 ×6 与运营细节
 - [BotSpeak post](https://x.com/xujennyc/status/2123111543105868166)——Bot 间协议及注意力效果数据
-- [Bot marketplace](https://devin.ai/bots/templates) — SuperJennyStack 社区模板 + 18 个官方模板
+- [Bot marketplace](https://devin.ai/bots/templates) — SuperJennyStack 社区模板 + 22 个官方模板
 - [Bots docs](https://docs.devin.ai/work-with-devin/bots) — grants、memory、[access & security](https://docs.devin.ai/work-with-devin/bots/access-and-security)
 - [Org Charts 发布](https://devincentral.com/news/editorial-cognition-launches-org-charts-canvas-for-unified-devin-bot-m) — 舰队画布（11/25）：目标、进度、待办事项一屏收拢
 - 相关：[第 5 篇 — 参考基准锚定的 swarm](bots-204-reference-grounded-swarm.md)（*构建*而非*运营*的 swarm）

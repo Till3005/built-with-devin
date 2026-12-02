@@ -56,7 +56,7 @@ Six deployment shapes, distilled from the companies that published results. Most
 
 | | |
 | --- | --- |
-| Deployment | Hamming: Devin writes 25% of code volume. Litera: regression cycles cut 90%. Eight Sleep: 8× more shipped. Zeb: NetSuite→Databricks delivery **4 weeks → 2.5 weeks**; separate unnamed Fortune 500 energy migration: **142 objects in 8 days** |
+| Deployment | Hamming: Devin writes 25% of code volume. Litera: regression cycles 93% faster. Eight Sleep: 8× more shipped. Zeb: NetSuite→Databricks delivery **4 weeks → 2.5 weeks**; separate unnamed Fortune 500 energy migration: **142 objects in 8 days** |
 | Mechanism | Devin owns a stage of the pipeline — regression testing, QA — not the whole product |
 
 **How to copy:** find the pipeline stage with the worst human cost (regression cycles, QA); assign it to a Bot or automation; measure the stage's cycle time before/after.

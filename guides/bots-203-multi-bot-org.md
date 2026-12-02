@@ -162,7 +162,7 @@ Six days after switching: decisions made by Bots without her **12×'d**, repeate
 - [Introducing Devin Bots](https://devin.ai/blog/introducing-devin-bots) — SuperJennyStack numbers, grant-handoff variant
 - [Jenny Xu primary post](https://www.linkedin.com/posts/xujennyc_i-used-to-have-50-prs-a-week-now-i-have-activity-7528501881103601665-TXX5) — self-reported 6× revenue and operating details
 - [BotSpeak post](https://x.com/xujennyc/status/2123111543105868166) — inter-bot protocol and measured attention effects
-- [Bot marketplace](https://devin.ai/bots/templates) — SuperJennyStack community template + 18 official templates
+- [Bot marketplace](https://devin.ai/bots/templates) — SuperJennyStack community template + 22 official templates
 - [Bots docs](https://docs.devin.ai/work-with-devin/bots) — grants, memory, [access & security](https://docs.devin.ai/work-with-devin/bots/access-and-security)
 - [Org Charts launch](https://devincentral.com/news/editorial-cognition-launches-org-charts-canvas-for-unified-devin-bot-m) — the fleet canvas (Nov 25): outcomes, progress, and needs-you items in one view
 - Related: [Guide 5 — Reference-grounded swarm](bots-204-reference-grounded-swarm.md) for swarms that *write* rather than *operate*

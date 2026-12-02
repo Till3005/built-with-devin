@@ -47,7 +47,7 @@ Pattern across the numbers that hold up:
 
 - Wins concentrate where work is **voluminous and checkable** — migrations, connector maintenance, hygiene loops, test coverage — not where work is ambiguous.
 - The reported multipliers come from orgs that built the surrounding machinery (playbooks, review gates, reference benchmarks). No published case reports high ROI from ad-hoc usage.
-- Time-to-first-value is consistently short: AHEAD measured full productivity in 2 business days; Courtney shipped to production in ~21 hours.
+- Time-to-first-value is consistently short: [AHEAD](https://devin.ai/customers/ahead) measured full productivity in 2 business days; [Courtyard](https://courtyard.io/blog/post/from-a-slack-link-to-production-in-under-48-hours-cloning-shopifys-quick-with-devin) shipped to production in ~21 hours.
 
 ## Sources
 

@@ -56,7 +56,7 @@ Seis formas de implantação, destiladas das empresas que publicaram resultados.
 
 | | |
 | --- | --- |
-| Implantação | Hamming: Devin escreve 25% do volume de código. Litera: ciclos de regressão cortados em 90%. Eight Sleep: 8× mais entregue. Zeb: entrega NetSuite→Databricks em **4 semanas → 2,5 semanas**; migração separada de uma empresa de energia Fortune 500 não nomeada: **142 objetos em 8 dias** |
+| Implantação | Hamming: Devin escreve 25% do volume de código. Litera: ciclos de regressão 93% mais rápidos. Eight Sleep: 8× mais entregue. Zeb: entrega NetSuite→Databricks em **4 semanas → 2,5 semanas**; migração separada de uma empresa de energia Fortune 500 não nomeada: **142 objetos em 8 dias** |
 | Mecanismo | O Devin é dono de um estágio do pipeline — testes de regressão, QA — não do produto inteiro |
 
 **Como copiar:** ache o estágio do pipeline com o pior custo humano (ciclos de regressão, QA); atribua a um Bot ou automação; meça o tempo de ciclo do estágio antes/depois.

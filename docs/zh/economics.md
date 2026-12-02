@@ -48,7 +48,7 @@ Cognition 自己的 [18 个月表现复盘](https://cognition.com/blog/devin-ann
 
 - 收益集中在工作**量大且可检查**的地方——迁移、连接器维护、卫生循环、测试覆盖——而不是含糊的工作。
 - 报告的倍数都来自搭好了周边机制的组织（playbook、评审门、参照基准）。没有任何公开案例报告过临时使用带来高 ROI。
-- 首值时间普遍很短：AHEAD 测得 2 个工作日达全产能；Courtney 约 21 小时上生产。
+- 首值时间普遍很短：[AHEAD](https://devin.ai/customers/ahead) 测得 2 个工作日达全产能；[Courtyard](https://courtyard.io/blog/post/from-a-slack-link-to-production-in-under-48-hours-cloning-shopifys-quick-with-devin) 约 21 小时上生产。
 
 ## 来源
 
