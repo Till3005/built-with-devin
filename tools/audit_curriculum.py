@@ -9,6 +9,7 @@ not exist. Coverage gaps are reported but do not fail the build.
 import json
 import re
 import sys
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -158,7 +159,12 @@ def audit_source_dates():
     for rel in sorted(recorded - actual):
         errors.append(f"source-date registry has stale entry {rel}")
     for rel in sorted(actual & recorded):
-        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(dates.get(rel, ""))):
+        value = str(dates.get(rel, ""))
+        try:
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+                raise ValueError("not YYYY-MM-DD")
+            datetime.strptime(value, "%Y-%m-%d")
+        except ValueError:
             errors.append(f"source-date registry {rel}: invalid date {dates.get(rel)!r}")
     return errors
 
