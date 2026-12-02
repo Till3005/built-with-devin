@@ -1,6 +1,5 @@
-/* Hero media — one static black Devin mark.
-   Extruded from the official symbol, IBL + clearcoat, soft shadow.
-   No motion at all — a still life that sits in the page. */
+/* Hero media — extruded Devin mark with restrained pointer/idle motion.
+   Official-style product proof stays DOM-based; the 3D layer stays quiet and honors reduced motion. */
 (async function () {
   const panel = document.querySelector(".hero-media .media-panel");
   if (!panel) return;
@@ -58,9 +57,21 @@
   mark.add(inner);
   mark.scale.setScalar(22 / Math.max(size.x, size.y));
   inner.scale.y *= -1; inner.position.y *= -1;
-  mark.rotation.set(-0.07, 0.30, 0);   // fixed slight tilt
+  const baseRotation = { x: -0.07, y: 0.30 };
+  mark.rotation.set(baseRotation.x, baseRotation.y, 0);
   mark.position.y = 0;
   scene.add(mark);
+
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let pointerX = 0, pointerY = 0;
+  if (!reduced) {
+    panel.addEventListener("pointermove", event => {
+      const r = panel.getBoundingClientRect();
+      pointerX = ((event.clientX - r.left) / Math.max(1, r.width) - 0.5) * 0.16;
+      pointerY = ((event.clientY - r.top) / Math.max(1, r.height) - 0.5) * 0.10;
+    });
+    panel.addEventListener("pointerleave", () => { pointerX = 0; pointerY = 0; });
+  }
 
   function themeMats() {
     const dark = document.documentElement.dataset.theme === "dark" ||
@@ -81,4 +92,18 @@
   addEventListener("resize", resize);
   new MutationObserver(() => renderer.render(scene, camera))
     .observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
+  if (!reduced) {
+    const started = performance.now();
+    function animate(now) {
+      const idle = (now - started) / 1000;
+      const targetY = baseRotation.y + pointerX + Math.sin(idle * 0.55) * 0.055;
+      const targetX = baseRotation.x + pointerY + Math.cos(idle * 0.42) * 0.018;
+      mark.rotation.y += (targetY - mark.rotation.y) * 0.055;
+      mark.rotation.x += (targetX - mark.rotation.x) * 0.055;
+      renderer.render(scene, camera);
+      requestAnimationFrame(animate);
+    }
+    requestAnimationFrame(animate);
+  }
 })().catch(err => console.warn("3D hero unavailable:", err));

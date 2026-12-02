@@ -1,0 +1,132 @@
+[
+  {
+    "file": "README.md",
+    "official_urls_not_in_inventory": [
+      "https://devin.ai/bots/templates",
+      "https://docs.devin.ai/ja/work-with-devin/bots",
+      "https://docs.devin.ai/sdk",
+      "https://docs.devin.ai/tutorial-library",
+      "https://docs.devin.ai/zh/work-with-devin/bots"
+    ]
+  },
+  {
+    "file": "docs/index.html",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "docs/economics.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "docs/devin-bots-anatomy.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "docs/reproducing-devin-bots.md",
+    "official_urls_not_in_inventory": [
+      "https://devin.ai/bots/templates"
+    ]
+  },
+  {
+    "file": "guides/api-automation.md",
+    "official_urls_not_in_inventory": [
+      "https://docs.devin.ai/sdk"
+    ]
+  },
+  {
+    "file": "guides/automations-101-event-driven.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/bot-outcome-prompts.md",
+    "official_urls_not_in_inventory": [
+      "https://devin.ai/bots/templates"
+    ]
+  },
+  {
+    "file": "guides/bots-101-first-bot.md",
+    "official_urls_not_in_inventory": [
+      "https://devin.ai/bots/templates"
+    ]
+  },
+  {
+    "file": "guides/bots-201-product-owner.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/bots-202-scheduled-sentinel.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/bots-203-multi-bot-org.md",
+    "official_urls_not_in_inventory": [
+      "https://devin.ai/bots/templates"
+    ]
+  },
+  {
+    "file": "guides/bots-204-reference-grounded-swarm.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/community-field-reports.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/design-with-devin.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/devin-apps.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/devin-cli.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/devin-desktop.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/dynamic-workflows.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/enterprise-playbook.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/living-evals.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/migrations-at-scale.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/official-cookbook.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/playbooks-and-knowledge.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/security-profiles-cloud-oidc.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/skills-and-plugins.md",
+    "official_urls_not_in_inventory": []
+  },
+  {
+    "file": "guides/talking-to-devin.md",
+    "official_urls_not_in_inventory": [
+      "https://docs.devin.ai/tutorial-library"
+    ]
+  },
+  {
+    "file": "guides/the-session-loop.md",
+    "official_urls_not_in_inventory": []
+  }
+]

@@ -1,0 +1,5845 @@
+{
+  "docs_pages": [
+    {
+      "section": "cloud",
+      "title": "Introducing Devin",
+      "url": "https://docs.devin.ai/get-started/devin-intro.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Your First Session",
+      "url": "https://docs.devin.ai/get-started/first-run.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Tutorial Library",
+      "url": "https://docs.devin.ai/tutorial-library/index.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin repo setup tutorial",
+      "url": "https://docs.devin.ai/tutorial-library/repo-setup.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Fix a bug with Devin in Slack",
+      "url": "https://docs.devin.ai/tutorial-library/slack-bug-fix.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Build an iOS app with Devin",
+      "url": "https://docs.devin.ai/tutorial-library/ios-app.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Post-Train Custom Models With Devin and Modal",
+      "url": "https://docs.devin.ai/tutorial-library/post-training-modal.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Automations tutorial",
+      "url": "https://docs.devin.ai/tutorial-library/automations.md"
+    },
+    {
+      "section": "cloud",
+      "title": "When to Use Devin",
+      "url": "https://docs.devin.ai/essential-guidelines/when-to-use-devin.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Instructing Devin Effectively",
+      "url": "https://docs.devin.ai/essential-guidelines/instructing-devin-effectively.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Good vs. Bad Instructions",
+      "url": "https://docs.devin.ai/essential-guidelines/good-vs-bad-instructions.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Prompt Templates Cheat Sheet",
+      "url": "https://docs.devin.ai/essential-guidelines/prompt-templates-cheat-sheet.md"
+    },
+    {
+      "section": "cloud",
+      "title": "How does Devin fit into my existing SDLC?",
+      "url": "https://docs.devin.ai/essential-guidelines/sdlc-integration.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Index a Repository",
+      "url": "https://docs.devin.ai/onboard-devin/index-repo.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin VPN configuration",
+      "url": "https://docs.devin.ai/onboard-devin/vpn.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Knowledge Onboarding",
+      "url": "https://docs.devin.ai/onboard-devin/knowledge-onboarding.md"
+    },
+    {
+      "section": "cloud",
+      "title": "AGENTS.md files for Devin",
+      "url": "https://docs.devin.ai/onboard-devin/agents-md.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Migrate to Devin from another coding agent",
+      "url": "https://docs.devin.ai/onboard-devin/migrate-from-other-agents.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin environment setup",
+      "url": "https://docs.devin.ai/onboard-devin/environment.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin environment blueprints",
+      "url": "https://docs.devin.ai/onboard-devin/environment/blueprints.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Blueprint reference",
+      "url": "https://docs.devin.ai/onboard-devin/environment/blueprint-reference.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Android emulator support",
+      "url": "https://docs.devin.ai/onboard-devin/environment/android-emulation.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin macOS support",
+      "url": "https://docs.devin.ai/onboard-devin/environment/macos-support.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Upload iOS builds to TestFlight with Devin",
+      "url": "https://docs.devin.ai/onboard-devin/environment/testflight.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Windows support",
+      "url": "https://docs.devin.ai/onboard-devin/environment/windows-support.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin GPU support",
+      "url": "https://docs.devin.ai/onboard-devin/environment/gpu-support.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Outposts: self-hosted infrastructure",
+      "url": "https://docs.devin.ai/cloud/outposts/overview.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Outposts quickstart",
+      "url": "https://docs.devin.ai/cloud/outposts/quickstart.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Outposts orchestration guide",
+      "url": "https://docs.devin.ai/cloud/outposts/orchestration.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Outposts API and CLI reference",
+      "url": "https://docs.devin.ai/cloud/outposts/reference.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Outposts partner integrations",
+      "url": "https://docs.devin.ai/cloud/outposts/partners.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Review",
+      "url": "https://docs.devin.ai/work-with-devin/devin-review.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Stacked PRs",
+      "url": "https://docs.devin.ai/work-with-devin/stacked-prs.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Session Tools",
+      "url": "https://docs.devin.ai/work-with-devin/devin-session-tools.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin browser previews",
+      "url": "https://docs.devin.ai/work-with-devin/browser-previews.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Visual editing in Devin previews",
+      "url": "https://docs.devin.ai/work-with-devin/visual-editing.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin voice mode",
+      "url": "https://docs.devin.ai/work-with-devin/voice-mode.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Computer Use",
+      "url": "https://docs.devin.ai/work-with-devin/computer-use.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin browser authentication",
+      "url": "https://docs.devin.ai/work-with-devin/browser-auth.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Testing & Video Recordings",
+      "url": "https://docs.devin.ai/work-with-devin/testing-and-recordings.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Slash Commands",
+      "url": "https://docs.devin.ai/work-with-devin/slash-commands.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Ask Devin",
+      "url": "https://docs.devin.ai/work-with-devin/ask-devin.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Data Analyst Agent",
+      "url": "https://docs.devin.ai/work-with-devin/data-analyst.md"
+    },
+    {
+      "section": "cloud",
+      "title": "DeepWiki repository wikis",
+      "url": "https://docs.devin.ai/work-with-devin/deepwiki.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Code Scans",
+      "url": "https://docs.devin.ai/work-with-devin/code-scans.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Hand off to Devin Cloud from Any Agent",
+      "url": "https://docs.devin.ai/work-with-devin/devin-handoff.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Local Hands for Devin Cloud Sessions",
+      "url": "https://docs.devin.ai/work-with-devin/local-hands.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin MCP servers and marketplace",
+      "url": "https://docs.devin.ai/work-with-devin/mcp.md"
+    },
+    {
+      "section": "cloud",
+      "title": "DeepWiki MCP",
+      "url": "https://docs.devin.ai/work-with-devin/deepwiki-mcp.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin MCP",
+      "url": "https://docs.devin.ai/work-with-devin/devin-mcp.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin CLI",
+      "url": "https://docs.devin.ai/work-with-devin/devin-cli.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Advanced Capabilities",
+      "url": "https://docs.devin.ai/work-with-devin/advanced-capabilities.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Dynamic Workflows",
+      "url": "https://docs.devin.ai/work-with-devin/dynamic-workflows.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Bots",
+      "url": "https://docs.devin.ai/work-with-devin/bots.md"
+    },
+    {
+      "section": "cloud",
+      "title": "All Bots views for Devin Bots",
+      "url": "https://docs.devin.ai/work-with-devin/bots/all-bots.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Bot templates",
+      "url": "https://docs.devin.ai/work-with-devin/bots/templates.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Bot access and security",
+      "url": "https://docs.devin.ai/work-with-devin/bots/access-and-security.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Bot connections and secrets",
+      "url": "https://docs.devin.ai/work-with-devin/bots/connections.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Use a Devin Bot in Slack",
+      "url": "https://docs.devin.ai/work-with-devin/bots/slack.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Use a Devin Bot in iMessage",
+      "url": "https://docs.devin.ai/work-with-devin/bots/imessage.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Bot usage limits",
+      "url": "https://docs.devin.ai/work-with-devin/bots/usage-limits.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Security",
+      "url": "https://docs.devin.ai/work-with-devin/security-2-0.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Security Threats",
+      "url": "https://docs.devin.ai/security/threats.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Security Connections",
+      "url": "https://docs.devin.ai/security/connections.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Skills",
+      "url": "https://docs.devin.ai/product-guides/skills.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Memory and Dreaming",
+      "url": "https://docs.devin.ai/product-guides/memory.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin plugins and the Customize page",
+      "url": "https://docs.devin.ai/product-guides/plugins.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Plugin MCP servers in Devin",
+      "url": "https://docs.devin.ai/product-guides/plugin-mcp-setups.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Set up your plugin ecosystem",
+      "url": "https://docs.devin.ai/product-guides/plugin-ecosystem.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Session Insights",
+      "url": "https://docs.devin.ai/product-guides/session-insights.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Secrets & Site Cookies",
+      "url": "https://docs.devin.ai/product-guides/secrets.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Security Profiles",
+      "url": "https://docs.devin.ai/product-guides/security-profiles.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Cloud Authentication with OIDC",
+      "url": "https://docs.devin.ai/product-guides/oidc.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Creating Playbooks",
+      "url": "https://docs.devin.ai/product-guides/creating-playbooks.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Using Playbooks",
+      "url": "https://docs.devin.ai/product-guides/using-playbooks.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Automations",
+      "url": "https://docs.devin.ai/product-guides/automations.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Oncall",
+      "url": "https://docs.devin.ai/product-guides/devin-oncall.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Auto-triage",
+      "url": "https://docs.devin.ai/product-guides/auto-triage.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Scheduled Sessions",
+      "url": "https://docs.devin.ai/product-guides/scheduled-sessions.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Apps",
+      "url": "https://docs.devin.ai/product-guides/devin-apps.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin PR bot comment settings",
+      "url": "https://docs.devin.ai/product-guides/bot-comment-settings.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Invite your Team",
+      "url": "https://docs.devin.ai/product-guides/invite-team.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin integrations overview",
+      "url": "https://docs.devin.ai/integrations/overview.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Slack",
+      "url": "https://docs.devin.ai/integrations/slack.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Microsoft Teams",
+      "url": "https://docs.devin.ai/integrations/microsoft-teams.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin GitHub integration",
+      "url": "https://docs.devin.ai/integrations/gh.md"
+    },
+    {
+      "section": "cloud",
+      "title": "GitLab",
+      "url": "https://docs.devin.ai/integrations/gitlab.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Bitbucket",
+      "url": "https://docs.devin.ai/integrations/bitbucket.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Linear",
+      "url": "https://docs.devin.ai/integrations/linear.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Jira integration",
+      "url": "https://docs.devin.ai/integrations/jira.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Connect Devin to Databricks",
+      "url": "https://docs.devin.ai/integrations/databricks.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Connect Devin to MongoDB",
+      "url": "https://docs.devin.ai/integrations/mongodb.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Incident.io integration",
+      "url": "https://docs.devin.ai/integrations/incident-io.md"
+    },
+    {
+      "section": "cloud",
+      "title": "PagerDuty integration",
+      "url": "https://docs.devin.ai/integrations/pagerduty.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Pylon integration",
+      "url": "https://docs.devin.ai/integrations/pylon.md"
+    },
+    {
+      "section": "cloud",
+      "title": "GitHub Pull Request Templates",
+      "url": "https://docs.devin.ai/integrations/pr-templates.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Self-Hosted SCM & Artifacts",
+      "url": "https://docs.devin.ai/integrations/self-hosted-scm-artifacts.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Security at Cognition",
+      "url": "https://docs.devin.ai/admin/security.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Common Issues",
+      "url": "https://docs.devin.ai/admin/common-issues.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Billing",
+      "url": "https://docs.devin.ai/admin/billing.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Self-serve plans",
+      "url": "https://docs.devin.ai/admin/billing/self-serve.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Enterprise",
+      "url": "https://docs.devin.ai/admin/billing/enterprise.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Usage",
+      "url": "https://docs.devin.ai/admin/billing/usage.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin Usage Policies for Teams and Enterprise",
+      "url": "https://docs.devin.ai/admin/billing/usage-policies.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Use your ChatGPT plan in Devin",
+      "url": "https://docs.devin.ai/admin/billing/chatgpt.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Budgets",
+      "url": "https://docs.devin.ai/admin/billing/budgets.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Devin user limits on the Teams plan",
+      "url": "https://docs.devin.ai/admin/billing/user-limits.md"
+    },
+    {
+      "section": "cloud",
+      "title": "Recent Updates",
+      "url": "https://docs.devin.ai/release-notes/overview.md"
+    },
+    {
+      "section": "cloud",
+      "title": "2026",
+      "url": "https://docs.devin.ai/release-notes/2026.md"
+    },
+    {
+      "section": "cloud",
+      "title": "2025",
+      "url": "https://docs.devin.ai/release-notes/2025.md"
+    },
+    {
+      "section": "cloud",
+      "title": "2024",
+      "url": "https://docs.devin.ai/release-notes/2024.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Cascade (legacy)",
+      "url": "https://docs.devin.ai/desktop/cascade.md"
+    },
+    {
+      "section": "desktop",
+      "title": "AI Models",
+      "url": "https://docs.devin.ai/desktop/models.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Adaptive",
+      "url": "https://docs.devin.ai/desktop/adaptive.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Fusion in Devin Desktop",
+      "url": "https://docs.devin.ai/desktop/fusion.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Quick Review",
+      "url": "https://docs.devin.ai/desktop/quick-review.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Desktop Tab",
+      "url": "https://docs.devin.ai/desktop/tab/overview.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Command",
+      "url": "https://docs.devin.ai/desktop/command/windsurf-overview.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Terminal",
+      "url": "https://docs.devin.ai/desktop/terminal.md"
+    },
+    {
+      "section": "desktop",
+      "title": "AI Commit Messages",
+      "url": "https://docs.devin.ai/desktop/ai-commit-message.md"
+    },
+    {
+      "section": "desktop",
+      "title": "DeepWiki",
+      "url": "https://docs.devin.ai/desktop/deepwiki.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Codemaps",
+      "url": "https://docs.devin.ai/desktop/codemaps.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Advanced Configuration",
+      "url": "https://docs.devin.ai/desktop/advanced.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Introducing Devin Desktop",
+      "url": "https://docs.devin.ai/desktop/introducing-devin-desktop.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Welcome to Devin Desktop",
+      "url": "https://docs.devin.ai/desktop/getting-started.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Install Devin Desktop",
+      "url": "https://docs.devin.ai/desktop/install.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Desktop FAQ",
+      "url": "https://docs.devin.ai/desktop/devin-desktop-faq.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Recommended Extensions",
+      "url": "https://docs.devin.ai/desktop/recommended-extensions.md"
+    },
+    {
+      "section": "desktop",
+      "title": "C#, .NET, and CPP",
+      "url": "https://docs.devin.ai/desktop/csharp-cpp.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Local",
+      "url": "https://docs.devin.ai/desktop/devin-local/overview.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Local Modes",
+      "url": "https://docs.devin.ai/desktop/devin-local/modes.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Local Customizations",
+      "url": "https://docs.devin.ai/desktop/devin-local/customizations.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Local Permissions",
+      "url": "https://docs.devin.ai/desktop/devin-local/permissions.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Local Worktrees",
+      "url": "https://docs.devin.ai/desktop/devin-local/worktrees.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Context Awareness for Devin Desktop",
+      "url": "https://docs.devin.ai/desktop/context-awareness/windsurf-overview.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Fast Context",
+      "url": "https://docs.devin.ai/desktop/context-awareness/fast-context.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Desktop .devinignore",
+      "url": "https://docs.devin.ai/desktop/context-awareness/devin-ignore.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Common Devin Desktop Issues",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/windsurf-common-issues.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Proxy Configuration in Devin Desktop Editor",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/windsurf-proxy-configuration.md"
+    },
+    {
+      "section": "desktop",
+      "title": "TLS / SSL Inspection Issues in Devin Desktop",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/windsurf-ssl-inspection.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Language Server Fails with 'No Space Left on Device' on Linux",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/windsurf-inotify-limits.md"
+    },
+    {
+      "section": "desktop",
+      "title": "WSL Known Issues",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/windsurf-wsl-performance.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Gathering Devin Desktop Logs",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/logs.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Agent Command Center",
+      "url": "https://docs.devin.ai/desktop/agent-command-center.md"
+    },
+    {
+      "section": "desktop",
+      "title": "In-app browser",
+      "url": "https://docs.devin.ai/desktop/browser.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Desktop Previews",
+      "url": "https://docs.devin.ai/desktop/previews.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin in Devin Desktop",
+      "url": "https://docs.devin.ai/desktop/devin.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Agent Client Protocol",
+      "url": "https://docs.devin.ai/desktop/acp.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Building a custom ACP agent",
+      "url": "https://docs.devin.ai/desktop/acp-custom.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Desktop changelog",
+      "url": "https://docs.devin.ai/desktop/changelog.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Changelog (Next)",
+      "url": "https://docs.devin.ai/desktop/changelog-next.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Releases",
+      "url": "https://docs.devin.ai/desktop/releases.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Releases (Next)",
+      "url": "https://docs.devin.ai/desktop/releases-next.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Changelog",
+      "url": "https://docs.devin.ai/windsurf/plugins/changelog.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Changelog (Pre-release)",
+      "url": "https://docs.devin.ai/windsurf/plugins/changelog-next.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Welcome to Windsurf Plugins",
+      "url": "https://docs.devin.ai/windsurf/plugins/getting-started.md"
+    },
+    {
+      "section": "desktop",
+      "title": "IDE Compatibility",
+      "url": "https://docs.devin.ai/windsurf/plugins/compatibility.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Windsurf Plugins Guide for Admins",
+      "url": "https://docs.devin.ai/windsurf/plugins/guide-for-admins.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Autocomplete Overview",
+      "url": "https://docs.devin.ai/desktop/autocomplete/overview.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Autocomplete Tips",
+      "url": "https://docs.devin.ai/desktop/autocomplete/tips.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Chat Overview",
+      "url": "https://docs.devin.ai/desktop/chat/overview.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Chat Models",
+      "url": "https://docs.devin.ai/desktop/chat/models.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Command Overview",
+      "url": "https://docs.devin.ai/desktop/command/plugins-overview.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Refactors, Docstrings, and More",
+      "url": "https://docs.devin.ai/desktop/command/related-features.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Cascade Overview for JetBrains",
+      "url": "https://docs.devin.ai/windsurf/plugins/cascade/cascade-overview.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Cascade Models",
+      "url": "https://docs.devin.ai/windsurf/plugins/cascade/models.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Web and Docs Search in Windsurf Plugins",
+      "url": "https://docs.devin.ai/windsurf/plugins/cascade/web-search.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Memories & Rules",
+      "url": "https://docs.devin.ai/windsurf/plugins/cascade/memories.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Windsurf Cascade MCP configuration",
+      "url": "https://docs.devin.ai/windsurf/plugins/cascade/mcp.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Workflows",
+      "url": "https://docs.devin.ai/windsurf/plugins/cascade/workflows.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Context Awareness Overview",
+      "url": "https://docs.devin.ai/desktop/context-awareness/overview.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Remote Indexing",
+      "url": "https://docs.devin.ai/desktop/context-awareness/remote-indexing.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Prompt Engineering",
+      "url": "https://docs.devin.ai/desktop/best-practices/prompt-engineering.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Common Use Cases",
+      "url": "https://docs.devin.ai/desktop/best-practices/use-cases.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Gathering Plugin Logs",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/plugins-gathering-logs.md"
+    },
+    {
+      "section": "desktop",
+      "title": "General Issues",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/plugins-common-issues.md"
+    },
+    {
+      "section": "desktop",
+      "title": "JetBrains Troubleshooting",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/plugins-enterprise/jetbrains.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Windsurf JetBrains Plugin Proxy Setup",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/plugins-enterprise/jetbrains-proxy.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Visual Studio Code (VSCode) Troubleshooting",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/plugins-enterprise/vscode.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Eclipse Troubleshooting",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/plugins-enterprise/eclipse.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Visual Studio Troubleshooting",
+      "url": "https://docs.devin.ai/desktop/troubleshooting/plugins-enterprise/visualstudio.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Plans and Usage",
+      "url": "https://docs.devin.ai/desktop/accounts/usage.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Quota-Based Usage",
+      "url": "https://docs.devin.ai/desktop/accounts/quota.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Role Based Access & Management",
+      "url": "https://docs.devin.ai/desktop/accounts/rbac-role-management.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Setting up SSO & SCIM",
+      "url": "https://docs.devin.ai/desktop/accounts/sso-scim.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Domain Verification",
+      "url": "https://docs.devin.ai/desktop/accounts/domain-verification.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Desktop admin controls reference",
+      "url": "https://docs.devin.ai/desktop/controls.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Enterprise Policies",
+      "url": "https://docs.devin.ai/desktop/enterprise-policies.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Desktop Teams and Enterprise setup",
+      "url": "https://docs.devin.ai/desktop/accounts/teams-getting-started.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Devin Desktop Guide for Admins",
+      "url": "https://docs.devin.ai/desktop/guide-for-admins.md"
+    },
+    {
+      "section": "desktop",
+      "title": "API Reference",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/api-introduction.md"
+    },
+    {
+      "section": "desktop",
+      "title": "List Devin Desktop Models and Pricing",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/list-models.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Update the Devin Desktop Model Allowlist",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/update-models.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Get Devin CLI Team Permission Rules",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/get-cli-permissions.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Update Devin CLI Team Permission Rules",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/update-cli-permissions.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Analytics API",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/analytics-api-introduction.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Get User Page Analytics",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/user-page-analytics.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Get Cascade Analytics",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/cascade-analytics.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Custom Analytics Query",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/custom-analytics.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Analytics API v2",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/analytics-v2-introduction.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Get Consumption",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/get-consumption.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Get Active Users",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/get-active-users.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Get Agent Output (Lines of Code)",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/get-output.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Get Devin Agent Tool Calls",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/get-tools.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Error Handling",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/errors.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Set Usage Configuration",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/usage-config.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Get Usage Configuration",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/get-usage-config.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Get Team Credit Balance",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/get-team-credit-balance.md"
+    },
+    {
+      "section": "desktop",
+      "title": "FedRAMP Security Admin Guide",
+      "url": "https://docs.devin.ai/desktop/security/security-admin-guide.md"
+    },
+    {
+      "section": "desktop",
+      "title": "Reporting Security Concerns",
+      "url": "https://docs.devin.ai/desktop/security/reporting.md"
+    },
+    {
+      "section": "api",
+      "title": "API Overview",
+      "url": "https://docs.devin.ai/api-reference/overview.md"
+    },
+    {
+      "section": "api",
+      "title": "Quick start: Teams",
+      "url": "https://docs.devin.ai/api-reference/getting-started/teams-quickstart.md"
+    },
+    {
+      "section": "api",
+      "title": "Quick start: Enterprise",
+      "url": "https://docs.devin.ai/api-reference/getting-started/enterprise-quickstart.md"
+    },
+    {
+      "section": "api",
+      "title": "Migrating from v1/v2",
+      "url": "https://docs.devin.ai/api-reference/getting-started/migration-guide.md"
+    },
+    {
+      "section": "api",
+      "title": "Authentication",
+      "url": "https://docs.devin.ai/api-reference/authentication.md"
+    },
+    {
+      "section": "api",
+      "title": "Permissions & RBAC",
+      "url": "https://docs.devin.ai/api-reference/v3/overview.md"
+    },
+    {
+      "section": "api",
+      "title": "Common Flows",
+      "url": "https://docs.devin.ai/api-reference/common-flows.md"
+    },
+    {
+      "section": "api",
+      "title": "Pagination",
+      "url": "https://docs.devin.ai/api-reference/concepts/pagination.md"
+    },
+    {
+      "section": "api",
+      "title": "Terraform Provider",
+      "url": "https://docs.devin.ai/api-reference/terraform-provider.md"
+    },
+    {
+      "section": "api",
+      "title": "API Release Notes",
+      "url": "https://docs.devin.ai/api-reference/release-notes.md"
+    },
+    {
+      "section": "api",
+      "title": "List Sessions",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/organizations-sessions.md"
+    },
+    {
+      "section": "api",
+      "title": "Create Session",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/post-organizations-sessions.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Session",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/get-organizations-session.md"
+    },
+    {
+      "section": "api",
+      "title": "List session messages",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/get-organizations-session-messages.md"
+    },
+    {
+      "section": "api",
+      "title": "Send a message to a session",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/post-organizations-sessions-messages.md"
+    },
+    {
+      "section": "api",
+      "title": "List session attachments",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/get-organizations-session-attachments.md"
+    },
+    {
+      "section": "api",
+      "title": "Terminate Session",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/delete-organizations-sessions.md"
+    },
+    {
+      "section": "api",
+      "title": "Archive Session",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/post-organizations-sessions-archive.md"
+    },
+    {
+      "section": "api",
+      "title": "Get session tags",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/get-organizations-session-tags.md"
+    },
+    {
+      "section": "api",
+      "title": "Append session tags",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/post-organizations-session-tags.md"
+    },
+    {
+      "section": "api",
+      "title": "Replace session tags",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/put-organizations-session-tags.md"
+    },
+    {
+      "section": "api",
+      "title": "List sessions with insights",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/organizations-sessions-insights.md"
+    },
+    {
+      "section": "api",
+      "title": "Get session insights",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/get-organizations-session-insights.md"
+    },
+    {
+      "section": "api",
+      "title": "Generate session insights",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/post-organizations-session-insights-generate.md"
+    },
+    {
+      "section": "api",
+      "title": "List sessions for account",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/enterprise-sessions.md"
+    },
+    {
+      "section": "api",
+      "title": "Get session details",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/get-enterprise-session.md"
+    },
+    {
+      "section": "api",
+      "title": "List session messages",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/get-enterprise-session-messages.md"
+    },
+    {
+      "section": "api",
+      "title": "Send a message to a session",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/post-enterprise-sessions-messages.md"
+    },
+    {
+      "section": "api",
+      "title": "List session attachments",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/get-enterprise-session-attachments.md"
+    },
+    {
+      "section": "api",
+      "title": "Get session tags",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/get-enterprise-session-tags.md"
+    },
+    {
+      "section": "api",
+      "title": "Append session tags",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/post-enterprise-session-tags.md"
+    },
+    {
+      "section": "api",
+      "title": "Replace session tags",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/put-enterprise-session-tags.md"
+    },
+    {
+      "section": "api",
+      "title": "List sessions with insights",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/enterprise-sessions-insights.md"
+    },
+    {
+      "section": "api",
+      "title": "Get session insights",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/get-enterprise-session-insights.md"
+    },
+    {
+      "section": "api",
+      "title": "Generate session insights",
+      "url": "https://docs.devin.ai/api-reference/v3/sessions/post-enterprise-session-insights-generate.md"
+    },
+    {
+      "section": "api",
+      "title": "Upload an attachment",
+      "url": "https://docs.devin.ai/api-reference/v3/attachments/post-organizations-attachments.md"
+    },
+    {
+      "section": "api",
+      "title": "Download an attachment",
+      "url": "https://docs.devin.ai/api-reference/v3/attachments/get-organizations-attachments.md"
+    },
+    {
+      "section": "api",
+      "title": "Trigger Devin Review",
+      "url": "https://docs.devin.ai/api-reference/v3/pr-reviews/post-organizations-pr-reviews.md"
+    },
+    {
+      "section": "api",
+      "title": "Get latest Devin Review status",
+      "url": "https://docs.devin.ai/api-reference/v3/pr-reviews/get-organizations-pr-reviews.md"
+    },
+    {
+      "section": "api",
+      "title": "Trigger Devin Review",
+      "url": "https://docs.devin.ai/api-reference/v3/pr-reviews/post-enterprise-pr-reviews.md"
+    },
+    {
+      "section": "api",
+      "title": "Get latest Devin Review status",
+      "url": "https://docs.devin.ai/api-reference/v3/pr-reviews/get-enterprise-pr-reviews.md"
+    },
+    {
+      "section": "api",
+      "title": "List org-level notes",
+      "url": "https://docs.devin.ai/api-reference/v3/notes/organizations-knowledge-notes.md"
+    },
+    {
+      "section": "api",
+      "title": "Get an org-level note",
+      "url": "https://docs.devin.ai/api-reference/v3/notes/get-organizations-knowledge-note.md"
+    },
+    {
+      "section": "api",
+      "title": "Create an org-level note",
+      "url": "https://docs.devin.ai/api-reference/v3/notes/post-organizations-knowledge-notes.md"
+    },
+    {
+      "section": "api",
+      "title": "Update an org-level note",
+      "url": "https://docs.devin.ai/api-reference/v3/notes/put-organizations-knowledge-notes-note-id.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete an org-level note",
+      "url": "https://docs.devin.ai/api-reference/v3/notes/delete-organizations-knowledge-notes-note-id.md"
+    },
+    {
+      "section": "api",
+      "title": "Get knowledge folder structure with note counts.",
+      "url": "https://docs.devin.ai/api-reference/v3/notes/organizations-knowledge-folders.md"
+    },
+    {
+      "section": "api",
+      "title": "List all notes.",
+      "url": "https://docs.devin.ai/api-reference/v3/notes/enterprise-knowledge-notes.md"
+    },
+    {
+      "section": "api",
+      "title": "Get a note by ID",
+      "url": "https://docs.devin.ai/api-reference/v3/notes/get-enterprise-knowledge-note.md"
+    },
+    {
+      "section": "api",
+      "title": "Create an enterprise-level note",
+      "url": "https://docs.devin.ai/api-reference/v3/notes/post-enterprise-knowledge-notes.md"
+    },
+    {
+      "section": "api",
+      "title": "Update a note",
+      "url": "https://docs.devin.ai/api-reference/v3/notes/put-enterprise-knowledge-notes-note-id.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete a note",
+      "url": "https://docs.devin.ai/api-reference/v3/notes/delete-enterprise-knowledge-notes-note-id.md"
+    },
+    {
+      "section": "api",
+      "title": "Get knowledge folder structure with note counts.",
+      "url": "https://docs.devin.ai/api-reference/v3/notes/enterprise-knowledge-folders.md"
+    },
+    {
+      "section": "api",
+      "title": "List org-level playbooks",
+      "url": "https://docs.devin.ai/api-reference/v3/playbooks/organizations-playbooks.md"
+    },
+    {
+      "section": "api",
+      "title": "Create an org-level playbook",
+      "url": "https://docs.devin.ai/api-reference/v3/playbooks/post-organizations-playbooks.md"
+    },
+    {
+      "section": "api",
+      "title": "Get an organization- or enterprise-level playbook by ID",
+      "url": "https://docs.devin.ai/api-reference/v3/playbooks/get-organizations-playbook.md"
+    },
+    {
+      "section": "api",
+      "title": "Update an org-level playbook",
+      "url": "https://docs.devin.ai/api-reference/v3/playbooks/put-organizations-playbooks-playbook-id.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete an org-level playbook",
+      "url": "https://docs.devin.ai/api-reference/v3/playbooks/delete-organizations-playbooks-playbook-id.md"
+    },
+    {
+      "section": "api",
+      "title": "List all playbooks.",
+      "url": "https://docs.devin.ai/api-reference/v3/playbooks/enterprise-playbooks.md"
+    },
+    {
+      "section": "api",
+      "title": "Create an enterprise-level playbook",
+      "url": "https://docs.devin.ai/api-reference/v3/playbooks/post-enterprise-playbooks.md"
+    },
+    {
+      "section": "api",
+      "title": "Get a playbook by ID.",
+      "url": "https://docs.devin.ai/api-reference/v3/playbooks/get-enterprise-playbook.md"
+    },
+    {
+      "section": "api",
+      "title": "Update a playbook",
+      "url": "https://docs.devin.ai/api-reference/v3/playbooks/put-enterprise-playbooks-playbook-id.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete a playbook",
+      "url": "https://docs.devin.ai/api-reference/v3/playbooks/delete-enterprise-playbooks-playbook-id.md"
+    },
+    {
+      "section": "api",
+      "title": "List org-level secrets",
+      "url": "https://docs.devin.ai/api-reference/v3/secrets/organizations-secrets.md"
+    },
+    {
+      "section": "api",
+      "title": "Create an org-level secret",
+      "url": "https://docs.devin.ai/api-reference/v3/secrets/post-organizations-secrets.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete an org-level secret",
+      "url": "https://docs.devin.ai/api-reference/v3/secrets/delete-organizations-secrets.md"
+    },
+    {
+      "section": "api",
+      "title": "List repositories available to an organization",
+      "url": "https://docs.devin.ai/api-reference/v3/repositories/list-organizations-repositories.md"
+    },
+    {
+      "section": "api",
+      "title": "List indexed repositories",
+      "url": "https://docs.devin.ai/api-reference/v3/repositories/list-organizations-indexed-repositories.md"
+    },
+    {
+      "section": "api",
+      "title": "Bulk index repositories",
+      "url": "https://docs.devin.ai/api-reference/v3/repositories/put-organizations-bulk-index-repositories.md"
+    },
+    {
+      "section": "api",
+      "title": "Bulk remove repositories from indexing",
+      "url": "https://docs.devin.ai/api-reference/v3/repositories/delete-organizations-bulk-remove-repositories.md"
+    },
+    {
+      "section": "api",
+      "title": "Get indexing status for a repository",
+      "url": "https://docs.devin.ai/api-reference/v3/repositories/get-organizations-repository-indexing-status.md"
+    },
+    {
+      "section": "api",
+      "title": "Index a repository",
+      "url": "https://docs.devin.ai/api-reference/v3/repositories/put-organizations-index-repository.md"
+    },
+    {
+      "section": "api",
+      "title": "Remove a repository from indexing",
+      "url": "https://docs.devin.ai/api-reference/v3/repositories/delete-organizations-remove-repository.md"
+    },
+    {
+      "section": "api",
+      "title": "Remove a branch from indexing",
+      "url": "https://docs.devin.ai/api-reference/v3/repositories/delete-organizations-remove-branch.md"
+    },
+    {
+      "section": "api",
+      "title": "List org- and repo-tier blueprints",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/list-organizations-blueprints.md"
+    },
+    {
+      "section": "api",
+      "title": "Create an org- or repo-tier blueprint",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/post-organizations-blueprints.md"
+    },
+    {
+      "section": "api",
+      "title": "Get a single blueprint",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/get-organizations-blueprint.md"
+    },
+    {
+      "section": "api",
+      "title": "Update a blueprint's contents, position, source and/or commit-build settings",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/patch-organizations-blueprint.md"
+    },
+    {
+      "section": "api",
+      "title": "Soft-delete a blueprint",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/delete-organizations-blueprint.md"
+    },
+    {
+      "section": "api",
+      "title": "Presigned URL for the blueprint's YAML",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/get-organizations-blueprint-contents.md"
+    },
+    {
+      "section": "api",
+      "title": "List blueprint files",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/list-organizations-blueprint-files.md"
+    },
+    {
+      "section": "api",
+      "title": "Upload a blueprint file",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/post-organizations-blueprint-file.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete a blueprint file",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/delete-organizations-blueprint-file.md"
+    },
+    {
+      "section": "api",
+      "title": "List builds for the org",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/list-organizations-builds.md"
+    },
+    {
+      "section": "api",
+      "title": "Trigger a manual build",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/post-organizations-builds.md"
+    },
+    {
+      "section": "api",
+      "title": "Get a single build",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/get-organizations-build.md"
+    },
+    {
+      "section": "api",
+      "title": "Cancel an in-flight build",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/post-organizations-build-cancel.md"
+    },
+    {
+      "section": "api",
+      "title": "Presigned URL for the build's log file",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/get-organizations-build-logs.md"
+    },
+    {
+      "section": "api",
+      "title": "Pin the org to a specific successful build",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/post-organizations-build-pin.md"
+    },
+    {
+      "section": "api",
+      "title": "Unpin a build (no-op if not pinned)",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/delete-organizations-build-pin.md"
+    },
+    {
+      "section": "api",
+      "title": "List enterprise-tier blueprints",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/list-enterprise-blueprints.md"
+    },
+    {
+      "section": "api",
+      "title": "Create the enterprise-tier blueprint",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/post-enterprise-blueprints.md"
+    },
+    {
+      "section": "api",
+      "title": "Get the enterprise blueprint",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/get-enterprise-blueprint.md"
+    },
+    {
+      "section": "api",
+      "title": "Replace the enterprise blueprint's YAML contents",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/put-enterprise-blueprint.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete the enterprise blueprint (soft-delete)",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/delete-enterprise-blueprint.md"
+    },
+    {
+      "section": "api",
+      "title": "Presigned URL for the enterprise blueprint YAML",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/get-enterprise-blueprint-contents.md"
+    },
+    {
+      "section": "api",
+      "title": "List enterprise blueprint files",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/list-enterprise-blueprint-files.md"
+    },
+    {
+      "section": "api",
+      "title": "Upload an enterprise blueprint file",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/post-enterprise-blueprint-file.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete an enterprise blueprint file",
+      "url": "https://docs.devin.ai/api-reference/v3/snapshot-setup/delete-enterprise-blueprint-file.md"
+    },
+    {
+      "section": "api",
+      "title": "List automations",
+      "url": "https://docs.devin.ai/api-reference/v3/automations/organizations-automations.md"
+    },
+    {
+      "section": "api",
+      "title": "Create automation",
+      "url": "https://docs.devin.ai/api-reference/v3/automations/post-organizations-automations.md"
+    },
+    {
+      "section": "api",
+      "title": "Get automation",
+      "url": "https://docs.devin.ai/api-reference/v3/automations/get-organizations-automation.md"
+    },
+    {
+      "section": "api",
+      "title": "Update automation",
+      "url": "https://docs.devin.ai/api-reference/v3/automations/patch-organizations-automation.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete automation",
+      "url": "https://docs.devin.ai/api-reference/v3/automations/delete-organizations-automation.md"
+    },
+    {
+      "section": "api",
+      "title": "Get automation event schemas",
+      "url": "https://docs.devin.ai/api-reference/v3/automations/get-organizations-automations-schemas.md"
+    },
+    {
+      "section": "api",
+      "title": "List automation templates",
+      "url": "https://docs.devin.ai/api-reference/v3/automations/get-organizations-automations-templates.md"
+    },
+    {
+      "section": "api",
+      "title": "List schedules",
+      "url": "https://docs.devin.ai/api-reference/v3/schedules/organizations-schedules.md"
+    },
+    {
+      "section": "api",
+      "title": "Create schedule",
+      "url": "https://docs.devin.ai/api-reference/v3/schedules/post-organizations-schedules.md"
+    },
+    {
+      "section": "api",
+      "title": "Get schedule",
+      "url": "https://docs.devin.ai/api-reference/v3/schedules/get-organizations-schedule.md"
+    },
+    {
+      "section": "api",
+      "title": "Update schedule",
+      "url": "https://docs.devin.ai/api-reference/v3/schedules/patch-organizations-schedule.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete schedule",
+      "url": "https://docs.devin.ai/api-reference/v3/schedules/delete-organizations-schedule.md"
+    },
+    {
+      "section": "api",
+      "title": "List Git Connections",
+      "url": "https://docs.devin.ai/api-reference/v3/git-connections/git-providers-connections.md"
+    },
+    {
+      "section": "api",
+      "title": "List repositories for a git connection",
+      "url": "https://docs.devin.ai/api-reference/v3/git-connections/get-git-providers-connection-repositories.md"
+    },
+    {
+      "section": "api",
+      "title": "List Git Permissions",
+      "url": "https://docs.devin.ai/api-reference/v3/git-permissions/organizations-git-providers-permissions.md"
+    },
+    {
+      "section": "api",
+      "title": "Create Git Permissions",
+      "url": "https://docs.devin.ai/api-reference/v3/git-permissions/post-organizations-git-providers-permissions.md"
+    },
+    {
+      "section": "api",
+      "title": "Replace Git Permissions",
+      "url": "https://docs.devin.ai/api-reference/v3/git-permissions/put-organizations-git-providers-permissions.md"
+    },
+    {
+      "section": "api",
+      "title": "Update Git Permission",
+      "url": "https://docs.devin.ai/api-reference/v3/git-permissions/patch-organizations-git-providers-permissions.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete Git Permission",
+      "url": "https://docs.devin.ai/api-reference/v3/git-permissions/delete-organizations-git-providers-permissions.md"
+    },
+    {
+      "section": "api",
+      "title": "Clear Git Permissions",
+      "url": "https://docs.devin.ai/api-reference/v3/git-permissions/clear-organizations-git-providers-permissions.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Usage Metrics",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/metrics-usage.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Session Metrics",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/metrics-sessions.md"
+    },
+    {
+      "section": "api",
+      "title": "Get PR Metrics",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/metrics-prs.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Search Metrics",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/metrics-searches.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Daily Active Users",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/metrics-dau.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Weekly Active Users",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/metrics-wau.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Monthly Active Users",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/metrics-mau.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Active Users for Custom Date Range",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/metrics-active-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Session Metrics by Category",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/metrics-sessions-by-category.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Organization Usage Metrics",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/organizations-metrics-usage.md"
+    },
+    {
+      "section": "api",
+      "title": "List Consumption Cycles",
+      "url": "https://docs.devin.ai/api-reference/v3/consumption/consumption-cycles.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Daily Consumption",
+      "url": "https://docs.devin.ai/api-reference/v3/consumption/consumption-daily.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Organization Daily Consumption",
+      "url": "https://docs.devin.ai/api-reference/v3/consumption/consumption-daily-organizations.md"
+    },
+    {
+      "section": "api",
+      "title": "Get User Daily Consumption",
+      "url": "https://docs.devin.ai/api-reference/v3/consumption/consumption-daily-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Service User Daily Consumption",
+      "url": "https://docs.devin.ai/api-reference/v3/consumption/consumption-daily-service-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Session Daily Consumption",
+      "url": "https://docs.devin.ai/api-reference/v3/consumption/consumption-daily-sessions.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Usage Metrics",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/organizations-metrics-usage-org.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Session Metrics",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/organizations-metrics-sessions.md"
+    },
+    {
+      "section": "api",
+      "title": "Get PR Metrics",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/organizations-metrics-prs.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Search Metrics",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/organizations-metrics-searches.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Daily Active Users",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/organizations-metrics-dau.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Weekly Active Users",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/organizations-metrics-wau.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Monthly Active Users",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/organizations-metrics-mau.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Active Users for Custom Date Range",
+      "url": "https://docs.devin.ai/api-reference/v3/metrics/organizations-metrics-active-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Daily Consumption",
+      "url": "https://docs.devin.ai/api-reference/v3/consumption/organizations-consumption-daily.md"
+    },
+    {
+      "section": "api",
+      "title": "Get User Daily Consumption",
+      "url": "https://docs.devin.ai/api-reference/v3/consumption/organizations-consumption-daily-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Service User Daily Consumption",
+      "url": "https://docs.devin.ai/api-reference/v3/consumption/organizations-consumption-daily-service-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Session Daily Consumption",
+      "url": "https://docs.devin.ai/api-reference/v3/consumption/organizations-consumption-daily-sessions.md"
+    },
+    {
+      "section": "api",
+      "title": "List Audit Logs",
+      "url": "https://docs.devin.ai/api-reference/v3/audit-logs/enterprise-audit-logs.md"
+    },
+    {
+      "section": "api",
+      "title": "List Organization Audit Logs",
+      "url": "https://docs.devin.ai/api-reference/v3/audit-logs/organizations-audit-logs.md"
+    },
+    {
+      "section": "api",
+      "title": "List Guardrail Violations",
+      "url": "https://docs.devin.ai/api-reference/v3/guardrail-violations/enterprise-guardrail-violations.md"
+    },
+    {
+      "section": "api",
+      "title": "List Organization Guardrail Violations",
+      "url": "https://docs.devin.ai/api-reference/v3/guardrail-violations/organizations-guardrail-violations.md"
+    },
+    {
+      "section": "api",
+      "title": "Triggering Code Scans via the Devin API",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/triggering-code-scans.md"
+    },
+    {
+      "section": "api",
+      "title": "Start Code Scan (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/organizations-code-scans-start.md"
+    },
+    {
+      "section": "api",
+      "title": "Start Ingestion Scan (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/organizations-code-scans-start-ingestion.md"
+    },
+    {
+      "section": "api",
+      "title": "List Code Scans (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/organizations-code-scans-list.md"
+    },
+    {
+      "section": "api",
+      "title": "List Code Scan Profiles (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/organizations-code-scans-profiles.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Code Scan Profile (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/organizations-code-scans-profile.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Code Scan Metrics (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/organizations-code-scans-metrics.md"
+    },
+    {
+      "section": "api",
+      "title": "List Code Scan Findings (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/organizations-code-scans-findings.md"
+    },
+    {
+      "section": "api",
+      "title": "Remediate Code Scan Finding (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/organizations-code-scans-remediate.md"
+    },
+    {
+      "section": "api",
+      "title": "Start Code Scan (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/enterprise-code-scans-start.md"
+    },
+    {
+      "section": "api",
+      "title": "Start Ingestion Scan (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/enterprise-code-scans-start-ingestion.md"
+    },
+    {
+      "section": "api",
+      "title": "List Code Scans (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/enterprise-code-scans-list.md"
+    },
+    {
+      "section": "api",
+      "title": "List Code Scan Profiles (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/enterprise-code-scans-profiles.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Code Scan Profile (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/enterprise-code-scans-profile.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Code Scan Metrics (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/enterprise-code-scans-metrics.md"
+    },
+    {
+      "section": "api",
+      "title": "List Code Scan Findings (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/enterprise-code-scans-findings.md"
+    },
+    {
+      "section": "api",
+      "title": "Remediate Code Scan Finding (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/code-scans/enterprise-code-scans-remediate.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Queue",
+      "url": "https://docs.devin.ai/api-reference/v3/queue/enterprise-queue.md"
+    },
+    {
+      "section": "api",
+      "title": "List Hypervisors",
+      "url": "https://docs.devin.ai/api-reference/v3/hypervisors/hypervisors.md"
+    },
+    {
+      "section": "api",
+      "title": "Personal Access Tokens",
+      "url": "https://docs.devin.ai/api-reference/personal-access-tokens.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Self",
+      "url": "https://docs.devin.ai/api-reference/v3/self/self.md"
+    },
+    {
+      "section": "api",
+      "title": "List Users",
+      "url": "https://docs.devin.ai/api-reference/v3/users/members-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Get User",
+      "url": "https://docs.devin.ai/api-reference/v3/users/get-members-user.md"
+    },
+    {
+      "section": "api",
+      "title": "Invite Users",
+      "url": "https://docs.devin.ai/api-reference/v3/users/post-members-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Update User",
+      "url": "https://docs.devin.ai/api-reference/v3/users/patch-members-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete User",
+      "url": "https://docs.devin.ai/api-reference/v3/users/delete-members-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Set Users' Billing Organizations",
+      "url": "https://docs.devin.ai/api-reference/v3/users/put-members-users-billing-orgs.md"
+    },
+    {
+      "section": "api",
+      "title": "List IDP Group Users",
+      "url": "https://docs.devin.ai/api-reference/v3/users/members-idp-users.md"
+    },
+    {
+      "section": "api",
+      "title": "List Organization Users",
+      "url": "https://docs.devin.ai/api-reference/v3/users/organizations-members-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Assign Organization User",
+      "url": "https://docs.devin.ai/api-reference/v3/users/post-organizations-members-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Update Organization User",
+      "url": "https://docs.devin.ai/api-reference/v3/users/patch-organizations-members-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete Organization User",
+      "url": "https://docs.devin.ai/api-reference/v3/users/delete-organizations-members-users.md"
+    },
+    {
+      "section": "api",
+      "title": "List Organization IDP Group Users",
+      "url": "https://docs.devin.ai/api-reference/v3/users/organizations-members-idp-users.md"
+    },
+    {
+      "section": "api",
+      "title": "List Organization Users",
+      "url": "https://docs.devin.ai/api-reference/v3/users/list-organization-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Organization User",
+      "url": "https://docs.devin.ai/api-reference/v3/users/get-organization-user.md"
+    },
+    {
+      "section": "api",
+      "title": "List Organization IDP Group Users",
+      "url": "https://docs.devin.ai/api-reference/v3/users/list-organization-idp-users.md"
+    },
+    {
+      "section": "api",
+      "title": "List Roles",
+      "url": "https://docs.devin.ai/api-reference/v3/roles/roles.md"
+    },
+    {
+      "section": "api",
+      "title": "List Service Users",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/members-service-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Service User",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/get-members-service-user.md"
+    },
+    {
+      "section": "api",
+      "title": "Assign Service User",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/post-members-service-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Update Service User",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/patch-members-service-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete Service User",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/delete-members-service-users.md"
+    },
+    {
+      "section": "api",
+      "title": "List Organization Service Users",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/organizations-members-service-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Assign Organization Service User",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/post-organizations-members-service-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Update Organization Service User",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/patch-organizations-members-service-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete Organization Service User",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/delete-organizations-members-service-users.md"
+    },
+    {
+      "section": "api",
+      "title": "List API keys for service user",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/get-enterprise-service-user-api-keys.md"
+    },
+    {
+      "section": "api",
+      "title": "Create API key for service user",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/post-enterprise-service-user-api-keys.md"
+    },
+    {
+      "section": "api",
+      "title": "Revoke API key for service user",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/delete-enterprise-service-user-api-key.md"
+    },
+    {
+      "section": "api",
+      "title": "Rotate API key for service user",
+      "url": "https://docs.devin.ai/api-reference/v3/service-users/rotate-enterprise-service-user-api-key.md"
+    },
+    {
+      "section": "api",
+      "title": "List IDP Groups",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/members-idp-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "Get IDP Group",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/get-members-idp-group.md"
+    },
+    {
+      "section": "api",
+      "title": "Assign IDP Group",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/post-members-idp-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "Update IDP Group",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/patch-members-idp-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete IDP Group",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/delete-members-idp-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "List Organization IDP Groups",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/list-organizations-members-idp-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Organization IDP Group",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/organizations-members-idp-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "Assign Organization IDP Group",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/post-organizations-members-idp-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "Update Organization IDP Group",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/patch-organizations-members-idp-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete Organization IDP Group",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/delete-organizations-members-idp-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "List Account IDP Groups",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/enterprise-idp-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "Register Account IDP Groups",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/post-enterprise-idp-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete Account IDP Group",
+      "url": "https://docs.devin.ai/api-reference/v3/idp-groups/delete-enterprise-idp-group.md"
+    },
+    {
+      "section": "api",
+      "title": "List Organizations",
+      "url": "https://docs.devin.ai/api-reference/v3/organizations/organizations.md"
+    },
+    {
+      "section": "api",
+      "title": "Create Organization",
+      "url": "https://docs.devin.ai/api-reference/v3/organizations/post-organizations.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Organization",
+      "url": "https://docs.devin.ai/api-reference/v3/organizations/get-enterprise-organization.md"
+    },
+    {
+      "section": "api",
+      "title": "Update Organization",
+      "url": "https://docs.devin.ai/api-reference/v3/organizations/patch-organizations.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete Organization",
+      "url": "https://docs.devin.ai/api-reference/v3/organizations/delete-organizations.md"
+    },
+    {
+      "section": "api",
+      "title": "List budgets",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/list-budgets.md"
+    },
+    {
+      "section": "api",
+      "title": "Create a budget",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/create-budget.md"
+    },
+    {
+      "section": "api",
+      "title": "Update a budget's name, limits or parent",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/update-budget.md"
+    },
+    {
+      "section": "api",
+      "title": "Link an organization to a budget",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/link-organization-to-budget.md"
+    },
+    {
+      "section": "api",
+      "title": "List tiers",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/list-tiers.md"
+    },
+    {
+      "section": "api",
+      "title": "Create a tier",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/create-tier.md"
+    },
+    {
+      "section": "api",
+      "title": "Get a tier",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/get-tier.md"
+    },
+    {
+      "section": "api",
+      "title": "Update a tier",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/update-tier.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete a tier",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/delete-tier.md"
+    },
+    {
+      "section": "api",
+      "title": "List tier users",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/list-tier-users.md"
+    },
+    {
+      "section": "api",
+      "title": "Assign a user to a tier",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/assign-tier-user.md"
+    },
+    {
+      "section": "api",
+      "title": "Remove a user from a tier",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/remove-tier-user.md"
+    },
+    {
+      "section": "api",
+      "title": "Get a user's usage policy",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/get-user-usage-policy.md"
+    },
+    {
+      "section": "api",
+      "title": "Set or clear a user's override",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/update-user-override.md"
+    },
+    {
+      "section": "api",
+      "title": "List IdP group tier mappings",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/list-idp-group-mappings.md"
+    },
+    {
+      "section": "api",
+      "title": "Get an IdP group's tier mapping",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/get-idp-group-mapping.md"
+    },
+    {
+      "section": "api",
+      "title": "Map an IdP group to a tier",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/put-idp-group-mapping.md"
+    },
+    {
+      "section": "api",
+      "title": "Unmap an IdP group from its tier",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/delete-idp-group-mapping.md"
+    },
+    {
+      "section": "api",
+      "title": "List limit-increase requests",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/list-limit-requests.md"
+    },
+    {
+      "section": "api",
+      "title": "Get a limit-increase request",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/get-limit-request.md"
+    },
+    {
+      "section": "api",
+      "title": "Approve a limit-increase request",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/approve-limit-request.md"
+    },
+    {
+      "section": "api",
+      "title": "Deny a limit-increase request",
+      "url": "https://docs.devin.ai/api-reference/v3/budgets/deny-limit-request.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Organization Allowed Tags",
+      "url": "https://docs.devin.ai/api-reference/v3/tags/organizations-tags.md"
+    },
+    {
+      "section": "api",
+      "title": "Append Organization Tags",
+      "url": "https://docs.devin.ai/api-reference/v3/tags/post-organizations-tags.md"
+    },
+    {
+      "section": "api",
+      "title": "Replace Organization Allowed Tags",
+      "url": "https://docs.devin.ai/api-reference/v3/tags/put-organizations-tags.md"
+    },
+    {
+      "section": "api",
+      "title": "Clear Organization Tags",
+      "url": "https://docs.devin.ai/api-reference/v3/tags/delete-organizations-tags.md"
+    },
+    {
+      "section": "api",
+      "title": "Remove Organization Tag",
+      "url": "https://docs.devin.ai/api-reference/v3/tags/delete-organizations-tags-tag.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Organization Default Tag",
+      "url": "https://docs.devin.ai/api-reference/v3/tags/get-enterprise-organizations-default-tag.md"
+    },
+    {
+      "section": "api",
+      "title": "Set Organization Default Tag",
+      "url": "https://docs.devin.ai/api-reference/v3/tags/put-enterprise-organizations-default-tag.md"
+    },
+    {
+      "section": "api",
+      "title": "Clear Organization Default Tag",
+      "url": "https://docs.devin.ai/api-reference/v3/tags/delete-enterprise-organizations-default-tag.md"
+    },
+    {
+      "section": "api",
+      "title": "Get IP Access List",
+      "url": "https://docs.devin.ai/api-reference/v3/ip-access-list/get-ip-access-list.md"
+    },
+    {
+      "section": "api",
+      "title": "Add IPs to IP Access List",
+      "url": "https://docs.devin.ai/api-reference/v3/ip-access-list/add-ip-access-list.md"
+    },
+    {
+      "section": "api",
+      "title": "Replace IP Access List",
+      "url": "https://docs.devin.ai/api-reference/v3/ip-access-list/replace-ip-access-list.md"
+    },
+    {
+      "section": "api",
+      "title": "Clear IP Access List",
+      "url": "https://docs.devin.ai/api-reference/v3/ip-access-list/clear-ip-access-list.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Organization Default Platform (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/organization-settings/get-organization-default-platform.md"
+    },
+    {
+      "section": "api",
+      "title": "Set Organization Default Platform (Devin API)",
+      "url": "https://docs.devin.ai/api-reference/v3/organization-settings/put-organization-default-platform.md"
+    },
+    {
+      "section": "api",
+      "title": "List org security profiles",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/list-organizations-security-profiles.md"
+    },
+    {
+      "section": "api",
+      "title": "Get an org security profile",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/get-organizations-security-profile.md"
+    },
+    {
+      "section": "api",
+      "title": "Create an org security profile",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/post-organizations-security-profile.md"
+    },
+    {
+      "section": "api",
+      "title": "Update an org security profile",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/patch-organizations-security-profile.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete an org security profile",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/delete-organizations-security-profile.md"
+    },
+    {
+      "section": "api",
+      "title": "Get org security profile settings",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/get-organizations-security-profile-settings.md"
+    },
+    {
+      "section": "api",
+      "title": "Update org security profile settings",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/patch-organizations-security-profile-settings.md"
+    },
+    {
+      "section": "api",
+      "title": "List enterprise security profiles",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/list-enterprise-security-profiles.md"
+    },
+    {
+      "section": "api",
+      "title": "Get an enterprise security profile",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/get-enterprise-security-profile.md"
+    },
+    {
+      "section": "api",
+      "title": "Create an enterprise security profile",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/post-enterprise-security-profile.md"
+    },
+    {
+      "section": "api",
+      "title": "Update an enterprise security profile",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/patch-enterprise-security-profile.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete an enterprise security profile",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/delete-enterprise-security-profile.md"
+    },
+    {
+      "section": "api",
+      "title": "Get enterprise security profile settings",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/get-enterprise-security-profile-settings.md"
+    },
+    {
+      "section": "api",
+      "title": "Update enterprise security profile settings",
+      "url": "https://docs.devin.ai/api-reference/v3/security-profiles/patch-enterprise-security-profile-settings.md"
+    },
+    {
+      "section": "api",
+      "title": "List Devin Connect gateways",
+      "url": "https://docs.devin.ai/api-reference/v3/devin-connect/list-enterprise-devin-connect-gateways.md"
+    },
+    {
+      "section": "api",
+      "title": "Add destinations to a Devin Connect gateway",
+      "url": "https://docs.devin.ai/api-reference/v3/devin-connect/post-enterprise-devin-connect-gateway-destinations.md"
+    },
+    {
+      "section": "api",
+      "title": "Remove destinations from a Devin Connect gateway",
+      "url": "https://docs.devin.ai/api-reference/v3/devin-connect/delete-enterprise-devin-connect-gateway-destinations.md"
+    },
+    {
+      "section": "api",
+      "title": "Replace a Devin Connect gateway's destinations",
+      "url": "https://docs.devin.ai/api-reference/v3/devin-connect/put-enterprise-devin-connect-gateway-destinations.md"
+    },
+    {
+      "section": "api",
+      "title": "List Devin Review triggers",
+      "url": "https://docs.devin.ai/api-reference/v3/review-triggers/list-review-triggers.md"
+    },
+    {
+      "section": "api",
+      "title": "Update Devin Review triggers",
+      "url": "https://docs.devin.ai/api-reference/v3/review-triggers/update-review-triggers.md"
+    },
+    {
+      "section": "api",
+      "title": "List Devin Review trigger scopes",
+      "url": "https://docs.devin.ai/api-reference/v3/review-triggers/list-review-trigger-scopes.md"
+    },
+    {
+      "section": "api",
+      "title": "List exact-repository Review billing rules",
+      "url": "https://docs.devin.ai/api-reference/v3/review-billing-rules/list-enterprise-review-billing-rules.md"
+    },
+    {
+      "section": "api",
+      "title": "Set a repository's Review billing rule",
+      "url": "https://docs.devin.ai/api-reference/v3/review-billing-rules/put-enterprise-review-billing-rule.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete a repository's Review billing rule",
+      "url": "https://docs.devin.ai/api-reference/v3/review-billing-rules/delete-enterprise-review-billing-rule.md"
+    },
+    {
+      "section": "api",
+      "title": "List exact-repository Review billing rules",
+      "url": "https://docs.devin.ai/api-reference/v3/review-billing-rules/list-enterprise-organization-review-billing-rules.md"
+    },
+    {
+      "section": "api",
+      "title": "Set a repository's Review billing rule",
+      "url": "https://docs.devin.ai/api-reference/v3/review-billing-rules/put-enterprise-organization-review-billing-rule.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete a repository's Review billing rule",
+      "url": "https://docs.devin.ai/api-reference/v3/review-billing-rules/delete-enterprise-organization-review-billing-rule.md"
+    },
+    {
+      "section": "api",
+      "title": "v1 API Overview (Legacy)",
+      "url": "https://docs.devin.ai/api-reference/v1/overview.md"
+    },
+    {
+      "section": "api",
+      "title": "List sessions",
+      "url": "https://docs.devin.ai/api-reference/v1/sessions/list-sessions.md"
+    },
+    {
+      "section": "api",
+      "title": "Create a new session",
+      "url": "https://docs.devin.ai/api-reference/v1/sessions/create-a-new-devin-session.md"
+    },
+    {
+      "section": "api",
+      "title": "Retrieve details about an existing session",
+      "url": "https://docs.devin.ai/api-reference/v1/sessions/retrieve-details-about-an-existing-session.md"
+    },
+    {
+      "section": "api",
+      "title": "Send a message to a session",
+      "url": "https://docs.devin.ai/api-reference/v1/sessions/send-a-message-to-an-existing-devin-session.md"
+    },
+    {
+      "section": "api",
+      "title": "Terminate a session",
+      "url": "https://docs.devin.ai/api-reference/v1/sessions/terminate-a-session.md"
+    },
+    {
+      "section": "api",
+      "title": "Upload an attachment",
+      "url": "https://docs.devin.ai/api-reference/v1/attachments/upload-files-for-devin-to-work-with.md"
+    },
+    {
+      "section": "api",
+      "title": "Download an attachment",
+      "url": "https://docs.devin.ai/api-reference/v1/attachments/download-attachment-files.md"
+    },
+    {
+      "section": "api",
+      "title": "Update session tags",
+      "url": "https://docs.devin.ai/api-reference/v1/sessions/update-session-tags.md"
+    },
+    {
+      "section": "api",
+      "title": "List all knowledge",
+      "url": "https://docs.devin.ai/api-reference/v1/knowledge/list-knowledge.md"
+    },
+    {
+      "section": "api",
+      "title": "Create knowledge entry",
+      "url": "https://docs.devin.ai/api-reference/v1/knowledge/create-knowledge.md"
+    },
+    {
+      "section": "api",
+      "title": "Update knowledge entry",
+      "url": "https://docs.devin.ai/api-reference/v1/knowledge/update-knowledge.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete knowledge entry",
+      "url": "https://docs.devin.ai/api-reference/v1/knowledge/delete-knowledge.md"
+    },
+    {
+      "section": "api",
+      "title": "List Playbooks",
+      "url": "https://docs.devin.ai/api-reference/v1/playbooks/list-playbooks.md"
+    },
+    {
+      "section": "api",
+      "title": "Create Playbook",
+      "url": "https://docs.devin.ai/api-reference/v1/playbooks/create-playbook.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Playbook",
+      "url": "https://docs.devin.ai/api-reference/v1/playbooks/get-playbook.md"
+    },
+    {
+      "section": "api",
+      "title": "Update Playbook",
+      "url": "https://docs.devin.ai/api-reference/v1/playbooks/update-playbook.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete Playbook",
+      "url": "https://docs.devin.ai/api-reference/v1/playbooks/delete-playbook.md"
+    },
+    {
+      "section": "api",
+      "title": "List secrets",
+      "url": "https://docs.devin.ai/api-reference/v1/secrets/list-secrets.md"
+    },
+    {
+      "section": "api",
+      "title": "Create Secret",
+      "url": "https://docs.devin.ai/api-reference/v1/secrets/create-secret.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete a secret",
+      "url": "https://docs.devin.ai/api-reference/v1/secrets/delete-secret.md"
+    },
+    {
+      "section": "api",
+      "title": "v2 API Overview (Legacy)",
+      "url": "https://docs.devin.ai/api-reference/v2/overview.md"
+    },
+    {
+      "section": "api",
+      "title": "Create a Service API Key",
+      "url": "https://docs.devin.ai/api-reference/v2/api-keys/provision-service-key.md"
+    },
+    {
+      "section": "api",
+      "title": "List API Keys",
+      "url": "https://docs.devin.ai/api-reference/v2/api-keys/list-enterprise-api-keys.md"
+    },
+    {
+      "section": "api",
+      "title": "Revoke API Key",
+      "url": "https://docs.devin.ai/api-reference/v2/api-keys/revoke-enterprise-api-key.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Audit Logs",
+      "url": "https://docs.devin.ai/api-reference/v2/audit-logs.md"
+    },
+    {
+      "section": "api",
+      "title": "Consumption Cycles",
+      "url": "https://docs.devin.ai/api-reference/v2/consumption/consumption-cycles.md"
+    },
+    {
+      "section": "api",
+      "title": "Daily Consumption",
+      "url": "https://docs.devin.ai/api-reference/v2/consumption/daily-consumption.md"
+    },
+    {
+      "section": "api",
+      "title": "User Daily Consumption",
+      "url": "https://docs.devin.ai/api-reference/v2/consumption/user-daily-consumption.md"
+    },
+    {
+      "section": "api",
+      "title": "List Enterprise Groups",
+      "url": "https://docs.devin.ai/api-reference/v2/groups/list-enterprise-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Group Details",
+      "url": "https://docs.devin.ai/api-reference/v2/groups/get-group-details.md"
+    },
+    {
+      "section": "api",
+      "title": "List Hypervisors",
+      "url": "https://docs.devin.ai/api-reference/v2/infrastructure/list-enterprise-hypervisors.md"
+    },
+    {
+      "section": "api",
+      "title": "List Enterprise Members",
+      "url": "https://docs.devin.ai/api-reference/v2/members/list-enterprise-members.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Member Details",
+      "url": "https://docs.devin.ai/api-reference/v2/members/get-member-details.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete Enterprise Member",
+      "url": "https://docs.devin.ai/api-reference/v2/members/delete-enterprise-member.md"
+    },
+    {
+      "section": "api",
+      "title": "User Organizations",
+      "url": "https://docs.devin.ai/api-reference/v2/members/user-organizations.md"
+    },
+    {
+      "section": "api",
+      "title": "Invite Enterprise Members",
+      "url": "https://docs.devin.ai/api-reference/v2/members/invite-enterprise-members.md"
+    },
+    {
+      "section": "api",
+      "title": "PR Metrics",
+      "url": "https://docs.devin.ai/api-reference/v2/consumption/pr-metrics.md"
+    },
+    {
+      "section": "api",
+      "title": "Sessions Metrics",
+      "url": "https://docs.devin.ai/api-reference/v2/consumption/sessions-metrics.md"
+    },
+    {
+      "section": "api",
+      "title": "Searches Metrics",
+      "url": "https://docs.devin.ai/api-reference/v2/consumption/searches-metrics.md"
+    },
+    {
+      "section": "api",
+      "title": "Usage Metrics",
+      "url": "https://docs.devin.ai/api-reference/v2/consumption/usage-metrics.md"
+    },
+    {
+      "section": "api",
+      "title": "List Organizations",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/list-organizations.md"
+    },
+    {
+      "section": "api",
+      "title": "Create Organization",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/create-organization.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Organization Details",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/get-organization-details.md"
+    },
+    {
+      "section": "api",
+      "title": "Update Organization",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/update-organization.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete Organization",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/delete-organization.md"
+    },
+    {
+      "section": "api",
+      "title": "Organization Groups",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/organization-groups.md"
+    },
+    {
+      "section": "api",
+      "title": "Add Group to Organization",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/add-group-to-organization.md"
+    },
+    {
+      "section": "api",
+      "title": "Organization Members",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/organization-members.md"
+    },
+    {
+      "section": "api",
+      "title": "Add Organization Members",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/add-organization-members.md"
+    },
+    {
+      "section": "api",
+      "title": "Remove User from Organization",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/remove-user-from-organization.md"
+    },
+    {
+      "section": "api",
+      "title": "Update organization member roles",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/update-organization-member-roles.md"
+    },
+    {
+      "section": "api",
+      "title": "Organization Connections",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/organization-connections.md"
+    },
+    {
+      "section": "api",
+      "title": "Organization Permissions",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/organization-permissions.md"
+    },
+    {
+      "section": "api",
+      "title": "Add Organization Permissions",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/add-organization-permissions.md"
+    },
+    {
+      "section": "api",
+      "title": "Delete Organization Permission",
+      "url": "https://docs.devin.ai/api-reference/v2/organizations/delete-organization-permission.md"
+    },
+    {
+      "section": "api",
+      "title": "List Enterprise Playbooks",
+      "url": "https://docs.devin.ai/api-reference/v2/playbooks/list-playbooks.md"
+    },
+    {
+      "section": "api",
+      "title": "Create Enterprise Playbook",
+      "url": "https://docs.devin.ai/api-reference/v2/playbooks/create-playbook.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Repository Indexing Status",
+      "url": "https://docs.devin.ai/api-reference/v2/repositories/get-repository-status.md"
+    },
+    {
+      "section": "api",
+      "title": "Bulk Index Repositories",
+      "url": "https://docs.devin.ai/api-reference/v2/repositories/bulk-index-repositories.md"
+    },
+    {
+      "section": "api",
+      "title": "List available roles",
+      "url": "https://docs.devin.ai/api-reference/v2/members/list-roles.md"
+    },
+    {
+      "section": "api",
+      "title": "List Enterprise Sessions",
+      "url": "https://docs.devin.ai/api-reference/v2/sessions/list-enterprise-sessions.md"
+    },
+    {
+      "section": "api",
+      "title": "List Enterprise Sessions (Insights)",
+      "url": "https://docs.devin.ai/api-reference/v2/sessions/list-enterprise-sessions-insights.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Enterprise Session",
+      "url": "https://docs.devin.ai/api-reference/v2/sessions/get-enterprise-session.md"
+    },
+    {
+      "section": "api",
+      "title": "List Organization Sessions",
+      "url": "https://docs.devin.ai/api-reference/v2/sessions/list-organization-sessions.md"
+    },
+    {
+      "section": "api",
+      "title": "List Organization Sessions (Insights)",
+      "url": "https://docs.devin.ai/api-reference/v2/sessions/list-organization-sessions-insights.md"
+    },
+    {
+      "section": "api",
+      "title": "Get Self",
+      "url": "https://docs.devin.ai/api-reference/v2/self/get-self.md"
+    },
+    {
+      "section": "api",
+      "title": "Get User Usage Analysis (Beta)",
+      "url": "https://docs.devin.ai/api-reference/v2/user-usage/get-user-usage-analysis-beta.md"
+    },
+    {
+      "section": "root",
+      "title": "Cloud (111 pages)",
+      "url": "https://docs.devin.ai/_llms/en/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "Desktop (99 pages)",
+      "url": "https://docs.devin.ai/_llms/en/desktop.txt"
+    },
+    {
+      "section": "root",
+      "title": "API (350 pages)",
+      "url": "https://docs.devin.ai/_llms/en/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "Quickstart",
+      "url": "https://docs.devin.ai/cli/index.md"
+    },
+    {
+      "section": "root",
+      "title": "Introducing Devin CLI",
+      "url": "https://docs.devin.ai/cli/introducing-devin-cli.md"
+    },
+    {
+      "section": "root",
+      "title": "Essential Commands",
+      "url": "https://docs.devin.ai/cli/essential-commands.md"
+    },
+    {
+      "section": "root",
+      "title": "Subagents",
+      "url": "https://docs.devin.ai/cli/subagents.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin Cloud in the Devin CLI",
+      "url": "https://docs.devin.ai/cli/cloud.md"
+    },
+    {
+      "section": "root",
+      "title": "SSH into Devin Cloud sessions",
+      "url": "https://docs.devin.ai/cli/ssh.md"
+    },
+    {
+      "section": "root",
+      "title": "Hand off to cloud Devins",
+      "url": "https://docs.devin.ai/cli/handoff.md"
+    },
+    {
+      "section": "root",
+      "title": "Models",
+      "url": "https://docs.devin.ai/cli/models.md"
+    },
+    {
+      "section": "root",
+      "title": "Adaptive",
+      "url": "https://docs.devin.ai/cli/adaptive.md"
+    },
+    {
+      "section": "root",
+      "title": "Fusion in Devin CLI",
+      "url": "https://docs.devin.ai/cli/fusion.md"
+    },
+    {
+      "section": "root",
+      "title": "Sandbox",
+      "url": "https://docs.devin.ai/cli/sandbox.md"
+    },
+    {
+      "section": "root",
+      "title": "Troubleshooting",
+      "url": "https://docs.devin.ai/cli/troubleshooting.md"
+    },
+    {
+      "section": "root",
+      "title": "JetBrains",
+      "url": "https://docs.devin.ai/cli/acp/jetbrains.md"
+    },
+    {
+      "section": "root",
+      "title": "Zed",
+      "url": "https://docs.devin.ai/cli/acp/zed.md"
+    },
+    {
+      "section": "root",
+      "title": "Xcode",
+      "url": "https://docs.devin.ai/cli/acp/xcode.md"
+    },
+    {
+      "section": "root",
+      "title": "Extensibility Overview",
+      "url": "https://docs.devin.ai/cli/extensibility/index.md"
+    },
+    {
+      "section": "root",
+      "title": "Configuration",
+      "url": "https://docs.devin.ai/cli/extensibility/configuration.md"
+    },
+    {
+      "section": "root",
+      "title": "Rules & AGENTS.md",
+      "url": "https://docs.devin.ai/cli/extensibility/rules.md"
+    },
+    {
+      "section": "root",
+      "title": "MCP Overview",
+      "url": "https://docs.devin.ai/cli/extensibility/mcp/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "MCP Configuration",
+      "url": "https://docs.devin.ai/cli/extensibility/mcp/configuration.md"
+    },
+    {
+      "section": "root",
+      "title": "Skills Overview",
+      "url": "https://docs.devin.ai/cli/extensibility/skills/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Creating Skills",
+      "url": "https://docs.devin.ai/cli/extensibility/skills/creating-skills.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin CLI plugins",
+      "url": "https://docs.devin.ai/cli/extensibility/plugins/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Quickstart: team marketplace",
+      "url": "https://docs.devin.ai/cli/extensibility/plugins/quickstart.md"
+    },
+    {
+      "section": "root",
+      "title": "Hooks",
+      "url": "https://docs.devin.ai/cli/extensibility/hooks/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Lifecycle Hooks",
+      "url": "https://docs.devin.ai/cli/extensibility/hooks/lifecycle-hooks.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin Auth",
+      "url": "https://docs.devin.ai/cli/enterprise/devin-auth.md"
+    },
+    {
+      "section": "root",
+      "title": "Legacy Windsurf Auth",
+      "url": "https://docs.devin.ai/cli/enterprise/windsurf-auth.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin CLI Team Settings",
+      "url": "https://docs.devin.ai/cli/enterprise/team-settings.md"
+    },
+    {
+      "section": "root",
+      "title": "System Configuration",
+      "url": "https://docs.devin.ai/cli/enterprise/system-config.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin CLI Controls",
+      "url": "https://docs.devin.ai/cli/enterprise/controls.md"
+    },
+    {
+      "section": "root",
+      "title": "Commands & Flags",
+      "url": "https://docs.devin.ai/cli/reference/commands.md"
+    },
+    {
+      "section": "root",
+      "title": "Keyboard Shortcuts",
+      "url": "https://docs.devin.ai/cli/reference/keyboard-shortcuts.md"
+    },
+    {
+      "section": "root",
+      "title": "Terminal Compatibility",
+      "url": "https://docs.devin.ai/cli/reference/terminal-compatibility.md"
+    },
+    {
+      "section": "root",
+      "title": "Configuration File",
+      "url": "https://docs.devin.ai/cli/reference/configuration/config-file.md"
+    },
+    {
+      "section": "root",
+      "title": "Configuration Import",
+      "url": "https://docs.devin.ai/cli/reference/configuration/read-config-from.md"
+    },
+    {
+      "section": "root",
+      "title": "Configuration Precedence",
+      "url": "https://docs.devin.ai/cli/reference/configuration/global-vs-local.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin CLI permissions",
+      "url": "https://docs.devin.ai/cli/reference/permissions.md"
+    },
+    {
+      "section": "root",
+      "title": "Changelog (Stable)",
+      "url": "https://docs.devin.ai/cli/changelog/stable.md"
+    },
+    {
+      "section": "root",
+      "title": "Getting Started with Devin Enterprise",
+      "url": "https://docs.devin.ai/enterprise/getting-started/get-started.md"
+    },
+    {
+      "section": "root",
+      "title": "Understanding Organizations",
+      "url": "https://docs.devin.ai/enterprise/getting-started/organizations.md"
+    },
+    {
+      "section": "root",
+      "title": "Enterprise Deployment",
+      "url": "https://docs.devin.ai/enterprise/deployment/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Dedicated Deployment Private Networking",
+      "url": "https://docs.devin.ai/enterprise/deployment/dedicated_saas_private_networking.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin Connect",
+      "url": "https://docs.devin.ai/enterprise/deployment/devin-connect.md"
+    },
+    {
+      "section": "root",
+      "title": "Enterprise environment overview",
+      "url": "https://docs.devin.ai/enterprise/environment-management/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin environment rollout health",
+      "url": "https://docs.devin.ai/enterprise/environment-management/rollout.md"
+    },
+    {
+      "section": "root",
+      "title": "Best practices",
+      "url": "https://docs.devin.ai/enterprise/environment-management/best-practices.md"
+    },
+    {
+      "section": "root",
+      "title": "Local Agent Controls",
+      "url": "https://docs.devin.ai/enterprise/local/controls.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin enterprise user limits and usage tiers",
+      "url": "https://docs.devin.ai/enterprise/features/usage-policies.md"
+    },
+    {
+      "section": "root",
+      "title": "Devin Coach: usage efficiency coaching",
+      "url": "https://docs.devin.ai/enterprise/features/devin-coach.md"
+    },
+    {
+      "section": "root",
+      "title": "Git Integrations",
+      "url": "https://docs.devin.ai/enterprise/integrations/git-integrations.md"
+    },
+    {
+      "section": "root",
+      "title": "GitHub Enterprise Server Integration",
+      "url": "https://docs.devin.ai/enterprise/integrations/github-enterprise-server.md"
+    },
+    {
+      "section": "root",
+      "title": "GitLab Self-Managed Integration",
+      "url": "https://docs.devin.ai/enterprise/integrations/gitlab-self-managed.md"
+    },
+    {
+      "section": "root",
+      "title": "Azure DevOps",
+      "url": "https://docs.devin.ai/enterprise/integrations/azure-devops.md"
+    },
+    {
+      "section": "root",
+      "title": "Azure DevOps (Service Principal)",
+      "url": "https://docs.devin.ai/enterprise/integrations/azure-devops-service-principal.md"
+    },
+    {
+      "section": "root",
+      "title": "Artifacts",
+      "url": "https://docs.devin.ai/enterprise/integrations/artifacts/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Enterprise security",
+      "url": "https://docs.devin.ai/enterprise/security-access/security/enterprise-security.md"
+    },
+    {
+      "section": "root",
+      "title": "Customer Managed Keys",
+      "url": "https://docs.devin.ai/enterprise/security-access/security/customer-managed-keys.md"
+    },
+    {
+      "section": "root",
+      "title": "Custom Roles & RBAC",
+      "url": "https://docs.devin.ai/enterprise/security-access/custom-roles.md"
+    },
+    {
+      "section": "root",
+      "title": "Personal Analytics",
+      "url": "https://docs.devin.ai/enterprise/security-access/personal-analytics.md"
+    },
+    {
+      "section": "root",
+      "title": "IP Access Lists",
+      "url": "https://docs.devin.ai/enterprise/security-access/ip-access-lists.md"
+    },
+    {
+      "section": "root",
+      "title": "SSO Onboarding Guide",
+      "url": "https://docs.devin.ai/enterprise/security-access/sso/guide.md"
+    },
+    {
+      "section": "root",
+      "title": "Okta SSO Setup",
+      "url": "https://docs.devin.ai/enterprise/security-access/sso/okta.md"
+    },
+    {
+      "section": "root",
+      "title": "Entra ID SSO Setup",
+      "url": "https://docs.devin.ai/enterprise/security-access/sso/azure.md"
+    },
+    {
+      "section": "root",
+      "title": "SAML SSO Setup",
+      "url": "https://docs.devin.ai/enterprise/security-access/sso/saml.md"
+    },
+    {
+      "section": "root",
+      "title": "OIDC SSO Setup",
+      "url": "https://docs.devin.ai/enterprise/security-access/sso/oidc.md"
+    },
+    {
+      "section": "root",
+      "title": "SCIM Setup",
+      "url": "https://docs.devin.ai/enterprise/security-access/scim.md"
+    },
+    {
+      "section": "root",
+      "title": "IdP Group Integration",
+      "url": "https://docs.devin.ai/enterprise/security-access/idp-groups.md"
+    },
+    {
+      "section": "root",
+      "title": "Trust Center",
+      "url": "https://docs.devin.ai/enterprise/security-access/trust-center.md"
+    },
+    {
+      "section": "root",
+      "title": "AI Guardrails",
+      "url": "https://docs.devin.ai/enterprise/features/ai-guardrails.md"
+    },
+    {
+      "section": "root",
+      "title": "Attribution Filtering",
+      "url": "https://docs.devin.ai/enterprise/features/attribution-filtering.md"
+    },
+    {
+      "section": "root",
+      "title": "Overview",
+      "url": "https://docs.devin.ai/use-cases/index.md"
+    },
+    {
+      "section": "root",
+      "title": "Best Practices",
+      "url": "https://docs.devin.ai/use-cases/best-practices.md"
+    },
+    {
+      "section": "root",
+      "title": "Java Upgrades",
+      "url": "https://docs.devin.ai/use-cases/examples/java-upgrades.md"
+    },
+    {
+      "section": "root",
+      "title": "COBOL Modernization",
+      "url": "https://docs.devin.ai/use-cases/examples/cobol-modernization.md"
+    },
+    {
+      "section": "root",
+      "title": "Clear Engineering Backlogs",
+      "url": "https://docs.devin.ai/use-cases/examples/clear-engineering-backlogs.md"
+    },
+    {
+      "section": "root",
+      "title": "SAS to PySpark Migration",
+      "url": "https://docs.devin.ai/use-cases/examples/sas-to-pyspark.md"
+    },
+    {
+      "section": "root",
+      "title": "JavaScript to TypeScript Migration",
+      "url": "https://docs.devin.ai/use-cases/examples/javascript-to-typescript.md"
+    },
+    {
+      "section": "root",
+      "title": "NoSQL to SQL Migration",
+      "url": "https://docs.devin.ai/use-cases/examples/nosql-to-sql.md"
+    },
+    {
+      "section": "root",
+      "title": "Testing & Refactoring",
+      "url": "https://docs.devin.ai/use-cases/testing-refactoring.md"
+    },
+    {
+      "section": "root",
+      "title": "Data & Analysis",
+      "url": "https://docs.devin.ai/use-cases/data-analysis.md"
+    },
+    {
+      "section": "root",
+      "title": "Web Scraping & Automation",
+      "url": "https://docs.devin.ai/use-cases/web-scraping.md"
+    },
+    {
+      "section": "root",
+      "title": "Interactive Applications",
+      "url": "https://docs.devin.ai/use-cases/interactive-applications.md"
+    },
+    {
+      "section": "root",
+      "title": "Migration & Modernization",
+      "url": "https://docs.devin.ai/use-cases/migration-modernization.md"
+    },
+    {
+      "section": "root",
+      "title": "API Integration",
+      "url": "https://docs.devin.ai/use-cases/tutorials/api-integration.md"
+    },
+    {
+      "section": "root",
+      "title": "Code Coverage",
+      "url": "https://docs.devin.ai/use-cases/tutorials/code-coverage.md"
+    },
+    {
+      "section": "root",
+      "title": "Containerization",
+      "url": "https://docs.devin.ai/use-cases/tutorials/containerization.md"
+    },
+    {
+      "section": "root",
+      "title": "Managing Frontend Components",
+      "url": "https://docs.devin.ai/use-cases/tutorials/frontend-components.md"
+    },
+    {
+      "section": "root",
+      "title": "MCP Use Cases",
+      "url": "https://docs.devin.ai/use-cases/tutorials/mcp-use-cases.md"
+    },
+    {
+      "section": "root",
+      "title": "Use Cases",
+      "url": "https://docs.devin.ai/use-cases/gallery/index.md"
+    },
+    {
+      "section": "root",
+      "title": "Introduction",
+      "url": "https://docs.devin.ai/federal/introduction.md"
+    },
+    {
+      "section": "root",
+      "title": "Getting Started",
+      "url": "https://docs.devin.ai/federal/getting-started.md"
+    },
+    {
+      "section": "root",
+      "title": "Groups",
+      "url": "https://docs.devin.ai/federal/groups.md"
+    },
+    {
+      "section": "root",
+      "title": "Model Provisioning",
+      "url": "https://docs.devin.ai/federal/model-provisioning.md"
+    },
+    {
+      "section": "root",
+      "title": "ACU Limits",
+      "url": "https://docs.devin.ai/federal/acu-limits.md"
+    },
+    {
+      "section": "root",
+      "title": "Security",
+      "url": "https://docs.devin.ai/federal/security.md"
+    },
+    {
+      "section": "root",
+      "title": "Compliance and Availability",
+      "url": "https://docs.devin.ai/federal/compliance.md"
+    },
+    {
+      "section": "root",
+      "title": "Billing and Procurement",
+      "url": "https://docs.devin.ai/federal/usage-and-billing.md"
+    },
+    {
+      "section": "root",
+      "title": "Federal FAQs",
+      "url": "https://docs.devin.ai/federal/faqs.md"
+    },
+    {
+      "section": "root",
+      "title": "Federal Changelog",
+      "url": "https://docs.devin.ai/federal/changelog.md"
+    },
+    {
+      "section": "root",
+      "title": "API Overview",
+      "url": "https://docs.devin.ai/federal/api/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "ACU Consumption",
+      "url": "https://docs.devin.ai/federal/api/acu-consumption.md"
+    },
+    {
+      "section": "root",
+      "title": "Group Management",
+      "url": "https://docs.devin.ai/federal/api/group-management.md"
+    },
+    {
+      "section": "root",
+      "title": "User ACU Caps",
+      "url": "https://docs.devin.ai/federal/api/acu-caps.md"
+    },
+    {
+      "section": "root",
+      "title": "Python SDK",
+      "url": "https://docs.devin.ai/federal/api/python-sdk.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin Desktop and CLI",
+      "url": "https://docs.devin.ai/federal/air-gapped/overview.md"
+    },
+    {
+      "section": "root",
+      "title": "Install Air-Gapped Devin Desktop",
+      "url": "https://docs.devin.ai/federal/air-gapped/install.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin License File",
+      "url": "https://docs.devin.ai/federal/air-gapped/license.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin Models File",
+      "url": "https://docs.devin.ai/federal/air-gapped/models-file.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin SSO with Your IdP",
+      "url": "https://docs.devin.ai/federal/air-gapped/sso.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin Network and Certificates",
+      "url": "https://docs.devin.ai/federal/air-gapped/network-and-certificates.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin On-Disk Formats",
+      "url": "https://docs.devin.ai/federal/air-gapped/on-disk-formats.md"
+    },
+    {
+      "section": "root",
+      "title": "Air-Gapped Devin Error Code Reference",
+      "url": "https://docs.devin.ai/federal/air-gapped/error-codes.md"
+    },
+    {
+      "section": "root",
+      "title": "Troubleshoot Air-Gapped Devin: doctor Runbook",
+      "url": "https://docs.devin.ai/federal/air-gapped/troubleshooting.md"
+    },
+    {
+      "section": "root",
+      "title": "Update Air-Gapped Devin Desktop and CLI",
+      "url": "https://docs.devin.ai/federal/air-gapped/updates.md"
+    },
+    {
+      "section": "root",
+      "title": "English / Cloud (111 pages)",
+      "url": "https://docs.devin.ai/_llms/en/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "English / Desktop (99 pages)",
+      "url": "https://docs.devin.ai/_llms/en/desktop.txt"
+    },
+    {
+      "section": "root",
+      "title": "English / API (350 pages)",
+      "url": "https://docs.devin.ai/_llms/en/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "Spanish (640 pages)",
+      "url": "https://docs.devin.ai/_llms/es.txt"
+    },
+    {
+      "section": "root",
+      "title": "Spanish / Cloud (109 pages)",
+      "url": "https://docs.devin.ai/_llms/es/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "Spanish / Escritorio (97 pages)",
+      "url": "https://docs.devin.ai/_llms/es/escritorio.txt"
+    },
+    {
+      "section": "root",
+      "title": "Spanish / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/es/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "Japanese (640 pages)",
+      "url": "https://docs.devin.ai/_llms/ja.txt"
+    },
+    {
+      "section": "root",
+      "title": "Japanese / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/ja/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "Chinese (640 pages)",
+      "url": "https://docs.devin.ai/_llms/zh.txt"
+    },
+    {
+      "section": "root",
+      "title": "Chinese / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/zh/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "French (640 pages)",
+      "url": "https://docs.devin.ai/_llms/fr.txt"
+    },
+    {
+      "section": "root",
+      "title": "French / Cloud (109 pages)",
+      "url": "https://docs.devin.ai/_llms/fr/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "French / Desktop (97 pages)",
+      "url": "https://docs.devin.ai/_llms/fr/desktop.txt"
+    },
+    {
+      "section": "root",
+      "title": "French / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/fr/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "German (640 pages)",
+      "url": "https://docs.devin.ai/_llms/de.txt"
+    },
+    {
+      "section": "root",
+      "title": "German / Cloud (109 pages)",
+      "url": "https://docs.devin.ai/_llms/de/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "German / Desktop (97 pages)",
+      "url": "https://docs.devin.ai/_llms/de/desktop.txt"
+    },
+    {
+      "section": "root",
+      "title": "German / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/de/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "Brazilian Portuguese (640 pages)",
+      "url": "https://docs.devin.ai/_llms/pt-br.txt"
+    },
+    {
+      "section": "root",
+      "title": "Brazilian Portuguese / Cloud (109 pages)",
+      "url": "https://docs.devin.ai/_llms/pt-br/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "Brazilian Portuguese / Desktop (97 pages)",
+      "url": "https://docs.devin.ai/_llms/pt-br/desktop.txt"
+    },
+    {
+      "section": "root",
+      "title": "Brazilian Portuguese / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/pt-br/api.txt"
+    },
+    {
+      "section": "root",
+      "title": "Italian (640 pages)",
+      "url": "https://docs.devin.ai/_llms/it.txt"
+    },
+    {
+      "section": "root",
+      "title": "Italian / Cloud (109 pages)",
+      "url": "https://docs.devin.ai/_llms/it/cloud.txt"
+    },
+    {
+      "section": "root",
+      "title": "Italian / Desktop (97 pages)",
+      "url": "https://docs.devin.ai/_llms/it/desktop.txt"
+    },
+    {
+      "section": "root",
+      "title": "Italian / API (319 pages)",
+      "url": "https://docs.devin.ai/_llms/it/api.txt"
+    }
+  ],
+  "devin_pages": [
+    {
+      "url": "https://devin.ai",
+      "lastmod": "2026-11-20T00:22:22.140Z"
+    },
+    {
+      "url": "https://devin.ai/agents101",
+      "lastmod": "2026-10-29T00:23:04.963Z"
+    },
+    {
+      "url": "https://devin.ai/analytics",
+      "lastmod": "2026-11-19T18:22:22.519Z"
+    },
+    {
+      "url": "https://devin.ai/apps",
+      "lastmod": "2026-11-13T18:23:57.200Z"
+    },
+    {
+      "url": "https://devin.ai/automations",
+      "lastmod": "2026-11-19T18:22:20.809Z"
+    },
+    {
+      "url": "https://devin.ai/blog",
+      "lastmod": "2026-11-20T00:22:25.345Z"
+    },
+    {
+      "url": "https://devin.ai/blog/agentic-map-reduce",
+      "lastmod": "2026-08-24T18:18:54.626Z"
+    },
+    {
+      "url": "https://devin.ai/blog/ahead-partnership",
+      "lastmod": "2026-08-15T18:18:08.085Z"
+    },
+    {
+      "url": "https://devin.ai/blog/amazon-codewhisperer-review",
+      "lastmod": "2026-11-19T18:22:23.235Z"
+    },
+    {
+      "url": "https://devin.ai/blog/anduril-case-study",
+      "lastmod": "2026-08-15T18:18:08.334Z"
+    },
+    {
+      "url": "https://devin.ai/blog/anthropic-models",
+      "lastmod": "2026-08-15T18:18:08.322Z"
+    },
+    {
+      "url": "https://devin.ai/blog/athena-health-case-study",
+      "lastmod": "2026-08-15T18:18:08.310Z"
+    },
+    {
+      "url": "https://devin.ai/blog/atlassian-codeium-announcement",
+      "lastmod": "2026-08-15T18:18:08.356Z"
+    },
+    {
+      "url": "https://devin.ai/blog/attribution-announcement",
+      "lastmod": "2026-08-15T18:18:08.679Z"
+    },
+    {
+      "url": "https://devin.ai/blog/aws-sca",
+      "lastmod": "2026-11-09T18:23:21.644Z"
+    },
+    {
+      "url": "https://devin.ai/blog/best-ai-product-lists",
+      "lastmod": "2026-11-19T18:22:24.309Z"
+    },
+    {
+      "url": "https://devin.ai/blog/beta-launch-announcement",
+      "lastmod": "2026-11-19T18:22:24.430Z"
+    },
+    {
+      "url": "https://devin.ai/blog/bing-does-not-index-codeium",
+      "lastmod": "2026-11-19T18:22:24.875Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/case-studies",
+      "lastmod": "2026-11-19T18:22:25.164Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/changelist",
+      "lastmod": "2026-11-19T18:22:25.077Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/changelist/page/2",
+      "lastmod": "2026-11-19T18:22:25.189Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/changelist/page/3",
+      "lastmod": "2026-11-19T18:22:25.098Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/company",
+      "lastmod": "2026-11-19T18:22:25.270Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/company/page/2",
+      "lastmod": "2026-11-19T18:22:25.742Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/company/page/3",
+      "lastmod": "2026-11-19T18:22:25.715Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/company/page/4",
+      "lastmod": "2026-11-19T18:22:25.766Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/company/page/5",
+      "lastmod": "2026-11-19T18:22:25.795Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/enterprise",
+      "lastmod": "2026-11-19T18:22:25.880Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/enterprise/page/2",
+      "lastmod": "2026-11-19T18:22:26.232Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/enterprise/page/3",
+      "lastmod": "2026-11-19T18:22:26.435Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/enterprise/page/4",
+      "lastmod": "2026-11-19T18:22:26.532Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/enterprise/page/5",
+      "lastmod": "2026-11-19T18:22:26.590Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/industry",
+      "lastmod": "2026-11-19T18:22:26.554Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/industry/page/2",
+      "lastmod": "2026-11-19T18:22:26.864Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/industry/page/3",
+      "lastmod": "2026-11-19T18:22:27.067Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/industry/page/4",
+      "lastmod": "2026-11-19T18:22:27.140Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/partners",
+      "lastmod": "2026-11-19T18:22:27.093Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product",
+      "lastmod": "2026-11-20T00:22:29.001Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/10",
+      "lastmod": "2026-11-20T00:22:29.124Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/11",
+      "lastmod": "2026-11-20T00:22:29.257Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/12",
+      "lastmod": "2026-11-20T00:22:29.407Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/13",
+      "lastmod": "2026-11-20T00:22:29.516Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/14",
+      "lastmod": "2026-11-20T00:22:29.567Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/15",
+      "lastmod": "2026-11-20T00:22:29.754Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/2",
+      "lastmod": "2026-11-20T00:22:30.023Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/3",
+      "lastmod": "2026-11-20T00:22:29.989Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/4",
+      "lastmod": "2026-11-20T00:22:30.050Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/5",
+      "lastmod": "2026-11-20T00:22:30.249Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/6",
+      "lastmod": "2026-11-20T00:22:30.298Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/7",
+      "lastmod": "2026-11-20T00:22:30.425Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/8",
+      "lastmod": "2026-11-20T00:22:30.667Z"
+    },
+    {
+      "url": "https://devin.ai/blog/category/product/page/9",
+      "lastmod": "2026-11-20T00:22:30.747Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-apr23",
+      "lastmod": "2026-11-19T18:22:28.919Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-apr24",
+      "lastmod": "2026-10-23T18:22:51.978Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-apr25",
+      "lastmod": "2026-10-23T18:22:52.341Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-aug23-sep23",
+      "lastmod": "2026-10-23T18:22:52.271Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-aug24",
+      "lastmod": "2026-10-23T18:22:52.379Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-dec22",
+      "lastmod": "2026-11-19T18:22:29.415Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-dec23",
+      "lastmod": "2026-10-23T18:22:52.611Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-dec24",
+      "lastmod": "2026-10-23T18:22:52.737Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-feb23",
+      "lastmod": "2026-11-19T18:22:29.514Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-feb24",
+      "lastmod": "2026-10-23T18:22:53.038Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-feb25",
+      "lastmod": "2026-10-23T18:22:53.005Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-jan23",
+      "lastmod": "2026-11-19T18:22:29.856Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-jan24",
+      "lastmod": "2026-10-23T18:22:53.228Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-jan25",
+      "lastmod": "2026-10-23T18:22:53.427Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-jul23",
+      "lastmod": "2026-11-19T18:22:30.132Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-jul24",
+      "lastmod": "2026-10-23T18:22:53.640Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-jun23",
+      "lastmod": "2026-11-19T18:22:30.335Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-jun24",
+      "lastmod": "2026-10-23T18:22:53.783Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-jun25",
+      "lastmod": "2026-10-23T18:22:53.910Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-mar23",
+      "lastmod": "2026-11-19T18:22:30.663Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-mar24",
+      "lastmod": "2026-10-23T18:22:54.120Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-mar25",
+      "lastmod": "2026-10-23T18:22:54.323Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-may23",
+      "lastmod": "2026-11-19T18:22:30.930Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-may24",
+      "lastmod": "2026-10-23T18:22:54.633Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-may25",
+      "lastmod": "2026-10-23T18:22:54.441Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-nov22",
+      "lastmod": "2026-11-19T18:22:31.251Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-nov23",
+      "lastmod": "2026-10-23T18:22:54.663Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-nov24",
+      "lastmod": "2026-08-15T18:18:12.734Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-oct23",
+      "lastmod": "2026-10-23T18:22:55.027Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-oct24",
+      "lastmod": "2026-08-15T18:18:12.929Z"
+    },
+    {
+      "url": "https://devin.ai/blog/changelist-sep24",
+      "lastmod": "2026-10-23T18:22:55.240Z"
+    },
+    {
+      "url": "https://devin.ai/blog/chatgpt-and-copilots-fundamental-flaw",
+      "lastmod": "2026-11-19T18:22:31.888Z"
+    },
+    {
+      "url": "https://devin.ai/blog/claude-fable-5-2",
+      "lastmod": "2026-11-10T00:23:26.637Z"
+    },
+    {
+      "url": "https://devin.ai/blog/claude-fable-5-available-in-devin",
+      "lastmod": "2026-08-24T18:19:00.675Z"
+    },
+    {
+      "url": "https://devin.ai/blog/claude-haiku-5-5",
+      "lastmod": "2026-10-28T18:22:46.219Z"
+    },
+    {
+      "url": "https://devin.ai/blog/claude-mythos-5-2-security",
+      "lastmod": "2026-11-11T00:23:06.453Z"
+    },
+    {
+      "url": "https://devin.ai/blog/claude-opus-5",
+      "lastmod": "2026-08-24T18:19:00.598Z"
+    },
+    {
+      "url": "https://devin.ai/blog/claude-opus-5-5",
+      "lastmod": "2026-09-22T18:18:36.649Z"
+    },
+    {
+      "url": "https://devin.ai/blog/claude-sonnet-5",
+      "lastmod": "2026-08-24T18:19:00.796Z"
+    },
+    {
+      "url": "https://devin.ai/blog/claude-sonnet-5-5",
+      "lastmod": "2026-10-28T18:22:46.444Z"
+    },
+    {
+      "url": "https://devin.ai/blog/clearwater-analytics-case-study",
+      "lastmod": "2026-08-15T18:18:13.238Z"
+    },
+    {
+      "url": "https://devin.ai/blog/code-assistant-comparison-copilot-tabnine-ghostwriter-codeium",
+      "lastmod": "2026-11-19T18:22:32.793Z"
+    },
+    {
+      "url": "https://devin.ai/blog/code-llm-eval-why-you-should-not-trust-all-the-numbers-you-see",
+      "lastmod": "2026-08-15T18:18:13.330Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-better-chat",
+      "lastmod": "2026-10-23T18:22:56.551Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-chrome-extension-launch",
+      "lastmod": "2026-11-19T18:22:33.024Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-command-improvement-case-study",
+      "lastmod": "2026-10-23T18:22:56.629Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-command-launch-announcement",
+      "lastmod": "2026-08-15T18:18:13.580Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-context-pinning-launch",
+      "lastmod": "2026-10-23T18:22:57.032Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-copilot-alternative-in-databricks-notebooks",
+      "lastmod": "2026-11-19T18:22:33.383Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-copilot-alternative-in-emacs",
+      "lastmod": "2026-11-19T18:22:33.469Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-copilot-alternative-in-vim",
+      "lastmod": "2026-11-19T18:22:33.514Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-copilot-alternative-in-visual-studio-sublime-eclipse",
+      "lastmod": "2026-11-19T18:22:33.540Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-cultural-principles",
+      "lastmod": "2026-08-15T18:18:14.042Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-culture-be-valuable-not-right",
+      "lastmod": "2026-08-15T18:18:13.973Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-dream-bigger",
+      "lastmod": "2026-10-23T18:22:57.492Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-for-enterprises",
+      "lastmod": "2026-08-15T18:18:13.947Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-forbes-ai-50",
+      "lastmod": "2026-08-15T18:18:14.058Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-helps-onboarding",
+      "lastmod": "2026-08-15T18:18:14.105Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-in-jupyter-notebooks",
+      "lastmod": "2026-11-19T18:22:34.327Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-is-soc2-compliant",
+      "lastmod": "2026-08-15T18:18:14.273Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-is-soc2-type2-compliant",
+      "lastmod": "2026-08-15T18:18:14.286Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-live",
+      "lastmod": "2026-10-23T18:22:58.259Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-prototype-features",
+      "lastmod": "2026-08-15T18:18:14.321Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-smart-paste",
+      "lastmod": "2026-10-23T18:22:58.508Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-stack-overflow-developer-survey-2024",
+      "lastmod": "2026-08-15T18:18:14.578Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-stack-overflow-pulse-survey",
+      "lastmod": "2026-08-15T18:18:14.560Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-teams-launch",
+      "lastmod": "2026-08-15T18:18:14.641Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-truly-enterprise-ready",
+      "lastmod": "2026-10-23T18:22:58.935Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codeium-vs-codium-ai",
+      "lastmod": "2026-08-15T18:18:14.590Z"
+    },
+    {
+      "url": "https://devin.ai/blog/codesandbox-codeium-partnership-announcement",
+      "lastmod": "2026-10-23T18:22:59.067Z"
+    },
+    {
+      "url": "https://devin.ai/blog/cognition-mckinsey-alliance",
+      "lastmod": "2026-11-16T18:23:17.520Z"
+    },
+    {
+      "url": "https://devin.ai/blog/cognition-windsurf-il6",
+      "lastmod": "2026-08-15T18:18:14.860Z"
+    },
+    {
+      "url": "https://devin.ai/blog/context-aware-everything-more-advanced-realtime-context-than-github-copilot",
+      "lastmod": "2026-10-23T18:22:59.429Z"
+    },
+    {
+      "url": "https://devin.ai/blog/copilot-for-x-learnings",
+      "lastmod": "2026-11-19T18:22:35.598Z"
+    },
+    {
+      "url": "https://devin.ai/blog/copilot-trains-on-gpl-codeium-does-not",
+      "lastmod": "2026-10-23T18:22:59.700Z"
+    },
+    {
+      "url": "https://devin.ai/blog/deepseek-r1-and-o3-mini-available-in-windsurf",
+      "lastmod": "2026-08-15T18:18:15.000Z"
+    },
+    {
+      "url": "https://devin.ai/blog/devin-apps",
+      "lastmod": "2026-11-15T18:23:22.560Z"
+    },
+    {
+      "url": "https://devin.ai/blog/devin-cloud-in-your-terminal",
+      "lastmod": "2026-10-23T18:22:59.779Z"
+    },
+    {
+      "url": "https://devin.ai/blog/devin-for-databricks-migrations",
+      "lastmod": "2026-11-20T00:22:38.114Z"
+    },
+    {
+      "url": "https://devin.ai/blog/devin-for-mongodb-modernizations",
+      "lastmod": "2026-11-09T18:22:55.595Z"
+    },
+    {
+      "url": "https://devin.ai/blog/devin-gets-a-mac",
+      "lastmod": "2026-10-23T18:22:59.862Z"
+    },
+    {
+      "url": "https://devin.ai/blog/devin-in-pylon",
+      "lastmod": "2026-10-28T18:22:50.579Z"
+    },
+    {
+      "url": "https://devin.ai/blog/devin-review-2",
+      "lastmod": "2026-11-19T00:24:12.878Z"
+    },
+    {
+      "url": "https://devin.ai/blog/devin-review-windsurf",
+      "lastmod": "2026-08-15T18:18:15.085Z"
+    },
+    {
+      "url": "https://devin.ai/blog/devin-security-2",
+      "lastmod": "2026-11-17T18:22:36.660Z"
+    },
+    {
+      "url": "https://devin.ai/blog/devin-teams-plan",
+      "lastmod": "2026-11-13T00:23:39.319Z"
+    },
+    {
+      "url": "https://devin.ai/blog/devins-slack-etiquette",
+      "lastmod": "2026-10-23T18:23:00.477Z"
+    },
+    {
+      "url": "https://devin.ai/blog/drw-case-study",
+      "lastmod": "2026-10-23T18:23:00.498Z"
+    },
+    {
+      "url": "https://devin.ai/blog/eclipse-codeium-chat-announcement",
+      "lastmod": "2026-10-23T18:23:00.340Z"
+    },
+    {
+      "url": "https://devin.ai/blog/efficiency-based-cost-controls",
+      "lastmod": "2026-10-28T18:22:50.937Z"
+    },
+    {
+      "url": "https://devin.ai/blog/fable-5-1",
+      "lastmod": "2026-09-02T00:18:21.597Z"
+    },
+    {
+      "url": "https://devin.ai/blog/fedramp-certification",
+      "lastmod": "2026-08-15T18:18:15.183Z"
+    },
+    {
+      "url": "https://devin.ai/blog/forge-deprecation",
+      "lastmod": "2026-10-23T18:23:00.912Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gartner-codeium-magic-quadrant-critical-capabilities",
+      "lastmod": "2026-10-23T18:23:01.190Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gartner-windsurf-cognition-magic-quadrant-ai-coding-assistants",
+      "lastmod": "2026-08-15T18:18:15.359Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gemini-31-pro",
+      "lastmod": "2026-08-15T18:18:15.453Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gemini-37-flash",
+      "lastmod": "2026-08-24T18:19:03.651Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gemini-4-argon",
+      "lastmod": "2026-10-28T18:22:51.580Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gemini-4-carbon",
+      "lastmod": "2026-11-10T18:23:27.774Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gemini-4-hydrogen",
+      "lastmod": "2026-11-13T00:23:39.131Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gemini-4-neon",
+      "lastmod": "2026-11-20T00:23:05.877Z"
+    },
+    {
+      "url": "https://devin.ai/blog/github-copilot-enterprise-review",
+      "lastmod": "2026-08-15T18:18:15.639Z"
+    },
+    {
+      "url": "https://devin.ai/blog/github-copilot-security-scanning-does-not-work",
+      "lastmod": "2026-11-19T06:23:06.079Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gitlab-ai-review",
+      "lastmod": "2026-10-23T18:23:01.960Z"
+    },
+    {
+      "url": "https://devin.ai/blog/glm-5-minimax-m25",
+      "lastmod": "2026-08-15T18:18:15.665Z"
+    },
+    {
+      "url": "https://devin.ai/blog/golden-metrics-characters-per-opportunity-percentage-code-written",
+      "lastmod": "2026-08-15T18:18:15.746Z"
+    },
+    {
+      "url": "https://devin.ai/blog/google-gemini-codeassist-review",
+      "lastmod": "2026-10-23T18:23:02.117Z"
+    },
+    {
+      "url": "https://devin.ai/blog/governing-ai-agents-at-scale-with-blackrock",
+      "lastmod": "2026-09-09T18:18:51.407Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gpt-5-1",
+      "lastmod": "2026-08-15T18:18:15.871Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gpt-5-2",
+      "lastmod": "2026-08-15T18:18:15.955Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gpt-5-2-codex",
+      "lastmod": "2026-08-15T18:18:15.904Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gpt-5-6",
+      "lastmod": "2026-08-24T18:19:04.251Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gpt-5-6-sol-price-drop",
+      "lastmod": "2026-08-24T18:19:04.314Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gpt-5-6-sol-promo",
+      "lastmod": "2026-08-24T18:19:04.365Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gpt-53-codex-spark",
+      "lastmod": "2026-08-15T18:18:16.039Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gpt-54",
+      "lastmod": "2026-08-15T18:18:16.054Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gpt-6-1-sol",
+      "lastmod": "2026-10-28T18:22:53.244Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gpt-6-astra",
+      "lastmod": "2026-09-05T00:18:59.617Z"
+    },
+    {
+      "url": "https://devin.ai/blog/gpt-6-sol-luna",
+      "lastmod": "2026-09-23T00:18:16.720Z"
+    },
+    {
+      "url": "https://devin.ai/blog/grok-4-6",
+      "lastmod": "2026-08-24T18:19:04.501Z"
+    },
+    {
+      "url": "https://devin.ai/blog/grok-4-7",
+      "lastmod": "2026-09-22T00:18:42.307Z"
+    },
+    {
+      "url": "https://devin.ai/blog/hierarchical-budgets",
+      "lastmod": "2026-11-06T06:23:04.876Z"
+    },
+    {
+      "url": "https://devin.ai/blog/how-is-codeium-free",
+      "lastmod": "2026-11-19T18:22:40.028Z"
+    },
+    {
+      "url": "https://devin.ai/blog/how-to-make-ai-ux-your-moat",
+      "lastmod": "2026-11-19T18:22:39.975Z"
+    },
+    {
+      "url": "https://devin.ai/blog/how-we-think-of-ai-product-development",
+      "lastmod": "2026-08-15T18:18:16.328Z"
+    },
+    {
+      "url": "https://devin.ai/blog/human-tool-interface",
+      "lastmod": "2026-08-15T18:18:16.366Z"
+    },
+    {
+      "url": "https://devin.ai/blog/hybrid-deployment",
+      "lastmod": "2026-08-15T18:18:16.343Z"
+    },
+    {
+      "url": "https://devin.ai/blog/inline-fim-code-suggestions",
+      "lastmod": "2026-10-23T18:23:04.156Z"
+    },
+    {
+      "url": "https://devin.ai/blog/introducing-at-mentions",
+      "lastmod": "2026-10-23T18:23:04.191Z"
+    },
+    {
+      "url": "https://devin.ai/blog/introducing-code-scans",
+      "lastmod": "2026-09-17T00:18:13.684Z"
+    },
+    {
+      "url": "https://devin.ai/blog/introducing-devin-bots",
+      "lastmod": "2026-11-19T06:23:08.773Z"
+    },
+    {
+      "url": "https://devin.ai/blog/introducing-devin-oncall",
+      "lastmod": "2026-10-28T18:22:54.542Z"
+    },
+    {
+      "url": "https://devin.ai/blog/introducing-devin-outposts",
+      "lastmod": "2026-10-23T18:23:04.914Z"
+    },
+    {
+      "url": "https://devin.ai/blog/introducing-pr-stacks",
+      "lastmod": "2026-08-24T18:19:05.188Z"
+    },
+    {
+      "url": "https://devin.ai/blog/is-your-company-banning-gen-ai",
+      "lastmod": "2026-11-19T18:22:41.054Z"
+    },
+    {
+      "url": "https://devin.ai/blog/jetbrains-codeium-chat-announcement",
+      "lastmod": "2026-10-23T18:23:04.776Z"
+    },
+    {
+      "url": "https://devin.ai/blog/jetbrains-codeium-command-launch",
+      "lastmod": "2026-10-23T18:23:05.189Z"
+    },
+    {
+      "url": "https://devin.ai/blog/jpmc-codeium-hall-of-innovation",
+      "lastmod": "2026-08-15T18:18:16.803Z"
+    },
+    {
+      "url": "https://devin.ai/blog/kimi-k27-glm-52-devin-desktop",
+      "lastmod": "2026-08-24T18:19:05.374Z"
+    },
+    {
+      "url": "https://devin.ai/blog/kimi-k3",
+      "lastmod": "2026-08-24T18:19:05.487Z"
+    },
+    {
+      "url": "https://devin.ai/blog/latency-the-ultimate-constraint",
+      "lastmod": "2026-08-15T18:18:16.978Z"
+    },
+    {
+      "url": "https://devin.ai/blog/ltm-cognition-partnership",
+      "lastmod": "2026-11-09T18:23:21.607Z"
+    },
+    {
+      "url": "https://devin.ai/blog/memory-and-dreaming",
+      "lastmod": "2026-10-28T18:22:55.325Z"
+    },
+    {
+      "url": "https://devin.ai/blog/mercado-libre-case-study",
+      "lastmod": "2026-08-15T18:18:16.999Z"
+    },
+    {
+      "url": "https://devin.ai/blog/microsoft-teams-and-microsoft-365",
+      "lastmod": "2026-09-25T00:18:26.838Z"
+    },
+    {
+      "url": "https://devin.ai/blog/mongodb-codeium-partnership-announcement",
+      "lastmod": "2026-10-23T18:23:05.939Z"
+    },
+    {
+      "url": "https://devin.ai/blog/more-efficient-devin",
+      "lastmod": "2026-10-28T18:22:55.784Z"
+    },
+    {
+      "url": "https://devin.ai/blog/nginx2root-java4shell-threats",
+      "lastmod": "2026-11-20T00:23:05.982Z"
+    },
+    {
+      "url": "https://devin.ai/blog/one-million-codeium-downloads",
+      "lastmod": "2026-08-15T18:18:17.089Z"
+    },
+    {
+      "url": "https://devin.ai/blog/opus-45",
+      "lastmod": "2026-08-15T18:18:17.080Z"
+    },
+    {
+      "url": "https://devin.ai/blog/opus-46",
+      "lastmod": "2026-08-15T18:18:17.271Z"
+    },
+    {
+      "url": "https://devin.ai/blog/opus-46-fast",
+      "lastmod": "2026-08-15T18:18:17.315Z"
+    },
+    {
+      "url": "https://devin.ai/blog/opus-47-fast",
+      "lastmod": "2026-08-15T18:18:17.257Z"
+    },
+    {
+      "url": "https://devin.ai/blog/our-brand",
+      "lastmod": "2026-10-23T18:23:06.592Z"
+    },
+    {
+      "url": "https://devin.ai/blog/our-commitment-cognition-partnership",
+      "lastmod": "2026-08-15T18:18:17.338Z"
+    },
+    {
+      "url": "https://devin.ai/blog/our-model-strategy",
+      "lastmod": "2026-08-15T18:18:17.407Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/10",
+      "lastmod": "2026-11-20T00:22:45.306Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/11",
+      "lastmod": "2026-11-20T00:22:45.277Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/12",
+      "lastmod": "2026-11-20T00:22:45.412Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/13",
+      "lastmod": "2026-11-20T00:22:45.543Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/14",
+      "lastmod": "2026-11-20T00:22:45.822Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/15",
+      "lastmod": "2026-11-20T00:22:45.974Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/16",
+      "lastmod": "2026-11-20T00:22:46.007Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/17",
+      "lastmod": "2026-11-20T00:22:46.072Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/18",
+      "lastmod": "2026-11-20T00:22:46.216Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/19",
+      "lastmod": "2026-11-20T00:22:46.243Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/2",
+      "lastmod": "2026-11-20T00:22:46.630Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/20",
+      "lastmod": "2026-11-20T00:22:46.672Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/3",
+      "lastmod": "2026-11-20T00:22:46.764Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/4",
+      "lastmod": "2026-11-20T00:22:46.840Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/5",
+      "lastmod": "2026-11-20T00:22:46.991Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/6",
+      "lastmod": "2026-11-20T00:22:46.959Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/7",
+      "lastmod": "2026-11-20T00:22:47.279Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/8",
+      "lastmod": "2026-11-20T00:22:47.319Z"
+    },
+    {
+      "url": "https://devin.ai/blog/page/9",
+      "lastmod": "2026-11-20T00:22:47.457Z"
+    },
+    {
+      "url": "https://devin.ai/blog/percentage-code-written",
+      "lastmod": "2026-08-15T18:18:18.370Z"
+    },
+    {
+      "url": "https://devin.ai/blog/personalization-context-awareness-vs-customer-specific-finetuning",
+      "lastmod": "2026-08-15T18:18:18.416Z"
+    },
+    {
+      "url": "https://devin.ai/blog/pricing-v2",
+      "lastmod": "2026-10-23T18:23:09.265Z"
+    },
+    {
+      "url": "https://devin.ai/blog/pricing-windsurf",
+      "lastmod": "2026-10-23T18:23:09.197Z"
+    },
+    {
+      "url": "https://devin.ai/blog/pro-tier-launch",
+      "lastmod": "2026-10-23T18:23:09.527Z"
+    },
+    {
+      "url": "https://devin.ai/blog/productionizing-context-aware-everything",
+      "lastmod": "2026-08-15T18:18:18.576Z"
+    },
+    {
+      "url": "https://devin.ai/blog/queued-messages",
+      "lastmod": "2026-10-23T18:23:09.662Z"
+    },
+    {
+      "url": "https://devin.ai/blog/rebuilding-devins-chat-renderer",
+      "lastmod": "2026-08-26T18:19:59.258Z"
+    },
+    {
+      "url": "https://devin.ai/blog/remote-indexing-multirepo-announcement",
+      "lastmod": "2026-10-23T18:23:09.855Z"
+    },
+    {
+      "url": "https://devin.ai/blog/security-in-devin-review",
+      "lastmod": "2026-08-24T18:19:07.918Z"
+    },
+    {
+      "url": "https://devin.ai/blog/security-swarm-eval",
+      "lastmod": "2026-08-24T18:19:07.786Z"
+    },
+    {
+      "url": "https://devin.ai/blog/self-hosted-deployment-maintenance-mode",
+      "lastmod": "2026-08-15T18:18:18.863Z"
+    },
+    {
+      "url": "https://devin.ai/blog/series-b-annoucement",
+      "lastmod": "2026-08-15T18:18:18.910Z"
+    },
+    {
+      "url": "https://devin.ai/blog/series-c-annoucement",
+      "lastmod": "2026-08-15T18:18:18.979Z"
+    },
+    {
+      "url": "https://devin.ai/blog/sign-in-with-chatgpt",
+      "lastmod": "2026-10-28T18:23:00.265Z"
+    },
+    {
+      "url": "https://devin.ai/blog/sonnet-46",
+      "lastmod": "2026-08-15T18:18:18.988Z"
+    },
+    {
+      "url": "https://devin.ai/blog/supercomplete-launch",
+      "lastmod": "2026-10-23T18:23:10.783Z"
+    },
+    {
+      "url": "https://devin.ai/blog/swe-1-5",
+      "lastmod": "2026-08-15T18:18:19.122Z"
+    },
+    {
+      "url": "https://devin.ai/blog/termium-codeium-in-terminal-launch",
+      "lastmod": "2026-10-23T18:23:10.873Z"
+    },
+    {
+      "url": "https://devin.ai/blog/the-art-of-analytics",
+      "lastmod": "2026-10-23T18:23:10.985Z"
+    },
+    {
+      "url": "https://devin.ai/blog/update-to-free-plan",
+      "lastmod": "2026-10-23T18:23:11.293Z"
+    },
+    {
+      "url": "https://devin.ai/blog/user-analytics-launch",
+      "lastmod": "2026-11-19T18:22:47.466Z"
+    },
+    {
+      "url": "https://devin.ai/blog/user-personalization-for-llms",
+      "lastmod": "2026-11-19T18:22:47.537Z"
+    },
+    {
+      "url": "https://devin.ai/blog/using-code-syntax-parsing-for-generative-ai",
+      "lastmod": "2026-11-19T18:22:47.695Z"
+    },
+    {
+      "url": "https://devin.ai/blog/visual-studio-codeium-chat-announcement",
+      "lastmod": "2026-10-23T18:23:11.498Z"
+    },
+    {
+      "url": "https://devin.ai/blog/vmware-codeium-announcement",
+      "lastmod": "2026-08-15T18:18:19.514Z"
+    },
+    {
+      "url": "https://devin.ai/blog/vulnerability-fixes-plugin",
+      "lastmod": "2026-10-28T18:23:01.188Z"
+    },
+    {
+      "url": "https://devin.ai/blog/what-github-copilot-lacks-finetuning-on-your-private-code",
+      "lastmod": "2026-10-23T18:23:11.955Z"
+    },
+    {
+      "url": "https://devin.ai/blog/what-is-an-agent",
+      "lastmod": "2026-10-23T18:23:12.023Z"
+    },
+    {
+      "url": "https://devin.ai/blog/what-to-know-about-the-context-going-into-your-llm",
+      "lastmod": "2026-08-15T18:18:19.842Z"
+    },
+    {
+      "url": "https://devin.ai/blog/what-we-think-of-2023q4-ai-announcements",
+      "lastmod": "2026-10-23T18:23:12.180Z"
+    },
+    {
+      "url": "https://devin.ai/blog/what-will-hbs-write",
+      "lastmod": "2026-08-15T18:18:19.781Z"
+    },
+    {
+      "url": "https://devin.ai/blog/what-you-actually-get-and-dont-get-with-github-copilot-for-business",
+      "lastmod": "2026-08-15T18:18:19.815Z"
+    },
+    {
+      "url": "https://devin.ai/blog/why-code-completion-needs-fill-in-the-middle",
+      "lastmod": "2026-11-19T18:22:48.440Z"
+    },
+    {
+      "url": "https://devin.ai/blog/why-we-built-windsurf",
+      "lastmod": "2026-10-23T18:23:12.721Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-2-0",
+      "lastmod": "2026-10-23T18:23:12.742Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-adaptive",
+      "lastmod": "2026-08-15T18:18:20.060Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-arena-mode-leaderboard",
+      "lastmod": "2026-08-15T18:18:20.222Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-codeium-forbes-ai50",
+      "lastmod": "2026-10-23T18:23:13.179Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-inflection-government",
+      "lastmod": "2026-10-23T18:23:13.232Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-is-now-devin-desktop",
+      "lastmod": "2026-08-24T18:19:09.460Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-launch",
+      "lastmod": "2026-10-23T18:23:13.451Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-next",
+      "lastmod": "2026-08-15T18:18:20.414Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-pricing-plans",
+      "lastmod": "2026-08-15T18:18:20.403Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-rebrand-announcement",
+      "lastmod": "2026-08-15T18:18:20.426Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-tab-2",
+      "lastmod": "2026-08-15T18:18:20.441Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-1",
+      "lastmod": "2026-10-23T18:23:13.744Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-10-browser",
+      "lastmod": "2026-10-23T18:23:14.050Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-10-planning-mode",
+      "lastmod": "2026-10-23T18:23:14.175Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-10-ux-enterprise",
+      "lastmod": "2026-10-23T18:23:14.020Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-11",
+      "lastmod": "2026-10-23T18:23:14.233Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-12",
+      "lastmod": "2026-10-23T18:23:14.291Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-13",
+      "lastmod": "2026-10-23T18:23:14.477Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-14",
+      "lastmod": "2026-08-15T18:18:20.916Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-2",
+      "lastmod": "2026-10-23T18:23:14.873Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-3",
+      "lastmod": "2026-10-23T18:23:14.852Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-4",
+      "lastmod": "2026-10-23T18:23:14.616Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-5",
+      "lastmod": "2026-10-23T18:23:14.804Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-6",
+      "lastmod": "2026-10-23T18:23:15.188Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-7",
+      "lastmod": "2026-10-23T18:23:15.252Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-8-cascade-customization-features",
+      "lastmod": "2026-10-23T18:23:15.311Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-8-teams-and-enterprise",
+      "lastmod": "2026-10-23T18:23:15.650Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-8-ux-features-and-plugins",
+      "lastmod": "2026-10-23T18:23:15.475Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurf-wave-9-swe-1",
+      "lastmod": "2026-10-23T18:23:15.436Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurfs-next-chapter",
+      "lastmod": "2026-08-15T18:18:21.357Z"
+    },
+    {
+      "url": "https://devin.ai/blog/windsurfs-next-stage",
+      "lastmod": "2026-08-15T18:18:21.470Z"
+    },
+    {
+      "url": "https://devin.ai/blog/work-at-little-tech-codeium",
+      "lastmod": "2026-08-15T18:18:21.609Z"
+    },
+    {
+      "url": "https://devin.ai/blog/wwt-case-study",
+      "lastmod": "2026-08-15T18:18:21.680Z"
+    },
+    {
+      "url": "https://devin.ai/blog/zillow-codeium-case-study",
+      "lastmod": "2026-08-15T18:18:21.671Z"
+    },
+    {
+      "url": "https://devin.ai/bots",
+      "lastmod": "2026-11-19T06:23:19.575Z"
+    },
+    {
+      "url": "https://devin.ai/brand",
+      "lastmod": "2026-11-19T18:22:52.962Z"
+    },
+    {
+      "url": "https://devin.ai/cli",
+      "lastmod": "2026-09-11T18:18:37.371Z"
+    },
+    {
+      "url": "https://devin.ai/cloud",
+      "lastmod": "2026-11-18T00:22:51.532Z"
+    },
+    {
+      "url": "https://devin.ai/community",
+      "lastmod": "2026-11-19T18:22:53.237Z"
+    },
+    {
+      "url": "https://devin.ai/contact",
+      "lastmod": "2026-11-19T18:22:53.273Z"
+    },
+    {
+      "url": "https://devin.ai/cost-controls",
+      "lastmod": "2026-11-19T18:22:20.319Z"
+    },
+    {
+      "url": "https://devin.ai/customers",
+      "lastmod": "2026-11-20T18:22:37.252Z"
+    },
+    {
+      "url": "https://devin.ai/customers/access-group",
+      "lastmod": "2026-11-18T00:22:51.869Z"
+    },
+    {
+      "url": "https://devin.ai/customers/ahead",
+      "lastmod": "2026-11-18T00:22:51.958Z"
+    },
+    {
+      "url": "https://devin.ai/customers/airbyte",
+      "lastmod": "2026-11-18T00:22:51.911Z"
+    },
+    {
+      "url": "https://devin.ai/customers/angellist",
+      "lastmod": "2026-11-18T00:22:52.057Z"
+    },
+    {
+      "url": "https://devin.ai/customers/angellist-oncall",
+      "lastmod": "2026-11-18T00:22:52.163Z"
+    },
+    {
+      "url": "https://devin.ai/customers/basis",
+      "lastmod": "2026-11-18T00:22:52.183Z"
+    },
+    {
+      "url": "https://devin.ai/customers/bilt",
+      "lastmod": "2026-11-18T00:22:52.399Z"
+    },
+    {
+      "url": "https://devin.ai/customers/comarch",
+      "lastmod": "2026-11-18T00:22:52.521Z"
+    },
+    {
+      "url": "https://devin.ai/customers/compiledhealth",
+      "lastmod": "2026-11-18T00:22:52.579Z"
+    },
+    {
+      "url": "https://devin.ai/customers/comun",
+      "lastmod": "2026-11-18T00:22:52.675Z"
+    },
+    {
+      "url": "https://devin.ai/customers/crosby",
+      "lastmod": "2026-11-18T00:22:52.739Z"
+    },
+    {
+      "url": "https://devin.ai/customers/crossmint",
+      "lastmod": "2026-11-18T00:22:52.800Z"
+    },
+    {
+      "url": "https://devin.ai/customers/ebanx",
+      "lastmod": "2026-11-18T00:22:52.950Z"
+    },
+    {
+      "url": "https://devin.ai/customers/eight-sleep",
+      "lastmod": "2026-11-18T00:22:53.141Z"
+    },
+    {
+      "url": "https://devin.ai/customers/endava",
+      "lastmod": "2026-11-18T00:22:53.097Z"
+    },
+    {
+      "url": "https://devin.ai/customers/eon",
+      "lastmod": "2026-11-18T00:22:53.243Z"
+    },
+    {
+      "url": "https://devin.ai/customers/evinova",
+      "lastmod": "2026-11-18T00:22:53.276Z"
+    },
+    {
+      "url": "https://devin.ai/customers/exa",
+      "lastmod": "2026-11-18T00:22:53.439Z"
+    },
+    {
+      "url": "https://devin.ai/customers/fefundinfo",
+      "lastmod": "2026-11-18T00:22:53.527Z"
+    },
+    {
+      "url": "https://devin.ai/customers/finch",
+      "lastmod": "2026-11-18T00:22:53.666Z"
+    },
+    {
+      "url": "https://devin.ai/customers/geaerospace",
+      "lastmod": "2026-11-18T00:22:53.734Z"
+    },
+    {
+      "url": "https://devin.ai/customers/gumroad",
+      "lastmod": "2026-11-18T00:22:53.902Z"
+    },
+    {
+      "url": "https://devin.ai/customers/hamming",
+      "lastmod": "2026-11-18T00:22:53.856Z"
+    },
+    {
+      "url": "https://devin.ai/customers/hippo",
+      "lastmod": "2026-11-18T00:22:53.988Z"
+    },
+    {
+      "url": "https://devin.ai/customers/itau",
+      "lastmod": "2026-11-18T00:22:54.326Z"
+    },
+    {
+      "url": "https://devin.ai/customers/latent",
+      "lastmod": "2026-11-18T00:22:54.454Z"
+    },
+    {
+      "url": "https://devin.ai/customers/linktree",
+      "lastmod": "2026-11-18T00:22:54.285Z"
+    },
+    {
+      "url": "https://devin.ai/customers/litera",
+      "lastmod": "2026-11-18T00:22:54.509Z"
+    },
+    {
+      "url": "https://devin.ai/customers/melius",
+      "lastmod": "2026-11-18T00:22:54.394Z"
+    },
+    {
+      "url": "https://devin.ai/customers/mercor",
+      "lastmod": "2026-11-18T00:22:54.475Z"
+    },
+    {
+      "url": "https://devin.ai/customers/modal",
+      "lastmod": "2026-11-18T00:22:54.807Z"
+    },
+    {
+      "url": "https://devin.ai/customers/nubank",
+      "lastmod": "2026-11-18T00:22:54.935Z"
+    },
+    {
+      "url": "https://devin.ai/customers/ramp",
+      "lastmod": "2026-11-18T00:22:54.974Z"
+    },
+    {
+      "url": "https://devin.ai/customers/reducto",
+      "lastmod": "2026-11-18T00:22:55.017Z"
+    },
+    {
+      "url": "https://devin.ai/customers/ripple",
+      "lastmod": "2026-11-18T00:22:55.052Z"
+    },
+    {
+      "url": "https://devin.ai/customers/rohlikgroup",
+      "lastmod": "2026-11-18T00:22:55.083Z"
+    },
+    {
+      "url": "https://devin.ai/customers/rvtech",
+      "lastmod": "2026-11-18T00:22:55.508Z"
+    },
+    {
+      "url": "https://devin.ai/customers/tavrn",
+      "lastmod": "2026-11-18T00:22:55.658Z"
+    },
+    {
+      "url": "https://devin.ai/customers/thecitationgroup",
+      "lastmod": "2026-11-18T00:22:55.706Z"
+    },
+    {
+      "url": "https://devin.ai/customers/wayfair",
+      "lastmod": "2026-11-12T12:23:04.335Z"
+    },
+    {
+      "url": "https://devin.ai/customers/wpp-enterprise-solutions",
+      "lastmod": "2026-11-18T00:22:55.610Z"
+    },
+    {
+      "url": "https://devin.ai/demo",
+      "lastmod": "2026-11-19T18:22:57.602Z"
+    },
+    {
+      "url": "https://devin.ai/desktop",
+      "lastmod": "2026-11-21T06:23:06.230Z"
+    },
+    {
+      "url": "https://devin.ai/devincon26",
+      "lastmod": "2026-10-21T00:21:56.905Z"
+    },
+    {
+      "url": "https://devin.ai/download",
+      "lastmod": "2026-11-18T00:22:55.815Z"
+    },
+    {
+      "url": "https://devin.ai/enterprise",
+      "lastmod": "2026-11-19T18:22:57.904Z"
+    },
+    {
+      "url": "https://devin.ai/financial-services",
+      "lastmod": "2026-11-19T18:22:58.030Z"
+    },
+    {
+      "url": "https://devin.ai/government",
+      "lastmod": "2026-11-18T00:22:56.170Z"
+    },
+    {
+      "url": "https://devin.ai/guarantee",
+      "lastmod": "2026-11-19T18:22:58.358Z"
+    },
+    {
+      "url": "https://devin.ai/integrations/pylon",
+      "lastmod": "2026-11-18T00:22:21.552Z"
+    },
+    {
+      "url": "https://devin.ai/ja",
+      "lastmod": "2026-10-03T12:21:45.848Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog",
+      "lastmod": "2026-11-20T00:23:03.775Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/claude-haiku-5-5",
+      "lastmod": "2026-10-28T18:23:12.028Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/claude-sonnet-5-5",
+      "lastmod": "2026-10-28T18:23:12.727Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/cognizant",
+      "lastmod": "2026-10-28T00:23:16.094Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/devin-apps",
+      "lastmod": "2026-11-15T18:23:48.646Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/devin-for-databricks-migrations",
+      "lastmod": "2026-11-20T00:23:05.951Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/devin-for-mongodb-modernizations",
+      "lastmod": "2026-10-28T18:23:12.614Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/devin-in-pylon",
+      "lastmod": "2026-10-28T18:23:11.913Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/devin-review-2",
+      "lastmod": "2026-11-06T12:23:16.005Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/devin-security-2",
+      "lastmod": "2026-11-17T18:22:58.211Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/devincon-2026-insourcing-panel",
+      "lastmod": "2026-11-12T18:23:32.890Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/devincon-2026-mufg-esmart-insourcing",
+      "lastmod": "2026-11-12T18:23:32.826Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/devincon-2026-works-applications-modernization",
+      "lastmod": "2026-11-12T18:23:32.794Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/efficiency-based-cost-controls",
+      "lastmod": "2026-10-28T18:23:11.641Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/frontier-code-2.0",
+      "lastmod": "2026-11-02T18:25:01.911Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/gemini-4-argon",
+      "lastmod": "2026-10-28T18:23:12.081Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/gpt-6-1-sol",
+      "lastmod": "2026-10-28T18:23:12.436Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/hierarchical-budgets",
+      "lastmod": "2026-11-06T06:23:25.503Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/infosys",
+      "lastmod": "2026-10-28T00:23:16.285Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/introducing-devin-bots",
+      "lastmod": "2026-11-19T06:23:31.224Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/introducing-devin-oncall",
+      "lastmod": "2026-10-28T18:23:11.833Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/memory-and-dreaming",
+      "lastmod": "2026-10-28T18:23:12.288Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/more-efficient-devin",
+      "lastmod": "2026-10-28T18:23:12.882Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/nginx2root-java4shell-threats",
+      "lastmod": "2026-11-20T00:23:06.070Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/practical-guide-to-security-november-2026",
+      "lastmod": "2026-11-06T06:23:25.664Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/series-e",
+      "lastmod": "2026-11-17T12:22:59.565Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/sign-in-with-chatgpt",
+      "lastmod": "2026-10-28T18:23:12.678Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/swe-2-flash",
+      "lastmod": "2026-11-18T00:23:00.767Z"
+    },
+    {
+      "url": "https://devin.ai/ja/blog/vulnerability-fixes-plugin",
+      "lastmod": "2026-10-28T18:23:11.320Z"
+    },
+    {
+      "url": "https://devin.ai/ja/customers/ai-inside",
+      "lastmod": "2026-10-28T00:23:16.557Z"
+    },
+    {
+      "url": "https://devin.ai/ja/customers/dena",
+      "lastmod": "2026-10-28T00:23:16.531Z"
+    },
+    {
+      "url": "https://devin.ai/ja/customers/mhi",
+      "lastmod": "2026-10-28T18:23:11.354Z"
+    },
+    {
+      "url": "https://devin.ai/jetbrains",
+      "lastmod": "2026-11-19T18:23:01.789Z"
+    },
+    {
+      "url": "https://devin.ai/leaderboard",
+      "lastmod": "2026-11-19T18:22:21.297Z"
+    },
+    {
+      "url": "https://devin.ai/mac",
+      "lastmod": "2026-11-19T18:22:19.950Z"
+    },
+    {
+      "url": "https://devin.ai/mobile",
+      "lastmod": "2026-10-29T00:23:03.922Z"
+    },
+    {
+      "url": "https://devin.ai/oncall",
+      "lastmod": "2026-11-19T18:23:02.330Z"
+    },
+    {
+      "url": "https://devin.ai/outposts",
+      "lastmod": "2026-11-19T18:22:20.550Z"
+    },
+    {
+      "url": "https://devin.ai/partners",
+      "lastmod": "2026-11-19T18:23:01.968Z"
+    },
+    {
+      "url": "https://devin.ai/partnerships/databricks",
+      "lastmod": "2026-11-19T18:23:02.063Z"
+    },
+    {
+      "url": "https://devin.ai/plugins",
+      "lastmod": "2026-11-19T18:23:02.005Z"
+    },
+    {
+      "url": "https://devin.ai/pricing",
+      "lastmod": "2026-11-25T12:22:26.776Z"
+    },
+    {
+      "url": "https://devin.ai/privacy-choices",
+      "lastmod": "2026-11-19T18:23:02.149Z"
+    },
+    {
+      "url": "https://devin.ai/security",
+      "lastmod": "2026-11-13T00:23:38.716Z"
+    },
+    {
+      "url": "https://devin.ai/security-program",
+      "lastmod": "2026-11-18T00:23:00.335Z"
+    },
+    {
+      "url": "https://devin.ai/security/contact",
+      "lastmod": "2026-11-18T00:23:00.045Z"
+    },
+    {
+      "url": "https://devin.ai/security/vulnerability-fixes",
+      "lastmod": "2026-11-18T00:23:00.077Z"
+    },
+    {
+      "url": "https://devin.ai/startups",
+      "lastmod": "2026-11-19T18:22:21.148Z"
+    },
+    {
+      "url": "https://devin.ai/support",
+      "lastmod": "2026-11-19T18:22:21.242Z"
+    },
+    {
+      "url": "https://devin.ai/switch/cursor",
+      "lastmod": "2026-11-19T18:22:21.657Z"
+    },
+    {
+      "url": "https://devin.ai/webinars/patching-critical-vulnerabilities",
+      "lastmod": "2026-11-18T00:23:00.511Z"
+    },
+    {
+      "url": "https://devin.ai/windows",
+      "lastmod": "2026-11-18T00:23:00.582Z"
+    },
+    {
+      "url": "https://devin.ai/windsurf/acceptable-use-policy",
+      "lastmod": "2026-11-19T18:22:21.730Z"
+    },
+    {
+      "url": "https://devin.ai/windsurf/dpa",
+      "lastmod": "2026-11-19T18:22:21.929Z"
+    },
+    {
+      "url": "https://devin.ai/windsurf/msa",
+      "lastmod": "2026-11-19T18:22:21.845Z"
+    }
+  ],
+  "cognition_pages": [
+    {
+      "url": "https://cognition.com",
+      "lastmod": "2026-11-19T00:24:54.666Z"
+    },
+    {
+      "url": "https://cognition.com/about",
+      "lastmod": "2026-10-31T18:23:18.715Z"
+    },
+    {
+      "url": "https://cognition.com/blog",
+      "lastmod": "2026-11-25T00:23:07.388Z"
+    },
+    {
+      "url": "https://cognition.com/blog/1b-run-rate",
+      "lastmod": "2026-10-22T18:23:34.704Z"
+    },
+    {
+      "url": "https://cognition.com/blog/ai-data-analyst",
+      "lastmod": "2026-10-22T18:23:34.730Z"
+    },
+    {
+      "url": "https://cognition.com/blog/ai-guarantee",
+      "lastmod": "2026-10-22T18:23:34.781Z"
+    },
+    {
+      "url": "https://cognition.com/blog/ai-productivity",
+      "lastmod": "2026-10-22T18:23:34.858Z"
+    },
+    {
+      "url": "https://cognition.com/blog/american-forge-fellowship",
+      "lastmod": "2026-10-22T18:23:34.896Z"
+    },
+    {
+      "url": "https://cognition.com/blog/android-emulator",
+      "lastmod": "2026-10-22T18:23:34.913Z"
+    },
+    {
+      "url": "https://cognition.com/blog/auto-triage",
+      "lastmod": "2026-10-22T18:23:34.959Z"
+    },
+    {
+      "url": "https://cognition.com/blog/aws-sca",
+      "lastmod": "2026-10-22T18:23:34.938Z"
+    },
+    {
+      "url": "https://cognition.com/blog/blockdiff",
+      "lastmod": "2026-10-22T18:23:35.013Z"
+    },
+    {
+      "url": "https://cognition.com/blog/building-in-london",
+      "lastmod": "2026-10-22T18:23:35.120Z"
+    },
+    {
+      "url": "https://cognition.com/blog/closing-the-agent-loop-devin-autofixes-review-comments",
+      "lastmod": "2026-10-22T18:23:35.060Z"
+    },
+    {
+      "url": "https://cognition.com/blog/codemaps",
+      "lastmod": "2026-10-22T18:23:35.089Z"
+    },
+    {
+      "url": "https://cognition.com/blog/coding-agents-101-the-art-of-actually-getting-things-done",
+      "lastmod": "2026-10-22T18:23:35.157Z"
+    },
+    {
+      "url": "https://cognition.com/blog/cognition-doe-genesis-mission",
+      "lastmod": "2026-10-22T18:23:35.176Z"
+    },
+    {
+      "url": "https://cognition.com/blog/cognition-for-government",
+      "lastmod": "2026-10-22T18:23:35.247Z"
+    },
+    {
+      "url": "https://cognition.com/blog/cognition-london",
+      "lastmod": "2026-10-22T18:23:35.295Z"
+    },
+    {
+      "url": "https://cognition.com/blog/cognition-open-source-initiative",
+      "lastmod": "2026-10-22T18:23:35.278Z"
+    },
+    {
+      "url": "https://cognition.com/blog/cognizant-cognition",
+      "lastmod": "2026-10-22T18:23:35.320Z"
+    },
+    {
+      "url": "https://cognition.com/blog/corridor-joining-cognition",
+      "lastmod": "2026-10-29T18:24:28.455Z"
+    },
+    {
+      "url": "https://cognition.com/blog/crossmint-devin",
+      "lastmod": "2026-10-22T18:23:35.371Z"
+    },
+    {
+      "url": "https://cognition.com/blog/dec-24-product-update",
+      "lastmod": "2026-10-22T18:23:35.423Z"
+    },
+    {
+      "url": "https://cognition.com/blog/dec-24-product-update-2",
+      "lastmod": "2026-10-22T18:23:35.445Z"
+    },
+    {
+      "url": "https://cognition.com/blog/deepwiki",
+      "lastmod": "2026-10-22T18:23:35.461Z"
+    },
+    {
+      "url": "https://cognition.com/blog/deepwiki-mcp-server",
+      "lastmod": "2026-10-22T18:23:35.523Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-101-automatic-pr-reviews-with-the-devin-api",
+      "lastmod": "2026-10-22T18:23:35.596Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-2",
+      "lastmod": "2026-10-22T18:23:35.636Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-2-1",
+      "lastmod": "2026-10-22T18:23:35.670Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-agent-preview-sonnet-4-5",
+      "lastmod": "2026-10-22T18:23:35.613Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-annual-performance-review-2025",
+      "lastmod": "2026-10-22T18:23:35.703Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-can-now-manage-devins",
+      "lastmod": "2026-10-22T18:23:35.756Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-can-now-schedule-devins",
+      "lastmod": "2026-10-22T18:23:35.778Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-comes-to-sao-paulo",
+      "lastmod": "2026-10-22T18:23:35.849Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-crowdstrike-outage",
+      "lastmod": "2026-10-22T18:23:35.827Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-february-25-product-update",
+      "lastmod": "2026-10-22T18:23:35.869Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-fedramp-high-in-process",
+      "lastmod": "2026-10-22T18:23:35.915Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-for-terminal",
+      "lastmod": "2026-10-22T18:23:36.179Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-fusion",
+      "lastmod": "2026-10-22T18:23:36.059Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-generally-available",
+      "lastmod": "2026-10-22T18:23:36.004Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-in-windsurf",
+      "lastmod": "2026-10-22T18:23:36.023Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-is-getting-a-windows-pc",
+      "lastmod": "2026-10-22T18:23:36.105Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-review",
+      "lastmod": "2026-10-22T18:23:36.207Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-security",
+      "lastmod": "2026-10-26T18:23:49.737Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-security-vulnerability-remediation-program",
+      "lastmod": "2026-10-22T18:23:36.246Z"
+    },
+    {
+      "url": "https://cognition.com/blog/devin-sonnet-4-5-lessons-and-challenges",
+      "lastmod": "2026-10-22T18:23:36.231Z"
+    },
+    {
+      "url": "https://cognition.com/blog/dont-build-multi-agents",
+      "lastmod": "2026-10-22T18:23:36.315Z"
+    },
+    {
+      "url": "https://cognition.com/blog/dotnet-migration-with-devin",
+      "lastmod": "2026-10-22T18:23:36.392Z"
+    },
+    {
+      "url": "https://cognition.com/blog/evaluating-coding-agents",
+      "lastmod": "2026-10-22T18:23:36.368Z"
+    },
+    {
+      "url": "https://cognition.com/blog/factoring-rsa-260",
+      "lastmod": "2026-10-22T18:23:36.584Z"
+    },
+    {
+      "url": "https://cognition.com/blog/from-jenkins-to-github-actions",
+      "lastmod": "2026-10-22T18:23:36.613Z"
+    },
+    {
+      "url": "https://cognition.com/blog/frontier-code",
+      "lastmod": "2026-10-27T18:23:03.919Z"
+    },
+    {
+      "url": "https://cognition.com/blog/frontier-code-1.1",
+      "lastmod": "2026-10-27T18:23:03.953Z"
+    },
+    {
+      "url": "https://cognition.com/blog/frontier-code-2.0",
+      "lastmod": "2026-11-25T00:23:07.669Z"
+    },
+    {
+      "url": "https://cognition.com/blog/funding-growth-and-the-next-frontier-of-ai-coding-agents",
+      "lastmod": "2026-10-22T18:23:36.749Z"
+    },
+    {
+      "url": "https://cognition.com/blog/how-cognition-uses-devin-to-build-devin",
+      "lastmod": "2026-10-22T18:23:36.733Z"
+    },
+    {
+      "url": "https://cognition.com/blog/how-devin-is-modernizing-cobol-at-fortune-500-companies",
+      "lastmod": "2026-10-22T18:23:36.853Z"
+    },
+    {
+      "url": "https://cognition.com/blog/how-eight-sleep-uses-devin-as-a-data-analyst",
+      "lastmod": "2026-10-22T18:23:36.805Z"
+    },
+    {
+      "url": "https://cognition.com/blog/how-to-automate-failure-triages-and-10x-test-generation-what-weve-learned-deploying-ai-across-hilsil-workflows",
+      "lastmod": "2026-10-22T18:23:36.826Z"
+    },
+    {
+      "url": "https://cognition.com/blog/infosys-cognition",
+      "lastmod": "2026-10-22T18:23:36.911Z"
+    },
+    {
+      "url": "https://cognition.com/blog/interaction",
+      "lastmod": "2026-10-22T18:23:36.890Z"
+    },
+    {
+      "url": "https://cognition.com/blog/introducing-devin",
+      "lastmod": "2026-10-22T18:23:36.972Z"
+    },
+    {
+      "url": "https://cognition.com/blog/introducing-devin-2-2",
+      "lastmod": "2026-10-22T18:23:36.988Z"
+    },
+    {
+      "url": "https://cognition.com/blog/introducing-devin-desktop",
+      "lastmod": "2026-10-22T18:23:37.076Z"
+    },
+    {
+      "url": "https://cognition.com/blog/introducing-devin-security-swarm",
+      "lastmod": "2026-10-22T18:23:37.093Z"
+    },
+    {
+      "url": "https://cognition.com/blog/jan-25-product-update",
+      "lastmod": "2026-10-22T18:23:37.055Z"
+    },
+    {
+      "url": "https://cognition.com/blog/june-24-product-update",
+      "lastmod": "2026-10-22T18:23:37.121Z"
+    },
+    {
+      "url": "https://cognition.com/blog/kevin-32b",
+      "lastmod": "2026-10-22T18:23:37.211Z"
+    },
+    {
+      "url": "https://cognition.com/blog/launching-in-japan",
+      "lastmod": "2026-10-22T18:23:37.232Z"
+    },
+    {
+      "url": "https://cognition.com/blog/linktree",
+      "lastmod": "2026-10-22T18:23:37.315Z"
+    },
+    {
+      "url": "https://cognition.com/blog/local-fusion",
+      "lastmod": "2026-10-27T18:23:04.786Z"
+    },
+    {
+      "url": "https://cognition.com/blog/ltm-cognition-partnership",
+      "lastmod": "2026-10-22T18:23:37.333Z"
+    },
+    {
+      "url": "https://cognition.com/blog/making-fable-cheaper-than-opus",
+      "lastmod": "2026-10-22T18:23:37.362Z"
+    },
+    {
+      "url": "https://cognition.com/blog/mcp-marketplace",
+      "lastmod": "2026-10-22T18:23:37.574Z"
+    },
+    {
+      "url": "https://cognition.com/blog/measuring-open-source-model-trustworthiness",
+      "lastmod": "2026-10-22T18:23:37.610Z"
+    },
+    {
+      "url": "https://cognition.com/blog/mercedes-benz-cognition",
+      "lastmod": "2026-10-22T18:23:37.451Z"
+    },
+    {
+      "url": "https://cognition.com/blog/multi-agents-working",
+      "lastmod": "2026-10-22T18:23:37.473Z"
+    },
+    {
+      "url": "https://cognition.com/blog/new-self-serve-plans-for-devin",
+      "lastmod": "2026-10-22T18:23:37.502Z"
+    },
+    {
+      "url": "https://cognition.com/blog/one-year-of-building-together",
+      "lastmod": "2026-10-22T18:23:37.674Z"
+    },
+    {
+      "url": "https://cognition.com/blog/open-source-initiative-is-back",
+      "lastmod": "2026-10-22T18:23:37.809Z"
+    },
+    {
+      "url": "https://cognition.com/blog/practical-guide-to-security-november-2026",
+      "lastmod": "2026-11-04T00:24:06.388Z"
+    },
+    {
+      "url": "https://cognition.com/blog/sept-24-product-update",
+      "lastmod": "2026-10-22T18:23:37.638Z"
+    },
+    {
+      "url": "https://cognition.com/blog/series-d",
+      "lastmod": "2026-10-22T18:23:37.708Z"
+    },
+    {
+      "url": "https://cognition.com/blog/series-e",
+      "lastmod": "2026-10-22T18:23:37.747Z"
+    },
+    {
+      "url": "https://cognition.com/blog/singapore",
+      "lastmod": "2026-10-22T18:23:38.274Z"
+    },
+    {
+      "url": "https://cognition.com/blog/swe-1-5",
+      "lastmod": "2026-10-22T18:23:38.310Z"
+    },
+    {
+      "url": "https://cognition.com/blog/swe-1-6",
+      "lastmod": "2026-10-22T18:23:38.290Z"
+    },
+    {
+      "url": "https://cognition.com/blog/swe-1-6-preview",
+      "lastmod": "2026-10-22T18:23:37.904Z"
+    },
+    {
+      "url": "https://cognition.com/blog/swe-1-7",
+      "lastmod": "2026-10-27T18:23:05.823Z"
+    },
+    {
+      "url": "https://cognition.com/blog/swe-2",
+      "lastmod": "2026-10-27T18:23:06.123Z"
+    },
+    {
+      "url": "https://cognition.com/blog/swe-2-1",
+      "lastmod": "2026-11-25T00:23:11.356Z"
+    },
+    {
+      "url": "https://cognition.com/blog/swe-2-flash",
+      "lastmod": "2026-11-25T00:23:09.801Z"
+    },
+    {
+      "url": "https://cognition.com/blog/swe-bench-technical-report",
+      "lastmod": "2026-10-22T18:23:38.478Z"
+    },
+    {
+      "url": "https://cognition.com/blog/swe-check-10x-faster",
+      "lastmod": "2026-10-22T18:23:38.690Z"
+    },
+    {
+      "url": "https://cognition.com/blog/swe-grep",
+      "lastmod": "2026-10-22T18:23:38.530Z"
+    },
+    {
+      "url": "https://cognition.com/blog/testing-development",
+      "lastmod": "2026-10-22T18:23:38.499Z"
+    },
+    {
+      "url": "https://cognition.com/blog/welcoming-dioxus",
+      "lastmod": "2026-10-22T18:23:38.543Z"
+    },
+    {
+      "url": "https://cognition.com/blog/welcoming-tierzero",
+      "lastmod": "2026-10-22T18:23:38.709Z"
+    },
+    {
+      "url": "https://cognition.com/blog/what-we-learned-building-cloud-agents",
+      "lastmod": "2026-10-22T18:23:38.632Z"
+    },
+    {
+      "url": "https://cognition.com/blog/windsurf",
+      "lastmod": "2026-10-22T18:23:38.657Z"
+    },
+    {
+      "url": "https://cognition.com/careers",
+      "lastmod": "2026-11-25T12:23:28.887Z"
+    },
+    {
+      "url": "https://cognition.com/demo",
+      "lastmod": "2026-10-22T18:23:39.075Z"
+    },
+    {
+      "url": "https://cognition.com/events/cognition-bain-dinner-08-05-26",
+      "lastmod": "2026-10-22T18:23:34.391Z"
+    },
+    {
+      "url": "https://cognition.com/events/devin-for-federal-security-08-07-26",
+      "lastmod": "2026-10-22T18:23:34.556Z"
+    },
+    {
+      "url": "https://cognition.com/events/devin-for-security-07-07-26",
+      "lastmod": "2026-10-22T18:23:34.417Z"
+    },
+    {
+      "url": "https://cognition.com/events/us-open-09-07-26",
+      "lastmod": "2026-10-22T18:23:34.599Z"
+    },
+    {
+      "url": "https://cognition.com/events/whats-new-in-devin-06-24-26",
+      "lastmod": "2026-10-22T18:23:34.758Z"
+    },
+    {
+      "url": "https://cognition.com/events/whats-new-in-devin-08-05-26",
+      "lastmod": "2026-10-22T18:23:34.585Z"
+    },
+    {
+      "url": "https://cognition.com/frontiercode",
+      "lastmod": "2026-11-25T12:23:28.529Z"
+    },
+    {
+      "url": "https://cognition.com/legal/acceptable-use-policy",
+      "lastmod": "2026-10-22T18:23:39.091Z"
+    },
+    {
+      "url": "https://cognition.com/legal/bot-policy",
+      "lastmod": "2026-11-20T06:24:20.971Z"
+    },
+    {
+      "url": "https://cognition.com/legal/code-of-conduct",
+      "lastmod": "2026-11-03T18:24:28.223Z"
+    },
+    {
+      "url": "https://cognition.com/legal/data-processing-statement",
+      "lastmod": "2026-11-13T00:23:45.871Z"
+    },
+    {
+      "url": "https://cognition.com/legal/devin-security-supported-regions",
+      "lastmod": "2026-10-26T18:23:49.882Z"
+    },
+    {
+      "url": "https://cognition.com/legal/enterprise-terms-of-service",
+      "lastmod": "2026-10-22T18:23:39.343Z"
+    },
+    {
+      "url": "https://cognition.com/legal/platform-terms-of-service",
+      "lastmod": "2026-11-17T12:23:05.649Z"
+    },
+    {
+      "url": "https://cognition.com/legal/privacy-policy",
+      "lastmod": "2026-11-20T06:24:20.271Z"
+    },
+    {
+      "url": "https://cognition.com/legal/security",
+      "lastmod": "2026-10-22T18:23:39.287Z"
+    },
+    {
+      "url": "https://cognition.com/legal/service-level-agreement",
+      "lastmod": "2026-10-22T18:23:39.443Z"
+    },
+    {
+      "url": "https://cognition.com/legal/summit-terms",
+      "lastmod": "2026-10-22T18:23:34.628Z"
+    },
+    {
+      "url": "https://cognition.com/legal/website-terms-of-use",
+      "lastmod": "2026-10-22T18:23:39.591Z"
+    },
+    {
+      "url": "https://cognition.com/privacy-choices",
+      "lastmod": "2026-10-22T18:23:39.577Z"
+    },
+    {
+      "url": "https://cognition.com/report-vulnerability",
+      "lastmod": "2026-10-22T18:23:39.630Z"
+    },
+    {
+      "url": "https://cognition.com/research",
+      "lastmod": "2026-11-25T00:23:10.935Z"
+    },
+    {
+      "url": "https://cognition.com/team-spotlights",
+      "lastmod": "2026-10-22T18:23:39.613Z"
+    },
+    {
+      "url": "https://cognition.com/team-spotlights/alex-dengler",
+      "lastmod": "2026-10-22T18:23:39.689Z"
+    },
+    {
+      "url": "https://cognition.com/team-spotlights/daniella-grimberg",
+      "lastmod": "2026-10-22T18:23:39.775Z"
+    },
+    {
+      "url": "https://cognition.com/team-spotlights/jorge-zreik",
+      "lastmod": "2026-10-22T18:23:39.794Z"
+    },
+    {
+      "url": "https://cognition.com/team-spotlights/michael-beyne",
+      "lastmod": "2026-10-22T18:23:39.753Z"
+    },
+    {
+      "url": "https://cognition.com/team-spotlights/nick-wong",
+      "lastmod": "2026-10-22T18:23:39.927Z"
+    },
+    {
+      "url": "https://cognition.com/team-spotlights/salima-ghadimi",
+      "lastmod": "2026-10-22T18:23:39.858Z"
+    },
+    {
+      "url": "https://cognition.com/team-spotlights/willy-xiao",
+      "lastmod": "2026-10-22T18:23:40.032Z"
+    }
+  ],
+  "learndevin_pages": [
+    {
+      "url": "https://learndevin.com/"
+    },
+    {
+      "url": "https://learndevin.com/changelog"
+    },
+    {
+      "url": "https://learndevin.com/certifications/basics"
+    },
+    {
+      "url": "https://learndevin.com/certifications/certified"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-what-is-devin"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-where-devin-fits"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-from-driving-to-delegating"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-two-mental-models"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-when-cloud-wins"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-agents-as-workforce"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-foundations/lesson/r-what-changes-for-your-team"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101/lesson/r-welcome"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101/lesson/r-deepwiki"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101/lesson/r-ask"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101/lesson/r-first-session"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101/lesson/r-devin-review"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-101/lesson/s-devin-loop"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/v-context-management"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/r-rules"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/r-skills-rules"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/r-playbooks"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/r-plugins"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/r-when-to-use-which"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/s-context-management"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-102/lesson/r-how-to-prompt"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103/lesson/r-what-an-acu-buys"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103/lesson/r-one-task-one-session"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103/lesson/r-where-your-usage-lives"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103/lesson/r-choosing-a-mode"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103/lesson/r-reading-session-insights"
+    },
+    {
+      "url": "https://learndevin.com/course/cloud-103/lesson/s-session-post-mortem"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-admin-mental-model"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-users-roles-sso"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-connections-integrations"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/s-admin-setup"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-environments-at-scale"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-secrets-security"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-acu-cost-governance"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-context-at-scale"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/r-analytics-roi-rollout"
+    },
+    {
+      "url": "https://learndevin.com/course/devin-for-admins/lesson/s-admin-governance"
+    }
+  ]
+}
