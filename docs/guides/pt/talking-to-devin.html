@@ -47,7 +47,7 @@
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guias</a> · <a data-lang-link="en" href="../talking-to-devin.html">English</a> · <a data-lang-link="ja" href="../ja/talking-to-devin.html">日本語</a> · <a data-lang-link="zh" href="../zh/talking-to-devin.html">中文</a></p>
 <div class="guide-meta"><span class="meta-chip">Comece aqui</span><span class="meta-chip">Atualizado 2026-12-03</span></div>
-<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#por-que-este-guia-vem-primeiro">Por que este guia vem primeiro</a></li><li class="d2"><a href="#as-quatro-regras-que-sustentam-tudo">As quatro regras que sustentam tudo</a></li><li class="d2"><a href="#o-portão-de-qualidade-de-um-brief-executável">O portão de qualidade de um brief executável</a></li><li class="d2"><a href="#o-brief-de-referência">O brief de referência</a></li><li class="d2"><a href="#defesa-o-que-fica-com-você">Defesa: o que fica com você</a></li><li class="d2"><a href="#mecânicas-do-composer-que-ajudam-a-doutrina">Mecânicas do composer que ajudam a doutrina</a></li><li class="d2"><a href="#de-instruir-para-delegar-posse">De instruir para delegar posse</a></li><li class="d2"><a href="#passo-a-passo-real-gravado-no-devin-cli-v3000-14-swe-2-flash-medium">Passo a passo real — gravado no Devin CLI v3000.14 (swe-2-flash-medium)</a></li><li class="d2"><a href="#verifique">Verifique</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#cheque-de-conhecimento">Cheque de conhecimento</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
+<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#por-que-este-guia-vem-primeiro">Por que este guia vem primeiro</a></li><li class="d2"><a href="#as-quatro-regras-que-sustentam-tudo">As quatro regras que sustentam tudo</a></li><li class="d2"><a href="#o-portão-de-qualidade-de-um-brief-executável">O portão de qualidade de um brief executável</a></li><li class="d2"><a href="#drill-de-delegação-para-não-engenheiros-artifact-first-sem-code-review">Drill de delegação para não engenheiros — artifact-first, sem code review</a></li><li class="d2"><a href="#o-brief-de-referência">O brief de referência</a></li><li class="d2"><a href="#defesa-o-que-fica-com-você">Defesa: o que fica com você</a></li><li class="d2"><a href="#mecânicas-do-composer-que-ajudam-a-doutrina">Mecânicas do composer que ajudam a doutrina</a></li><li class="d2"><a href="#de-instruir-para-delegar-posse">De instruir para delegar posse</a></li><li class="d2"><a href="#passo-a-passo-real-gravado-no-devin-cli-v3000-14-swe-2-flash-medium">Passo a passo real — gravado no Devin CLI v3000.14 (swe-2-flash-medium)</a></li><li class="d2"><a href="#verifique">Verifique</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#cheque-de-conhecimento">Cheque de conhecimento</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
 <h1>Guia 18 — Falando com Devin: a doutrina do prompt</h1>
 <p><strong>Objetivo:</strong> Escrever instruções que Devin não pode interpretar errado — a linha entre uma sessão que entrega e uma que vagueia.
 <strong>Nível:</strong> Comece aqui
@@ -123,6 +123,66 @@ Review path:
 Cost or scope ceiling:
 </code></pre>
 <p><strong>Exercício de primeira delegação.</strong> Escolha uma tarefa real que um colega competente terminaria em menos de uma hora. Preencha o template em cinco minutos, execute exatamente uma sessão e registre: tamanho da sessão, ACUs, mensagens do usuário, se Devin se autoverificou e qual portão falhou se algo falhou. Melhore o brief uma vez; se for reutilizar, salve o padrão melhorado como Skill.</p>
+<h2 id="drill-de-delegação-para-não-engenheiros-artifact-first-sem-code-review">Drill de delegação para não engenheiros — artifact-first, sem code review<a class="hlink" href="#drill-de-delegação-para-não-engenheiros-artifact-first-sem-code-review" aria-hidden="true">#</a></h2>
+<p>Use este caminho para research, operations, support, sales, finance, design ou trabalho de programa. Escolha uma tarefa real que um colega competente terminaria em menos de 45 minutos: scan de concorrentes, síntese de atas, limpeza de planilha, comparação de vendors, resumo de temas de clientes ou rascunho de release note.</p>
+<table>
+<thead>
+<tr>
+<th>Portão</th>
+<th>Ação exata</th>
+<th>Verificação de aceite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Resultado de negócio</td>
+<td>Escreva a decisão ou entrega apoiada, não a implementação</td>
+<td>O brief diz quem usará o resultado e qual decisão ele apoia</td>
+</tr>
+<tr>
+<td>Inputs</td>
+<td>Anexe/linke apenas documentos, dashboards, tabelas ou threads necessários</td>
+<td>Cada input tem owner e limite de permissão; dados confidenciais/de cliente são minimizados ou redigidos</td>
+</tr>
+<tr>
+<td>Artefato de saída</td>
+<td>Nomeie o artefato: tabela, memo, planilha, outline de slide, checklist ou mensagem rascunhada</td>
+<td>O artefato abre fora da sessão e contém as colunas/seções pedidas</td>
+</tr>
+<tr>
+<td>Evidência</td>
+<td>Exija fonte/data em cada linha factual e separe suposições</td>
+<td>Amostre três linhas; cada uma aponta para fonte ou está marcada como inferência</td>
+</tr>
+<tr>
+<td>Review sem código</td>
+<td>Revise o artefato, não um diff: números, linhas ausentes, contradições, tom e se a recomendação segue da evidência</td>
+<td>Pelo menos um human owner aprova antes de enviar, publicar ou usar na decisão</td>
+</tr>
+<tr>
+<td>Cerca de escrita externa</td>
+<td>Proíba envios, posts, compras, deletes, updates de CRM, mudanças de calendário e mensagens a clientes sem aprovação separada</td>
+<td>Devin rascunha, mas não executa sem o aprovador nomeado</td>
+</tr>
+<tr>
+<td>Teto de custo</td>
+<td>Defina timebox e limite de retries</td>
+<td>Se a primeira passada falhar, a próxima instrução muda o contrato input/output em vez de adicionar prosa vaga</td>
+</tr>
+</tbody>
+</table>
+<p>Brief inicial seguro:</p>
+<pre><code class="language-text">Outcome and decision supported:
+Inputs and permission boundary:
+Required artifact and format:
+Facts that must be cited:
+Assumptions/inferences allowed:
+Rows or sections to sample-check:
+External actions forbidden:
+Human approver:
+Timebox / retry limit:
+</code></pre>
+<p>Se a tarefa exigir escrita em sistema de produção, dados regulados de clientes ou comunicação externa irreversível, não “melhore o prompt” por força; entregue ao owner responsável ou divida para que Devin produza primeiro um rascunho revisável. O curso oficial Devin for Non-Engineers está marcado como coming soon, então trate este drill como baseline operacional até publicação.</p>
 <h2 id="o-brief-de-referência">O brief de referência<a class="hlink" href="#o-brief-de-referência" aria-hidden="true">#</a></h2>
 <p>O prompt-modelo da própria Cognition, anotado:</p>
 <blockquote>

@@ -51,6 +51,22 @@ O daemon também reescreveu a semântica multi-cliente: uma sessão aberta em ou
 
 **3. Guardrails via hooks.** Hook `PreToolUse` que bloqueia padrões `rm -rf` ou força review em migrações — a fiscalização vive no hook, não no comportamento esperado do modelo.
 
+## Drill avançado de extensibilidade — prove os pontos de controle
+
+Execute primeiro em um repositório scratch, nunca direto perto de produção. Produza seis artefatos, cada um com verificação passa/falha.
+
+| Artefato | Ação exata | Verificação de aceite |
+| --- | --- | --- |
+| Subagent customizado | Crie `.devin/agents/test-runner.md` com system prompt estreito e `allowed-tools: [read, grep, glob, exec]`; peça ao CLI para rodar os testes por esse subagent | O painel mostra o profile customizado; o resumo do parent cita comando, contagem pass/fail e saída da falha. Não deixe aninhar mais subagents sem motivo escrito |
+| Controle negativo de sandbox | Inicie uma sessão com `--sandbox`; tente uma escrita fora do workspace e uma leitura negada pela policy | Ambas falham na camada do sandbox. Linux exige `bubblewrap` e `socat`; Windows falha fechado em vez de rodar sem sandbox. Nunca “corrija” a falha contornando o sandbox |
+| Hook bloqueante | Adicione `.devin/hooks.v1.json` com matcher `PreToolUse` para `exec`; o command hook bloqueia padrões `rm -rf` e force-push com `decision: block` e razão | Um comando benigno ainda executa; um perigoso é bloqueado antes; o log/export do hook mostra `session_id` e `prompt_id` para correlação |
+| MCP de menor privilégio | Configure o server em `.devin/mcp_config.local.json` com gitignore; permita apenas reads necessários e negue explicitamente writes/deletes destrutivos como `mcp__<server>__delete_*` | Uma ação read funciona, uma write negada falha visivelmente e nenhum token/credencial pessoal é commitado |
+| Pacote local de plugin | Empacote um plugin pequeno com `.devin-plugin/plugin.json` e uma skill; instale com `devin plugins install --local ./my-plugin`; inspecione com `devin plugins list` e `devin plugins info <name>` | A skill aparece no namespace do plugin, apenas skills/hooks/rules declarados carregam e remover o plugin remove a capacidade |
+| Prova de rollback | Remova o plugin, desative o MCP server e renomeie/desative o arquivo de hook; abra uma sessão CLI limpa | Namespace do plugin, ferramentas MCP e comportamento do hook somem; outro operador executa a nota de rollback sem perguntar |
+
+Os limites fazem parte da regra: subagents customizados são experimentais; network filtering do sandbox é instável e exige decisão explícita; hooks aplicam policy, mas não substituem credenciais de menor privilégio; plugins instalados sem `--local` podem seguir o usuário autenticado entre máquinas e sessões cloud.
+
+
 ## Passo a passo — gravado no Devin CLI v3000.14
 
 Execução real, não maquete: Devin CLI `3000.14.30821` no Linux, plano Pro, um `demo-repo` descartável com um `app.py`. Modelos: `swe-2-flash-high` para a edição, `swe-2-high` para a skill (os dois tiers SWE-2 aparecem como **Free** em `devin models`).

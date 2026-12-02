@@ -51,6 +51,22 @@ daemon 还重写了多客户端语义：在别的终端或编辑器里打开的�
 
 **3. Hooks 当护栏。** 一个 `PreToolUse` hook 拦截 `rm -rf` 模式或对迁移强制评审——执行发生在 hook 里，而不是指望模型自觉。
 
+## 高级扩展演练 —— 把控制点逐项证明出来
+
+先在 scratch repo 里做，不要直接靠近生产仓库。产出六个 artifact，每个都要有明确验收。
+
+| Artifact | 具体动作 | 验收标准 |
+| --- | --- | --- |
+| Custom subagent | 创建 `.devin/agents/test-runner.md`，写窄职责 system prompt，并限制 `allowed-tools: [read, grep, glob, exec]`；要求 CLI 通过这个 subagent 跑相关测试 | subagent panel 显示自定义 profile；父 agent 总结里写明命令、pass/fail 数和失败输出。没有书面理由，不允许它继续嵌套 subagent |
+| Sandbox 反向控制 | 用 `--sandbox` 启动一次 session；各尝试一次 workspace 外写入和被 policy 禁止的读取 | 两者都在 sandbox 层失败。Linux 需要 `bubblewrap` 和 `socat`；Windows 会 fail-closed，而不是静默变成未沙箱运行。永远不要靠绕过 sandbox 来“修复”失败 |
+| Blocking hook | 添加 `.devin/hooks.v1.json`，用 `PreToolUse` 匹配 `exec`；command hook 对 `rm -rf` 和 force-push 模式返回 `decision: block` 与原因 | 普通命令仍可执行；危险命令在执行前被拦截；hook 日志/导出里有可用于关联的 `session_id` 和 `prompt_id` |
+| Least-privilege MCP | 在已 gitignore 的 `.devin/mcp_config.local.json` 配置 server；只允许所需 read tools，并显式 deny `mcp__<server>__delete_*` 等破坏性写/删工具 | 一个 read action 成功，一个被拒绝的 write 可见失败；token 或个人凭据不进入仓库 |
+| 本地 plugin 包 | 用 `.devin-plugin/plugin.json` 和一个 skill 打小插件；运行 `devin plugins install --local ./my-plugin`；再用 `devin plugins list` 和 `devin plugins info <name>` 检查 | skill 出现在 plugin namespace 下；只有声明过的 skills/hooks/rules 被加载；移除 plugin 后能力确实消失 |
+| Rollback 证明 | 移除 plugin、停用 MCP server、重命名/停用 hook 文件；启动干净的 CLI session | plugin namespace、MCP tools 和 hook 行为都不存在；第二个操作者可以照 rollback note 执行 |
+
+这些边界也是规则的一部分：custom subagents 仍是 experimental；sandbox network filtering 不稳定，需要显式稳定性决策；hooks 是策略执行层，不能替代最小权限凭据；不用 `--local` 安装的 plugins 可能跟随登录用户跨机器和 cloud sessions 生效。
+
+
 ## 实录 —— 录制于 Devin CLI v3000.14
 
 真实跑出来的，不是示意图：Linux 上的 Devin CLI `3000.14.30821`，Pro 套餐，一个临时 `demo-repo`（只有 `app.py`）。模型：改代码用 `swe-2-flash-high`，跑 skill 用 `swe-2-high`（`devin models` 里两个 SWE-2 档位都标着 **Free**）。

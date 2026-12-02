@@ -225,9 +225,9 @@
         "guides/devin-cli.md",
         "guides/skills-and-plugins.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P1",
-      "notes": "Advanced product areas are mentioned but need deeper examples and verification."
+      "notes": "Guide 12 now includes a six-artifact drill covering custom subagents, sandbox controls, blocking hooks, least-privilege MCP, plugin packaging, and rollback; experimental/unstable boundaries are explicit."
     },
     {
       "id": "api-automation",
@@ -343,9 +343,9 @@
         "guides/talking-to-devin.md",
         "guides/the-session-loop.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P1",
-      "notes": "Current material assumes engineering context. Needs examples outside code review."
+      "notes": "Guide 18 now includes an artifact-first non-engineer delegation drill with evidence, approval, external-write, and cost gates. Official university course is still marked coming soon; keep terminology drift under review."
     },
     {
       "id": "design-work",

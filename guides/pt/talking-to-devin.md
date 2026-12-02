@@ -49,6 +49,37 @@ Cost or scope ceiling:
 **Exercício de primeira delegação.** Escolha uma tarefa real que um colega competente terminaria em menos de uma hora. Preencha o template em cinco minutos, execute exatamente uma sessão e registre: tamanho da sessão, ACUs, mensagens do usuário, se Devin se autoverificou e qual portão falhou se algo falhou. Melhore o brief uma vez; se for reutilizar, salve o padrão melhorado como Skill.
 
 
+## Drill de delegação para não engenheiros — artifact-first, sem code review
+
+Use este caminho para research, operations, support, sales, finance, design ou trabalho de programa. Escolha uma tarefa real que um colega competente terminaria em menos de 45 minutos: scan de concorrentes, síntese de atas, limpeza de planilha, comparação de vendors, resumo de temas de clientes ou rascunho de release note.
+
+| Portão | Ação exata | Verificação de aceite |
+| --- | --- | --- |
+| Resultado de negócio | Escreva a decisão ou entrega apoiada, não a implementação | O brief diz quem usará o resultado e qual decisão ele apoia |
+| Inputs | Anexe/linke apenas documentos, dashboards, tabelas ou threads necessários | Cada input tem owner e limite de permissão; dados confidenciais/de cliente são minimizados ou redigidos |
+| Artefato de saída | Nomeie o artefato: tabela, memo, planilha, outline de slide, checklist ou mensagem rascunhada | O artefato abre fora da sessão e contém as colunas/seções pedidas |
+| Evidência | Exija fonte/data em cada linha factual e separe suposições | Amostre três linhas; cada uma aponta para fonte ou está marcada como inferência |
+| Review sem código | Revise o artefato, não um diff: números, linhas ausentes, contradições, tom e se a recomendação segue da evidência | Pelo menos um human owner aprova antes de enviar, publicar ou usar na decisão |
+| Cerca de escrita externa | Proíba envios, posts, compras, deletes, updates de CRM, mudanças de calendário e mensagens a clientes sem aprovação separada | Devin rascunha, mas não executa sem o aprovador nomeado |
+| Teto de custo | Defina timebox e limite de retries | Se a primeira passada falhar, a próxima instrução muda o contrato input/output em vez de adicionar prosa vaga |
+
+Brief inicial seguro:
+
+```text
+Outcome and decision supported:
+Inputs and permission boundary:
+Required artifact and format:
+Facts that must be cited:
+Assumptions/inferences allowed:
+Rows or sections to sample-check:
+External actions forbidden:
+Human approver:
+Timebox / retry limit:
+```
+
+Se a tarefa exigir escrita em sistema de produção, dados regulados de clientes ou comunicação externa irreversível, não “melhore o prompt” por força; entregue ao owner responsável ou divida para que Devin produza primeiro um rascunho revisável. O curso oficial Devin for Non-Engineers está marcado como coming soon, então trate este drill como baseline operacional até publicação.
+
+
 ## O brief de referência
 
 O prompt-modelo da própria Cognition, anotado:

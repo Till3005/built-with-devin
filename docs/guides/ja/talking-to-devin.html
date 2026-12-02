@@ -47,7 +47,7 @@
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← ガイド</a> · <a data-lang-link="en" href="../talking-to-devin.html">English</a> · <a data-lang-link="pt" href="../pt/talking-to-devin.html">Português</a> · <a data-lang-link="zh" href="../zh/talking-to-devin.html">中文</a></p>
 <div class="guide-meta"><span class="meta-chip">ここから</span><span class="meta-chip">更新 2026-12-03</span></div>
-<details class="toc" open><summary>このページの目次</summary><ol><li class="d2"><a href="#このガイドが最初にある理由">このガイドが最初にある理由</a></li><li class="d2"><a href="#他のすべてを支える4つのルール">他のすべてを支える4つのルール</a></li><li class="d2"><a href="#実行可能な-brief-クオリティゲート">実行可能な brief クオリティゲート</a></li><li class="d2"><a href="#公式の見本ブリーフの解剖">公式の見本ブリーフの解剖</a></li><li class="d2"><a href="#防衛線の向こう-自分に残すもの">防衛線の向こう：自分に残すもの</a></li><li class="d2"><a href="#doctrine-を助ける-composer-の仕組み">doctrine を助ける composer の仕組み</a></li><li class="d2"><a href="#指示-から-所有-へ">「指示」から「所有」へ</a></li><li class="d2"><a href="#実録ウォークスルー-devin-cli-v3000-14-swe-2-flash-medium-で収録">実録ウォークスルー — Devin CLI v3000.14（swe-2-flash-medium）で収録</a></li><li class="d2"><a href="#確認">確認</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#理解度チェック">理解度チェック</a></li><li class="d2"><a href="#ソース">ソース</a></li></ol></details>
+<details class="toc" open><summary>このページの目次</summary><ol><li class="d2"><a href="#このガイドが最初にある理由">このガイドが最初にある理由</a></li><li class="d2"><a href="#他のすべてを支える4つのルール">他のすべてを支える4つのルール</a></li><li class="d2"><a href="#実行可能な-brief-クオリティゲート">実行可能な brief クオリティゲート</a></li><li class="d2"><a href="#非エンジニア向け-delegation-drill-artifact-first-code-review-不要">非エンジニア向け delegation drill — artifact first、code review 不要</a></li><li class="d2"><a href="#公式の見本ブリーフの解剖">公式の見本ブリーフの解剖</a></li><li class="d2"><a href="#防衛線の向こう-自分に残すもの">防衛線の向こう：自分に残すもの</a></li><li class="d2"><a href="#doctrine-を助ける-composer-の仕組み">doctrine を助ける composer の仕組み</a></li><li class="d2"><a href="#指示-から-所有-へ">「指示」から「所有」へ</a></li><li class="d2"><a href="#実録ウォークスルー-devin-cli-v3000-14-swe-2-flash-medium-で収録">実録ウォークスルー — Devin CLI v3000.14（swe-2-flash-medium）で収録</a></li><li class="d2"><a href="#確認">確認</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#理解度チェック">理解度チェック</a></li><li class="d2"><a href="#ソース">ソース</a></li></ol></details>
 <h1>ガイド 18 — Devin への伝え方：プロンプトの教義</h1>
 <p><strong>ゴール:</strong> Devin が読み違えようのない指示を書く——仕上がるセッションと迷走するセッションの分かれ目。
 <strong>レベル:</strong> ここから始める
@@ -123,6 +123,66 @@ Review path:
 Cost or scope ceiling:
 </code></pre>
 <p><strong>初回委任ドリル。</strong> 熟練した teammate なら 1 時間以内に終えられる実タスクを 1 つ選びます。テンプレートを 5 分で埋め、session を 1 回だけ実行し、session size、ACU 使用量、ユーザー message 数、Devin が自己検証したかを記録します。失敗した場合はどのゲートで落ちたかを特定します。brief を 1 回改善し、再利用する予定があるなら改善版パターンを Skill として保存します。</p>
+<h2 id="非エンジニア向け-delegation-drill-artifact-first-code-review-不要">非エンジニア向け delegation drill — artifact first、code review 不要<a class="hlink" href="#非エンジニア向け-delegation-drill-artifact-first-code-review-不要" aria-hidden="true">#</a></h2>
+<p>research、operations、support、sales、finance、design、program work にはこの経路を使います。熟練した teammate が 45 分以内に終えられる実務を 1 件選びます。例：競合 scan、meeting notes synthesis、spreadsheet cleanup、vendor comparison、customer-theme summary、release-note draft。</p>
+<table>
+<thead>
+<tr>
+<th>Gate</th>
+<th>実行する操作</th>
+<th>合格条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Business outcome</td>
+<td>実装方法ではなく、支援したい decision または deliverable を書く</td>
+<td>brief に利用者と支援する decision が書かれている</td>
+</tr>
+<tr>
+<td>Inputs</td>
+<td>必要な document、dashboard、table、thread だけを添付/link する</td>
+<td>各 input に owner と permission boundary があり、customer/confidential data は最小化または redaction 済み</td>
+</tr>
+<tr>
+<td>Output artifact</td>
+<td>table、memo、spreadsheet、slide outline、checklist、draft message など artifact を明示する</td>
+<td>artifact が session 外で開け、要求された columns/sections がある</td>
+</tr>
+<tr>
+<td>Evidence</td>
+<td>factual row ごとに source/date を要求し、assumptions を別 section に分ける</td>
+<td>3 行 sample check し、各行が source に辿れるか inference と明記されている</td>
+</tr>
+<tr>
+<td>非コード review</td>
+<td>diff ではなく artifact 自体を review し、数値、欠損行、矛盾、tone、recommendation が evidence から出ているかを見る</td>
+<td>send/publish/decision use の前に human owner が少なくとも 1 人承認する</td>
+</tr>
+<tr>
+<td>External-write fence</td>
+<td>明示承認がない限り send/post/purchase/delete/CRM update/calendar change/customer-facing message を禁止する</td>
+<td>Devin は draft まで作成し、named approver なしで実行しない</td>
+</tr>
+<tr>
+<td>Cost ceiling</td>
+<td>timebox と retry limit を設定する</td>
+<td>初回が合格しない場合、次の指示は曖昧な文章追加ではなく input/output contract を変更する</td>
+</tr>
+</tbody>
+</table>
+<p>安全な初期 brief：</p>
+<pre><code class="language-text">Outcome and decision supported:
+Inputs and permission boundary:
+Required artifact and format:
+Facts that must be cited:
+Assumptions/inferences allowed:
+Rows or sections to sample-check:
+External actions forbidden:
+Human approver:
+Timebox / retry limit:
+</code></pre>
+<p>production-system write、regulated customer data、不可逆な外部 communication が必要なら、prompt を強くするのではなく accountable system owner に渡すか、Devin が先に review 可能な draft を作る形へ分割します。公式 Devin for Non-Engineers course は現在 coming soon なので、公開までこの drill を operating baseline として扱います。</p>
 <h2 id="公式の見本ブリーフの解剖">公式の見本ブリーフの解剖<a class="hlink" href="#公式の見本ブリーフの解剖" aria-hidden="true">#</a></h2>
 <p>Cognition 自身のモデルプロンプトに注釈：</p>
 <blockquote>

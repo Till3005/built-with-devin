@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/devin-cli.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/devin-cli.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "指南 12 — Devin CLI 与可扩展性", "description": "终端里的本地 Devin——在你机器上跑 agent、把活交给 Devin Cloud，并用 skills、rules、plugins、hooks、subagents 扩展它。", "inLanguage": "zh", "url": "https://till3005.github.io/built-with-devin/guides/zh/devin-cli.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-26"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "指南 12 — Devin CLI 与可扩展性", "description": "终端里的本地 Devin——在你机器上跑 agent、把活交给 Devin Cloud，并用 skills、rules、plugins、hooks、subagents 扩展它。", "inLanguage": "zh", "url": "https://till3005.github.io/built-with-devin/guides/zh/devin-cli.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← 指南</a> · <a data-lang-link="en" href="../devin-cli.html">English</a> · <a data-lang-link="ja" href="../ja/devin-cli.html">日本語</a> · <a data-lang-link="pt" href="../pt/devin-cli.html">Português</a></p>
-<div class="guide-meta"><span class="meta-chip">进阶</span><span class="meta-chip">更新于 2026-11-26</span></div>
-<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#它是什么">它是什么</a></li><li class="d2"><a href="#关键组件">关键组件</a></li><li class="d2"><a href="#可扩展性栈">可扩展性栈</a></li><li class="d2"><a href="#三个值得抄的工作流">三个值得抄的工作流</a></li><li class="d2"><a href="#实录-录制于-devin-cli-v3000-14">实录 —— 录制于 Devin CLI v3000.14</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#坑">坑</a></li><li class="d2"><a href="#自检">自检</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">进阶</span><span class="meta-chip">更新于 2026-12-03</span></div>
+<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#它是什么">它是什么</a></li><li class="d2"><a href="#关键组件">关键组件</a></li><li class="d2"><a href="#可扩展性栈">可扩展性栈</a></li><li class="d2"><a href="#三个值得抄的工作流">三个值得抄的工作流</a></li><li class="d2"><a href="#高级扩展演练-把控制点逐项证明出来">高级扩展演练 —— 把控制点逐项证明出来</a></li><li class="d2"><a href="#实录-录制于-devin-cli-v3000-14">实录 —— 录制于 Devin CLI v3000.14</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#坑">坑</a></li><li class="d2"><a href="#自检">自检</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
 <h1>指南 12 — Devin CLI 与可扩展性</h1>
 <p><strong>目标：</strong> 终端里的本地 Devin——在你机器上跑 agent、把活交给 Devin Cloud，并用 skills、rules、plugins、hooks、subagents 扩展它。
 <strong>级别：</strong> 中级
@@ -137,6 +137,50 @@
 <p><strong>1. 本地 → 云端扇出。</strong> 先在本地开始任务，需要云端资源时运行 <code>/handoff</code>，让任务在 Devin 的机器上继续。云端会话有了 PR 后，在 CLI 中打开或恢复该会话，再在里面运行 <code>/handoff</code>，回到本机的 PR 分支继续工作。</p>
 <p><strong>2. Skills 当记忆。</strong> 把任何重复流程（第 11 篇的迁移 skill、hotfix runbook、发版切割）写成 <code>SKILL.md</code>——CLI docs 建议把<em>成功会话的记录</em>回灌进 skill 来补缺。plugins 把它们打包分发给全团队。</p>
 <p><strong>3. Hooks 当护栏。</strong> 一个 <code>PreToolUse</code> hook 拦截 <code>rm -rf</code> 模式或对迁移强制评审——执行发生在 hook 里，而不是指望模型自觉。</p>
+<h2 id="高级扩展演练-把控制点逐项证明出来">高级扩展演练 —— 把控制点逐项证明出来<a class="hlink" href="#高级扩展演练-把控制点逐项证明出来" aria-hidden="true">#</a></h2>
+<p>先在 scratch repo 里做，不要直接靠近生产仓库。产出六个 artifact，每个都要有明确验收。</p>
+<table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>具体动作</th>
+<th>验收标准</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Custom subagent</td>
+<td>创建 <code>.devin/agents/test-runner.md</code>，写窄职责 system prompt，并限制 <code>allowed-tools: [read, grep, glob, exec]</code>；要求 CLI 通过这个 subagent 跑相关测试</td>
+<td>subagent panel 显示自定义 profile；父 agent 总结里写明命令、pass/fail 数和失败输出。没有书面理由，不允许它继续嵌套 subagent</td>
+</tr>
+<tr>
+<td>Sandbox 反向控制</td>
+<td>用 <code>--sandbox</code> 启动一次 session；各尝试一次 workspace 外写入和被 policy 禁止的读取</td>
+<td>两者都在 sandbox 层失败。Linux 需要 <code>bubblewrap</code> 和 <code>socat</code>；Windows 会 fail-closed，而不是静默变成未沙箱运行。永远不要靠绕过 sandbox 来“修复”失败</td>
+</tr>
+<tr>
+<td>Blocking hook</td>
+<td>添加 <code>.devin/hooks.v1.json</code>，用 <code>PreToolUse</code> 匹配 <code>exec</code>；command hook 对 <code>rm -rf</code> 和 force-push 模式返回 <code>decision: block</code> 与原因</td>
+<td>普通命令仍可执行；危险命令在执行前被拦截；hook 日志/导出里有可用于关联的 <code>session_id</code> 和 <code>prompt_id</code></td>
+</tr>
+<tr>
+<td>Least-privilege MCP</td>
+<td>在已 gitignore 的 <code>.devin/mcp_config.local.json</code> 配置 server；只允许所需 read tools，并显式 deny <code>mcp__&lt;server&gt;__delete_*</code> 等破坏性写/删工具</td>
+<td>一个 read action 成功，一个被拒绝的 write 可见失败；token 或个人凭据不进入仓库</td>
+</tr>
+<tr>
+<td>本地 plugin 包</td>
+<td>用 <code>.devin-plugin/plugin.json</code> 和一个 skill 打小插件；运行 <code>devin plugins install --local ./my-plugin</code>；再用 <code>devin plugins list</code> 和 <code>devin plugins info &lt;name&gt;</code> 检查</td>
+<td>skill 出现在 plugin namespace 下；只有声明过的 skills/hooks/rules 被加载；移除 plugin 后能力确实消失</td>
+</tr>
+<tr>
+<td>Rollback 证明</td>
+<td>移除 plugin、停用 MCP server、重命名/停用 hook 文件；启动干净的 CLI session</td>
+<td>plugin namespace、MCP tools 和 hook 行为都不存在；第二个操作者可以照 rollback note 执行</td>
+</tr>
+</tbody>
+</table>
+<p>这些边界也是规则的一部分：custom subagents 仍是 experimental；sandbox network filtering 不稳定，需要显式稳定性决策；hooks 是策略执行层，不能替代最小权限凭据；不用 <code>--local</code> 安装的 plugins 可能跟随登录用户跨机器和 cloud sessions 生效。</p>
 <h2 id="实录-录制于-devin-cli-v3000-14">实录 —— 录制于 Devin CLI v3000.14<a class="hlink" href="#实录-录制于-devin-cli-v3000-14" aria-hidden="true">#</a></h2>
 <p>真实跑出来的，不是示意图：Linux 上的 Devin CLI <code>3000.14.30821</code>，Pro 套餐，一个临时 <code>demo-repo</code>（只有 <code>app.py</code>）。模型：改代码用 <code>swe-2-flash-high</code>，跑 skill 用 <code>swe-2-high</code>（<code>devin models</code> 里两个 SWE-2 档位都标着 <strong>Free</strong>）。</p>
 <p><strong>视频（67 秒，无声）：</strong>下面整段会话，从登录一直到 handoff 报错。</p>

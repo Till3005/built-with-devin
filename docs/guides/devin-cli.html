@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/devin-cli.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/devin-cli.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guide 12 — Devin CLI & extensibility", "description": "the local-terminal Devin — run the agent on your machine, hand work to Devin Cloud, and extend it with skills, rules, plugins, hooks, and subagents.", "inLanguage": "en", "url": "https://till3005.github.io/built-with-devin/guides/devin-cli.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-26"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guide 12 — Devin CLI & extensibility", "description": "the local-terminal Devin — run the agent on your machine, hand work to Devin Cloud, and extend it with skills, rules, plugins, hooks, and subagents.", "inLanguage": "en", "url": "https://till3005.github.io/built-with-devin/guides/devin-cli.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guides</a> · <a data-lang-link="ja" href="ja/devin-cli.html">日本語</a> · <a data-lang-link="pt" href="pt/devin-cli.html">Português</a> · <a data-lang-link="zh" href="zh/devin-cli.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">Intermediate</span><span class="meta-chip">Updated 2026-11-26</span></div>
-<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#what-it-is">What it is</a></li><li class="d2"><a href="#the-pieces-that-matter">The pieces that matter</a></li><li class="d2"><a href="#the-extensibility-stack">The extensibility stack</a></li><li class="d2"><a href="#three-workflows-worth-copying">Three workflows worth copying</a></li><li class="d2"><a href="#walkthrough-recorded-on-devin-cli-v3000-14">Walkthrough — recorded on Devin CLI v3000.14</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">Intermediate</span><span class="meta-chip">Updated 2026-12-03</span></div>
+<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#what-it-is">What it is</a></li><li class="d2"><a href="#the-pieces-that-matter">The pieces that matter</a></li><li class="d2"><a href="#the-extensibility-stack">The extensibility stack</a></li><li class="d2"><a href="#three-workflows-worth-copying">Three workflows worth copying</a></li><li class="d2"><a href="#advanced-extensibility-drill-prove-the-control-points">Advanced extensibility drill — prove the control points</a></li><li class="d2"><a href="#walkthrough-recorded-on-devin-cli-v3000-14">Walkthrough — recorded on Devin CLI v3000.14</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
 <h1>Guide 12 — Devin CLI &amp; extensibility</h1>
 <p><strong>Goal:</strong> the local-terminal Devin — run the agent on your machine, hand work to Devin Cloud, and extend it with skills, rules, plugins, hooks, and subagents.
 <strong>Level:</strong> intermediate
@@ -137,6 +137,50 @@
 <p><strong>1. Local → cloud fan-out.</strong> Start a task locally. When it needs the cloud, run <code>/handoff</code> to keep it going on Devin's machine. Once the cloud session has a PR, open or resume that session in the CLI and run <code>/handoff</code> there to continue locally on its PR branch.</p>
 <p><strong>2. Skills as memory.</strong> Turn any repeated procedure (Guide 11's migration skill, a hotfix runbook, a release cut) into a <code>SKILL.md</code> — the CLI docs note feeding <em>successful session transcripts</em> back into skills to close gaps. Plugins package and share them to the whole team.</p>
 <p><strong>3. Guardrails via hooks.</strong> <code>PreToolUse</code> hook that blocks <code>rm -rf</code> patterns or forces review on migrations — enforcement lives in the hook, not in hoped-for model behavior.</p>
+<h2 id="advanced-extensibility-drill-prove-the-control-points">Advanced extensibility drill — prove the control points<a class="hlink" href="#advanced-extensibility-drill-prove-the-control-points" aria-hidden="true">#</a></h2>
+<p>Build this in a scratch repository before trusting it near production. Produce six artifacts; each has a pass/fail check.</p>
+<table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>Exact action</th>
+<th>Acceptance check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Custom subagent</td>
+<td>Create <code>.devin/agents/test-runner.md</code> with a narrow system prompt and <code>allowed-tools: [read, grep, glob, exec]</code>; ask the CLI to run the relevant tests through that subagent</td>
+<td>The subagent panel shows the custom profile; the parent summary names the command, pass/fail count, and failure output. Do not let it nest further subagents without a written reason</td>
+</tr>
+<tr>
+<td>Sandbox negative control</td>
+<td>Start one session with <code>--sandbox</code>; attempt one write outside the workspace and one read denied by policy</td>
+<td>Both fail at the sandbox layer. Linux requires <code>bubblewrap</code> and <code>socat</code>; Windows hard-fails rather than silently running unsandboxed. Never “fix” failure by bypassing the sandbox</td>
+</tr>
+<tr>
+<td>Blocking hook</td>
+<td>Add <code>.devin/hooks.v1.json</code> with a <code>PreToolUse</code> matcher for <code>exec</code>; the command hook blocks <code>rm -rf</code> and force-push patterns with <code>decision: block</code> and a reason</td>
+<td>A benign command still runs; a dangerous command is blocked before execution; the hook log/export shows <code>session_id</code> and <code>prompt_id</code> for correlation</td>
+</tr>
+<tr>
+<td>Least-privilege MCP</td>
+<td>Configure the server in gitignored <code>.devin/mcp_config.local.json</code>; allow only the read tools needed and explicitly deny destructive write/delete tools such as <code>mcp__&lt;server&gt;__delete_*</code></td>
+<td>One read action succeeds, one denied write fails visibly, and no token or personal credential is committed</td>
+</tr>
+<tr>
+<td>Local plugin package</td>
+<td>Package a small plugin with <code>.devin-plugin/plugin.json</code> plus one skill; install with <code>devin plugins install --local ./my-plugin</code>; inspect with <code>devin plugins list</code> and <code>devin plugins info &lt;name&gt;</code></td>
+<td>The skill appears under the plugin namespace, only declared skills/hooks/rules load, and removing the plugin removes the capability</td>
+</tr>
+<tr>
+<td>Rollback proof</td>
+<td>Remove the plugin, disable the MCP server, and rename/disable the hook file; start a clean CLI session</td>
+<td>The plugin namespace, MCP tools, and hook behavior are absent; the rollback note is executable by a second operator</td>
+</tr>
+</tbody>
+</table>
+<p>Boundaries that are part of the rule: custom subagents are experimental; sandbox network filtering is unstable and needs an explicit stability decision; hooks are policy enforcement, not a substitute for least-privilege credentials; plugins installed without <code>--local</code> can follow the signed-in user across machines and cloud sessions.</p>
 <h2 id="walkthrough-recorded-on-devin-cli-v3000-14">Walkthrough — recorded on Devin CLI v3000.14<a class="hlink" href="#walkthrough-recorded-on-devin-cli-v3000-14" aria-hidden="true">#</a></h2>
 <p>A real run, not a mock-up: Devin CLI <code>3000.14.30821</code> on Linux, Pro plan, a throwaway <code>demo-repo</code> with an <code>app.py</code>. Models: <code>swe-2-flash-high</code> for the edit task, <code>swe-2-high</code> for the skill run (both SWE-2 tiers are listed as <strong>Free</strong> in <code>devin models</code>).</p>
 <p><strong>Video (67 s, no audio):</strong> the whole session below, from login to the handoff error.</p>

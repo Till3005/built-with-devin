@@ -51,6 +51,22 @@ daemon はマルチクライアントの挙動も書き換えた：別のター�
 
 **3. フックによるガードレール。** `rm -rf` パターンをブロックしたりマイグレーションにレビューを強制したりする `PreToolUse` フック——強制は期待されるモデル挙動ではなくフックに住む。
 
+## 高度な拡張 drill —— コントロールポイントを証明する
+
+production repo に近づける前に、必ず scratch repository で実行します。artifact を 6 つ作り、それぞれ合格/不合格を確認します。
+
+| Artifact | 実行する操作 | 合格条件 |
+| --- | --- | --- |
+| Custom subagent | `.devin/agents/test-runner.md` を作り、狭い system prompt と `allowed-tools: [read, grep, glob, exec]` を設定し、その subagent に関連 test を実行させる | subagent panel に custom profile が表示され、parent の要約に command、pass/fail 数、失敗出力が入る。書面の理由なく更に subagent を nest させない |
+| Sandbox negative control | `--sandbox` で session を開始し、workspace 外への write と policy で deny された read を 1 回ずつ試す | 両方が sandbox layer で失敗する。Linux では `bubblewrap` と `socat` が必要で、Windows では unsandboxed に fallback せず hard-fail する。sandbox bypass で失敗を「直さない」 |
+| Blocking hook | `.devin/hooks.v1.json` を追加し、`PreToolUse` で `exec` を match させる。command hook は `rm -rf` と force-push pattern に `decision: block` と理由を返す | benign command は実行でき、dangerous command は実行前に block される。hook log/export には correlation 用の `session_id` と `prompt_id` がある |
+| Least-privilege MCP | gitignore 済みの `.devin/mcp_config.local.json` に server を設定し、必要な read tools だけ allow、`mcp__<server>__delete_*` など destructive write/delete tools を明示 deny する | read action が 1 件成功し、deny された write が可視に失敗し、token や個人 credential を commit しない |
+| Local plugin package | `.devin-plugin/plugin.json` と skill 1 件で小さな plugin を作り、`devin plugins install --local ./my-plugin` で install し、`devin plugins list` と `devin plugins info <name>` で確認する | skill が plugin namespace 配下に出て、宣言した skills/hooks/rules だけが load され、plugin 削除で capability も消える |
+| Rollback proof | plugin を削除し、MCP server を無効化し、hook file を rename/disable してから clean CLI session を開始する | plugin namespace、MCP tools、hook behavior が消え、rollback note を別の operator がそのまま実行できる |
+
+境界も rule の一部です。custom subagents は experimental、sandbox network filtering は不安定なため明示的な stability decision が必要、hooks は policy enforcement であって least-privilege credential の代替ではありません。`--local` なしで install した plugin は、sign-in user に追随して別 machine や cloud session でも有効になることがあります。
+
+
 ## 実演 —— Devin CLI v3000.14 で録画
 
 モックではなく実際の実行です：Linux 上の Devin CLI `3000.14.30821`、Pro プラン、`app.py` だけの使い捨て `demo-repo`。モデルは編集タスクに `swe-2-flash-high`、スキル実行に `swe-2-high`（`devin models` では SWE-2 の両ティアが **Free** 表示）。
