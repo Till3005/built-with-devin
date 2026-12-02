@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 INVENTORY = ROOT / "ops/site-upgrade/official-page-inventory.json"
 VERIFIED = ROOT / "ops/site-upgrade/verified-official-urls.json"
-OFFICIAL = re.compile(r"^https://(?:docs\.devin\.ai|devin\.ai|learndevin\.com|cognition\.com|github\.com/CognitionAI)(?:[/?#]|$)")
+OFFICIAL = re.compile(r"^https://(?:docs\.devin\.ai|devin\.ai|learndevin\.com|cognition\.com|github\.com/cognitionai)(?:[/?#]|$)", re.IGNORECASE)
 URL_RE = re.compile(r"https?://[^)\s>\]\"']+")
 
 
@@ -31,8 +31,10 @@ def inventory_urls():
 
 
 def public_files():
-    files = [ROOT / "README.md", ROOT / "docs/index.html", ROOT / "docs/economics.md", ROOT / "docs/devin-bots-anatomy.md", ROOT / "docs/reproducing-devin-bots.md"]
-    files.extend(sorted((ROOT / "guides").glob("*.md")))
+    files = sorted(ROOT.glob("README*.md")) + sorted(ROOT.glob("CURRICULUM*.md"))
+    files.extend(sorted((ROOT / "docs").glob("*.html")))
+    files.extend(sorted((ROOT / "docs").rglob("*.md")))
+    files.extend(sorted((ROOT / "guides").rglob("*.md")))
     return [p for p in files if p.exists()]
 
 
@@ -45,9 +47,6 @@ def main():
         for raw in URL_RE.findall(text):
             url = norm(raw)
             if not OFFICIAL.match(url):
-                continue
-            if url.startswith("https://github.com/CognitionAI/"):
-                checked += 1
                 continue
             checked += 1
             if url not in known:
