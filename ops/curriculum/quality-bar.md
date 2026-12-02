@@ -13,6 +13,7 @@ A guide is excellent when it is:
 5. **Bounded.** It states prerequisites, cost, risk, and what not to do.
 6. **Useful in sequence.** It names what to read before and what the learner can do next.
 7. **Native in each language.** The Chinese, Japanese, and Portuguese versions are written for their readers, not translated word for word.
+8. **Executable.** Rules state trigger, exact action, produced artifact, acceptance check, failure mode, boundary, and evidence; abstract advice is not enough.
 
 ## Required guide shape
 

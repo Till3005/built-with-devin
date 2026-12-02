@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/talking-to-devin.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/talking-to-devin.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guide 18 — Talking to Devin: the prompting doctrine", "description": "Write instructions Devin can't misread — the difference between a session that ships and one that wanders.", "inLanguage": "en", "url": "https://till3005.github.io/built-with-devin/guides/talking-to-devin.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-29"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guide 18 — Talking to Devin: the prompting doctrine", "description": "Write instructions Devin can't misread — the difference between a session that ships and one that wanders.", "inLanguage": "en", "url": "https://till3005.github.io/built-with-devin/guides/talking-to-devin.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guides</a> · <a data-lang-link="ja" href="ja/talking-to-devin.html">日本語</a> · <a data-lang-link="pt" href="pt/talking-to-devin.html">Português</a> · <a data-lang-link="zh" href="zh/talking-to-devin.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">Start here</span><span class="meta-chip">Updated 2026-11-29</span></div>
-<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#why-this-guide-is-first">Why this guide is first</a></li><li class="d2"><a href="#the-four-rules-that-carry-everything-else">The four rules that carry everything else</a></li><li class="d2"><a href="#the-reference-brief">The reference brief</a></li><li class="d2"><a href="#defense-what-to-keep-for-yourself">Defense: what to keep for yourself</a></li><li class="d2"><a href="#composer-mechanics-that-help-the-doctrine">Composer mechanics that help the doctrine</a></li><li class="d2"><a href="#from-instructing-to-owning">From instructing to owning</a></li><li class="d2"><a href="#walkthrough-recorded-on-devin-cli-v3000-14-swe-2-flash-medium">Walkthrough — recorded on Devin CLI v3000.14 (swe-2-flash-medium)</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">Start here</span><span class="meta-chip">Updated 2026-12-03</span></div>
+<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#why-this-guide-is-first">Why this guide is first</a></li><li class="d2"><a href="#the-four-rules-that-carry-everything-else">The four rules that carry everything else</a></li><li class="d2"><a href="#the-executable-brief-quality-gate">The executable brief quality gate</a></li><li class="d2"><a href="#the-reference-brief">The reference brief</a></li><li class="d2"><a href="#defense-what-to-keep-for-yourself">Defense: what to keep for yourself</a></li><li class="d2"><a href="#composer-mechanics-that-help-the-doctrine">Composer mechanics that help the doctrine</a></li><li class="d2"><a href="#from-instructing-to-owning">From instructing to owning</a></li><li class="d2"><a href="#walkthrough-recorded-on-devin-cli-v3000-14-swe-2-flash-medium">Walkthrough — recorded on Devin CLI v3000.14 (swe-2-flash-medium)</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
 <h1>Guide 18 — Talking to Devin: the prompting doctrine</h1>
 <p><strong>Goal:</strong> Write instructions Devin can't misread — the difference between a session that ships and one that wanders.
 <strong>Level:</strong> Start here
@@ -59,6 +59,70 @@
 <p><strong>2. Tell it where to start.</strong> Repo, directory, file, reference implementation, docs URL — anything you'd want if the task landed on <em>your</em> desk. "Use <code>authTemplate.rs</code> as a reference to maintain consistency in error handling" beats a style paragraph every time.</p>
 <p><strong>3. Define success as something checkable.</strong> Not "make sure it works" — a check Devin can run: <em>endpoint returns 200 with fields X/Y/Z</em>, <em>component renders with zero console errors at 1440px and 375px</em>, <code>npm test</code> green. Devin has a full machine — browser, shell, IDE. Tell it to verify its own work ("run <code>npm run dev</code> and confirm <code>/settings</code> renders") and it will QA before you ever see the PR.</p>
 <p><strong>4. Give it feedback loops, not feedback vibes.</strong> Type checkers, linters, tests, CI — the agent's superpower is iterating against error messages. If your repo can't tell it when it's wrong, you're the feedback loop, and that's the expensive configuration.</p>
+<h2 id="the-executable-brief-quality-gate">The executable brief quality gate<a class="hlink" href="#the-executable-brief-quality-gate" aria-hidden="true">#</a></h2>
+<p>Do not start the session until the brief passes all eight checks. A “no” is not a prompt problem to solve by writing more prose; it is missing input.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Gate</th>
+<th>If the answer is no</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Repo, branch/environment, and affected files are named</td>
+<td>Inspect the repo or use DeepWiki/Ask Devin first</td>
+</tr>
+<tr>
+<td>2</td>
+<td>At least one reference implementation, doc, or existing pattern is linked</td>
+<td>Find the pattern before delegating</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Success is a command, state, or observable artifact</td>
+<td>Write the check before writing more requirements</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Constraints and non-goals are explicit</td>
+<td>Add the fence: what not to touch, merge, deploy, or spend</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Access, secrets, and permissions match the task</td>
+<td>Downscope or provision access first</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Required output is named: PR, patch, report, recording, migration plan, or measurement</td>
+<td>Decide what evidence you expect</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Review path is named: CI, Devin Review, human owner, or all three</td>
+<td>Assign review before work starts</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Cost/scope ceiling is stated: timebox, file count, session size, or retry limit</td>
+<td>Split the task or set a checkpoint</td>
+</tr>
+</tbody>
+</table>
+<p>Fill this before delegating:</p>
+<pre><code class="language-text">Repo/files:
+Outcome:
+Reference pattern/doc:
+Verification command or visible state:
+Boundary / non-goal:
+Required evidence:
+Review path:
+Cost or scope ceiling:
+</code></pre>
+<p><strong>First delegation drill.</strong> Pick one real task that a competent teammate could finish in under an hour. Fill the template in five minutes, run exactly one session, and record: session size, ACU usage, user messages, whether Devin self-verified, and which gate failed if it did not. Improve the brief once, then save the improved pattern as a Skill if you expect to use it again.</p>
 <h2 id="the-reference-brief">The reference brief<a class="hlink" href="#the-reference-brief" aria-hidden="true">#</a></h2>
 <p>Cognition's own model prompt, annotated:</p>
 <blockquote>

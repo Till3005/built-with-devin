@@ -18,6 +18,37 @@ Todo guia deste repositório presume uma habilidade: você consegue dizer a Devi
 
 **4. Dê loops de feedback, não vibrações de feedback.** Type checkers, linters, testes, CI — o superpoder do agente é iterar contra mensagens de erro. Se seu repo não consegue dizer quando ele erra, você é o loop de feedback — a configuração mais cara que existe.
 
+## O portão de qualidade de um brief executável
+
+Não inicie a sessão antes de passar nas oito verificações. Um “não” não se resolve escrevendo mais prosa no prompt; significa que falta entrada.
+
+| # | Portão | Se a resposta for não |
+| --- | --- | --- |
+| 1 | Repo, branch/ambiente e arquivos afetados estão nomeados | Inspecione o repo ou use DeepWiki/Ask Devin antes |
+| 2 | Há pelo menos uma implementação, documento ou padrão existente linkado | Encontre o padrão antes de delegar |
+| 3 | Sucesso é um comando, estado ou artefato observável | Escreva a verificação antes de ampliar requisitos |
+| 4 | Restrições e non-goals estão explícitos | Acrescente a cerca: o que não tocar, mergear, deployar ou gastar |
+| 5 | Acesso, secrets e permissões combinam com a tarefa | Reduza o escopo ou provisione acesso primeiro |
+| 6 | A saída exigida está nomeada: PR, patch, relatório, gravação, plano de migração ou medição | Decida qual evidência você espera |
+| 7 | O caminho de revisão está nomeado: CI, Devin Review, owner humano, ou combinação | Defina a revisão antes do trabalho começar |
+| 8 | Há teto de custo/escopo: timebox, número de arquivos, tamanho da sessão ou limite de retries | Divida a tarefa ou crie um checkpoint |
+
+Preencha antes de delegar:
+
+```text
+Repo/files:
+Outcome:
+Reference pattern/doc:
+Verification command or visible state:
+Boundary / non-goal:
+Required evidence:
+Review path:
+Cost or scope ceiling:
+```
+
+**Exercício de primeira delegação.** Escolha uma tarefa real que um colega competente terminaria em menos de uma hora. Preencha o template em cinco minutos, execute exatamente uma sessão e registre: tamanho da sessão, ACUs, mensagens do usuário, se Devin se autoverificou e qual portão falhou se algo falhou. Melhore o brief uma vez; se for reutilizar, salve o padrão melhorado como Skill.
+
+
 ## O brief de referência
 
 O prompt-modelo da própria Cognition, anotado:

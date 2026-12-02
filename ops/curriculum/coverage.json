@@ -50,9 +50,9 @@
         "guides/talking-to-devin.md",
         "guides/the-session-loop.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P0",
-      "notes": "Prompting doctrine exists. The end-to-end first-task lab needs clearer expected evidence."
+      "notes": "Guide 18 now includes an eight-gate executable brief contract and a first delegation drill with observable evidence."
     },
     {
       "id": "acu-efficiency",

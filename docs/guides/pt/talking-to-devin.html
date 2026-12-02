@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/talking-to-devin.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/talking-to-devin.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guia 18 — Falando com Devin: a doutrina do prompt", "description": "Escrever instruções que Devin não pode interpretar errado — a linha entre uma sessão que entrega e uma que vagueia.", "inLanguage": "pt", "url": "https://till3005.github.io/built-with-devin/guides/pt/talking-to-devin.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-29"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guia 18 — Falando com Devin: a doutrina do prompt", "description": "Escrever instruções que Devin não pode interpretar errado — a linha entre uma sessão que entrega e uma que vagueia.", "inLanguage": "pt", "url": "https://till3005.github.io/built-with-devin/guides/pt/talking-to-devin.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guias</a> · <a data-lang-link="en" href="../talking-to-devin.html">English</a> · <a data-lang-link="ja" href="../ja/talking-to-devin.html">日本語</a> · <a data-lang-link="zh" href="../zh/talking-to-devin.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">Comece aqui</span><span class="meta-chip">Atualizado 2026-11-29</span></div>
-<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#por-que-este-guia-vem-primeiro">Por que este guia vem primeiro</a></li><li class="d2"><a href="#as-quatro-regras-que-sustentam-tudo">As quatro regras que sustentam tudo</a></li><li class="d2"><a href="#o-brief-de-referência">O brief de referência</a></li><li class="d2"><a href="#defesa-o-que-fica-com-você">Defesa: o que fica com você</a></li><li class="d2"><a href="#mecânicas-do-composer-que-ajudam-a-doutrina">Mecânicas do composer que ajudam a doutrina</a></li><li class="d2"><a href="#de-instruir-para-delegar-posse">De instruir para delegar posse</a></li><li class="d2"><a href="#passo-a-passo-real-gravado-no-devin-cli-v3000-14-swe-2-flash-medium">Passo a passo real — gravado no Devin CLI v3000.14 (swe-2-flash-medium)</a></li><li class="d2"><a href="#verifique">Verifique</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#cheque-de-conhecimento">Cheque de conhecimento</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">Comece aqui</span><span class="meta-chip">Atualizado 2026-12-03</span></div>
+<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#por-que-este-guia-vem-primeiro">Por que este guia vem primeiro</a></li><li class="d2"><a href="#as-quatro-regras-que-sustentam-tudo">As quatro regras que sustentam tudo</a></li><li class="d2"><a href="#o-portão-de-qualidade-de-um-brief-executável">O portão de qualidade de um brief executável</a></li><li class="d2"><a href="#o-brief-de-referência">O brief de referência</a></li><li class="d2"><a href="#defesa-o-que-fica-com-você">Defesa: o que fica com você</a></li><li class="d2"><a href="#mecânicas-do-composer-que-ajudam-a-doutrina">Mecânicas do composer que ajudam a doutrina</a></li><li class="d2"><a href="#de-instruir-para-delegar-posse">De instruir para delegar posse</a></li><li class="d2"><a href="#passo-a-passo-real-gravado-no-devin-cli-v3000-14-swe-2-flash-medium">Passo a passo real — gravado no Devin CLI v3000.14 (swe-2-flash-medium)</a></li><li class="d2"><a href="#verifique">Verifique</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#cheque-de-conhecimento">Cheque de conhecimento</a></li><li class="d2"><a href="#fontes">Fontes</a></li></ol></details>
 <h1>Guia 18 — Falando com Devin: a doutrina do prompt</h1>
 <p><strong>Objetivo:</strong> Escrever instruções que Devin não pode interpretar errado — a linha entre uma sessão que entrega e uma que vagueia.
 <strong>Nível:</strong> Comece aqui
@@ -59,6 +59,70 @@
 <p><strong>2. Diga por onde começar.</strong> Repositório, diretório, arquivo, implementação de referência, URL de docs — tudo que você quereria se a tarefa caísse na <em>sua</em> mesa. "Use <code>authTemplate.rs</code> como referência para manter consistência no tratamento de erros" vence um parágrafo de estilo sempre.</p>
 <p><strong>3. Defina sucesso como algo verificável.</strong> Não "garanta que funciona" — um check que Devin pode rodar: <em>endpoint retorna 200 com campos X/Y/Z</em>, <em>componente renderiza sem erros de console em 1440px e 375px</em>, <code>npm test</code> verde. Devin tem uma máquina completa — browser, shell, IDE. Mande-o verificar o próprio trabalho ("rode <code>npm run dev</code> e confirme que <code>/settings</code> renderiza") e ele faz QA antes de você ver o PR.</p>
 <p><strong>4. Dê loops de feedback, não vibrações de feedback.</strong> Type checkers, linters, testes, CI — o superpoder do agente é iterar contra mensagens de erro. Se seu repo não consegue dizer quando ele erra, você é o loop de feedback — a configuração mais cara que existe.</p>
+<h2 id="o-portão-de-qualidade-de-um-brief-executável">O portão de qualidade de um brief executável<a class="hlink" href="#o-portão-de-qualidade-de-um-brief-executável" aria-hidden="true">#</a></h2>
+<p>Não inicie a sessão antes de passar nas oito verificações. Um “não” não se resolve escrevendo mais prosa no prompt; significa que falta entrada.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Portão</th>
+<th>Se a resposta for não</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Repo, branch/ambiente e arquivos afetados estão nomeados</td>
+<td>Inspecione o repo ou use DeepWiki/Ask Devin antes</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Há pelo menos uma implementação, documento ou padrão existente linkado</td>
+<td>Encontre o padrão antes de delegar</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Sucesso é um comando, estado ou artefato observável</td>
+<td>Escreva a verificação antes de ampliar requisitos</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Restrições e non-goals estão explícitos</td>
+<td>Acrescente a cerca: o que não tocar, mergear, deployar ou gastar</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Acesso, secrets e permissões combinam com a tarefa</td>
+<td>Reduza o escopo ou provisione acesso primeiro</td>
+</tr>
+<tr>
+<td>6</td>
+<td>A saída exigida está nomeada: PR, patch, relatório, gravação, plano de migração ou medição</td>
+<td>Decida qual evidência você espera</td>
+</tr>
+<tr>
+<td>7</td>
+<td>O caminho de revisão está nomeado: CI, Devin Review, owner humano, ou combinação</td>
+<td>Defina a revisão antes do trabalho começar</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Há teto de custo/escopo: timebox, número de arquivos, tamanho da sessão ou limite de retries</td>
+<td>Divida a tarefa ou crie um checkpoint</td>
+</tr>
+</tbody>
+</table>
+<p>Preencha antes de delegar:</p>
+<pre><code class="language-text">Repo/files:
+Outcome:
+Reference pattern/doc:
+Verification command or visible state:
+Boundary / non-goal:
+Required evidence:
+Review path:
+Cost or scope ceiling:
+</code></pre>
+<p><strong>Exercício de primeira delegação.</strong> Escolha uma tarefa real que um colega competente terminaria em menos de uma hora. Preencha o template em cinco minutos, execute exatamente uma sessão e registre: tamanho da sessão, ACUs, mensagens do usuário, se Devin se autoverificou e qual portão falhou se algo falhou. Melhore o brief uma vez; se for reutilizar, salve o padrão melhorado como Skill.</p>
 <h2 id="o-brief-de-referência">O brief de referência<a class="hlink" href="#o-brief-de-referência" aria-hidden="true">#</a></h2>
 <p>O prompt-modelo da própria Cognition, anotado:</p>
 <blockquote>
