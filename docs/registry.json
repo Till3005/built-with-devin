@@ -13,9 +13,14 @@
       "name": "Android Bot",
       "owner": "Cognition",
       "owns": "Devin's Android app, end to end",
-      "results": "Prompted \"your job is to product manage the android app\" on Sep 28, 2026 — filed its own tickets, ran a Devin session per ticket, shipped to Google Play open beta in 44 days: 1,134 PRs merged, 344,651 lines of Kotlin, 2,841 screenshot tests. Its human sent 183 messages total — 22 days of complete silence — and 88% of PRs were self-merged. GA'd Nov 23 at full iOS parity — shipped and still maintained with zero Android engineers, ever.",
-      "sources": [],
-      "updated_on": "2026-11-24"
+      "results": "Prompted \"your job is to product manage the android app\" on Sep 28, 2026 — filed its own tickets, ran a Devin session per ticket, shipped to Google Play open beta in 44 days: 1,134 PRs merged, 344,651 lines of Kotlin, 2,841 screenshot tests. Its human sent 183 messages total, including a 22-day silent stretch. (launch post)",
+      "sources": [
+        {
+          "text": "launch post",
+          "url": "https://devin.ai/blog/introducing-devin-bots"
+        }
+      ],
+      "updated_on": "2026-12-02"
     },
     {
       "name": "Layout Bot",
@@ -29,18 +34,18 @@
       "name": "Super Jenny",
       "owner": "Jenny Xu (community)",
       "owns": "An entire mobile game studio",
-      "results": "~20 Bots (dev, Unity, releases, UI, iOS, Android, device testing) under one orchestrating Bot; the only human answers a consolidated Slack thread 4×/day with emoji. ~50 → 1,900 PRs/week, studio revenue 6×'d, shipping weekly. Published as community template SuperJennyStack. She then built BotSpeak — a token-saving bot-to-bot shorthand (ASD-STE100, ACK codes, emoji receipts; full prose only for the human): bot-made decisions 12×'d in 6 days. (Jenny's thread, BotSpeak post)",
+      "results": "Cognition reports that the studio went from about 50 to 1,900 PRs/week and shipped weekly. Jenny separately reports that after adopting BotSpeak, bot-made decisions increased 12× in six days. Published as community template SuperJennyStack. (launch post, BotSpeak post)",
       "sources": [
         {
-          "text": "Jenny's thread",
-          "url": "https://x.com/xujennyc"
+          "text": "launch post",
+          "url": "https://devin.ai/blog/introducing-devin-bots"
         },
         {
           "text": "BotSpeak post",
           "url": "https://x.com/xujennyc/status/2123111543105868166"
         }
       ],
-      "updated_on": "2026-11-18"
+      "updated_on": "2026-12-02"
     },
     {
       "name": "dabit3's fleet",
@@ -58,28 +63,28 @@
     {
       "name": "Onboarding QA Bot",
       "owner": "Cognition (Walden Yan)",
-      "owns": "QA of 30+ onboarding flows, 24/7",
-      "results": "Maintains self-updating Playwright scripts, an agent job queue, and a live board view it built itself — \"found way more bugs than I would have had patience to discover.\" (@waldenyan)",
+      "owns": "QA of onboarding flows",
+      "results": "Walden Yan reports testing 30+ onboarding flows around the clock, using self-updating Playwright scripts, an agent job queue and a live board. (Walden Yan's post)",
       "sources": [
         {
-          "text": "@walden_yan",
-          "url": "https://x.com/walden_yan"
+          "text": "Walden Yan's post",
+          "url": "https://x.com/walden_yan/status/2122740859955454421"
         }
       ],
-      "updated_on": "2026-11-18"
+      "updated_on": "2026-12-02"
     },
     {
       "name": "\"Phil\"",
       "owner": "Harvey",
       "owns": "Collaborative Word-compatible editor engine",
-      "results": "~30 agents wrote 1M+ lines of Rust + TypeScript in 3 weeks, no human engineers — verified continuously against real Microsoft Word behavior and simulated lawyer negotiations; humans steer through memory + decision logs. (Gabe Pereyra)",
+      "results": "Gabe Pereyra reports that an all-agent team wrote over one million lines in three weeks for the Rust and TypeScript editor, with continuous verification against real Microsoft Word behavior and simulated lawyer negotiations. (Gabe Pereyra's write-up)",
       "sources": [
         {
-          "text": "Gabe Pereyra",
-          "url": "https://x.com/gabepereyra"
+          "text": "Gabe Pereyra's write-up",
+          "url": "https://x.com/gabepereyra/status/2122756324173992166"
         }
       ],
-      "updated_on": "2026-11-18"
+      "updated_on": "2026-12-02"
     },
     {
       "name": "Shared bot fleet",
@@ -456,22 +461,18 @@
     },
     {
       "name": "SupaSEO",
-      "description": "Noah Zixin Zhang's local SEO + AI-citation tracker (Google Maps/organic ranks plus whether ChatGPT/Perplexity cite you; BYOK scans, one-time $99 license): the app was built end-to-end by an 8-Bot fleet in ~48 hours — a Chief-of-Staff Bot routing work through a product-lead Bot to specialist Bots, ~951 commits, while the human handled only the landing page (launch post, giveaway/setup post).",
+      "description": "Noah Zixin Zhang's local SEO and AI-citation tracker. Zhang reports that Devin Bots built it in 48 hours.",
       "sources": [
         {
           "text": "SupaSEO",
           "url": "https://supaseo.dev"
         },
         {
-          "text": "launch post",
-          "url": "https://x.com/noah_z_zhang/status/2124146220159377769"
-        },
-        {
-          "text": "giveaway/setup post",
-          "url": "https://x.com/noah_z_zhang/status/2124158990221259110"
+          "text": "reports",
+          "url": "https://x.com/noah_z_zhang/status/2124631768594563315"
         }
       ],
-      "updated_on": "2026-11-21"
+      "updated_on": "2026-12-02"
     }
   ],
   "enterprise_cases": [
@@ -754,14 +755,14 @@
     {
       "company": "Endava",
       "deployment": "Enterprise-wide provision",
-      "result": "2,000+ employees on platform; 3× in four months; 78% PR merge rate",
+      "result": "2,000+ employees provisioned; 1,000+ monthly active users, up 4.3× in four months; 78% PR merge rate",
       "sources": [
         {
           "text": "Endava",
           "url": "https://devin.ai/customers/endava"
         }
       ],
-      "updated_on": "2026-11-18"
+      "updated_on": "2026-12-02"
     },
     {
       "company": "Tavrn",
@@ -958,14 +959,14 @@
     {
       "company": "Zeb",
       "deployment": "NetSuite→Databricks delivery partner",
-      "result": "A global investment-advisory client's 4-week migration delivered in 2.5 weeks; a Fortune 500 energy company migrated a 142-object platform to Unity Catalog in 8 days",
+      "result": "Zeb delivered a global investment-advisory client's 4-week migration in 2.5 weeks. Separately, an unnamed Fortune 500 energy company migrated a 142-object platform in 8 days",
       "sources": [
         {
           "text": "Zeb",
           "url": "https://devin.ai/blog/devin-for-databricks-migrations"
         }
       ],
-      "updated_on": "2026-11-19"
+      "updated_on": "2026-12-02"
     },
     {
       "company": "Gamma",

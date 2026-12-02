@@ -11,12 +11,12 @@ A running ledger of the *published, auditable* cost/return numbers — the thing
 
 | Number | Deployment | Context |
 | --- | --- | --- |
-| **~$17/hour** of engineering output | [Compiled Health](https://devin.ai/customers/compiledhealth) | ~430 engineer-hours delivered by 2 researchers in 2 months — "≈ +4 engineers" on a 4-person team |
+| **~$17/hour** of engineering output | [Compiled Health](https://devin.ai/customers/compiledhealth) | ~430 measured engineer-hours delivered by Devin in two weeks — "≈ +4 engineers" on a 4-person team; 2 researchers brought the larger benchmark near completion in 2 months |
 | **20× cost savings** | [Nubank](https://devin.ai/customers/nubank) | Migration program vs. the same work staffed conventionally; 8–12× engineering efficiency alongside |
-| **85% cost reduction** on legacy-app revamps | [The Citation Group](https://devin.ai/customers/thecitationgroup) | ROI-measured rollout; 271 merged PRs @ 80% in 3 months |
+| **85% reduction in legacy-app refresh time** | [The Citation Group](https://devin.ai/customers/thecitationgroup) | ROI-measured rollout; 271 merged PRs at an 80% merge rate in the first 3 months |
 | **50% engineering efficiency gain** | The Citation Group | Same study |
 | **37% net cost saving** vs a conventional rebuild | [Odyssey Logistics](https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving) | Cognizant-delivered Access/VBA → cloud-native TMS; fixed budget, accelerated timeline, delivery throughput up ~⅓ |
-| Job sized at **5–10 engineers × a year**, done by 3 engineers + a ~10-agent Devin fleet in weeks | [Gamma](https://research.gamma.app/2026/11/pptx-import) | PowerPoint import rebuilt via 3,500+ merges; sister program's human interventions fell 10–15/deck → full autonomy |
+| Job sized at **5–10 engineers × a year**, done by 3 engineers + a Devin fixer fleet in weeks | [Gamma](https://research.gamma.app/2026/11/pptx-import) | PowerPoint import rebuilt via 3,500+ merges; at peak ten fixers worked at once. In the separate template factory, human interventions fell 10–15/deck → full autonomy by October |
 
 ## Throughput per person
 
@@ -30,12 +30,12 @@ A running ledger of the *published, auditable* cost/return numbers — the thing
 | 30% more PRs per engineer vs. Claude Code alone | [Latent Health](https://devin.ai/customers/latent) |
 | ~2× user-story output in three months | [GE Aerospace](https://devin.ai/customers/geaerospace) |
 | 2× engineering throughput; 4× faster automation rollout | [Rohlik Group](https://devin.ai/customers/rohlikgroup) |
-| 3× deployment growth in four months; 78% PR merge rate | [Endava](https://devin.ai/customers/endava) (2,000+ employees) | |
+| 1,000+ monthly active users, up 4.3× in four months; 78% PR merge rate | [Endava](https://devin.ai/customers/endava) (2,000+ employees provisioned) | |
 | **93% of merged code Devin-originated**; alert→investigation 35s | [Tavrn](https://devin.ai/customers/tavrn) |
 | 20–40 bugs/alerts first-passed daily in ~5 min; Sentry noise −50% | [Crosby](https://devin.ai/customers/crosby) |
 | 25% of total code volume — tied top contributor | [Hamming](https://devin.ai/customers/hamming) |
 | **40× merged-PR throughput on 2.7× headcount** (>10×/engineer) | [Cognition internal](https://aietalks.com/talks/40x-more-merged-prs-with-2-7x-the-engineers) |
-| 4-week client migration delivered in 2.5 weeks; 142-object platform in 8 days | [Zeb](https://devin.ai/blog/devin-for-databricks-migrations) (NetSuite→Databricks delivery partner) |
+| 4-week client migration delivered by Zeb in 2.5 weeks; separate 142-object energy-company platform in 8 days | [Devin for Databricks Migrations](https://devin.ai/blog/devin-for-databricks-migrations) |
 
 ## The honest-ledger rule
 

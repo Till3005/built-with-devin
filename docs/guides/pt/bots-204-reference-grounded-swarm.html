@@ -51,7 +51,7 @@
 <h1>Guia 5 — Enxame ancorado em referência</h1>
 <p><strong>Objetivo:</strong> dirigir um enxame de agentes para escrever um sistema grande e <em>verificável</em> — onde a correção é checada continuamente contra uma referência confiável, não contra impressões.
 <strong>Nível:</strong> avançado
-<strong>Implantação de origem:</strong> o <strong>"Phil"</strong> da Harvey — segundo o relato direto de Gabe Pereyra, ~30 agentes escreveram um motor de editor colaborativo compatível com Word em Rust + TypeScript: <strong>1M+ linhas em 3 semanas, zero engenheiros humanos</strong>. Verificado continuamente contra o comportamento real do Microsoft Word e negociações de advogados simuladas. Humanos direcionaram via memória + logs de decisão, nunca lendo código.
+<strong>Implantação de origem:</strong> o <strong>"Phil"</strong> da Harvey — segundo o relato direto de Gabe Pereyra, um time totalmente de agentes escreveu um motor de editor colaborativo compatível com Word em Rust + TypeScript: <strong>1M+ linhas em 3 semanas, zero engenheiros humanos</strong>. Verificado continuamente contra o comportamento real do Microsoft Word e negociações de advogados simuladas. Humanos direcionaram via memória + logs de decisão, nunca lendo código.
 <strong>Fontes:</strong> relato de lançamento de Gabe Pereyra (<a href="https://x.com/gabepereyra/status/2122756324173992166">post direto</a>) · <a href="https://devin.ai/blog/introducing-devin-bots">post de lançamento</a></p>
 <h2 id="o-padrão">O padrão<a class="hlink" href="#o-padrão" aria-hidden="true">#</a></h2>
 <p>Um enxame falha quando ninguém consegue dizer se a saída está certa. O Phil funcionou porque cada linha podia ser checada contra uma <strong>referência de verdade</strong>: o Microsoft Word real. O trabalho do time de agentes era <em>igualar</em> — um alvo objetivo e continuamente verificável — não <em>inventar</em>.</p>
@@ -59,7 +59,7 @@
             ▲ compara
             │
 ┌───────────┴────────────┐
-│  enxame de ~30 agentes │──► 1M+ LOC (Rust + TypeScript)
+│ time hierárquico de agentes │──► 1M+ LOC (Rust + TypeScript)
 └────────────────────────┘
             ▲ direciona
             │
@@ -98,7 +98,7 @@
 </ul>
 <p>Coloque a comparação no CI ou num script que o enxame roda constantemente — "a saída bate com a referência?" precisa ser barato e automático, ou os agentes desviam entre checagens.</p>
 <h2 id="passo-2-decomponha-em-fatias-possuídas">Passo 2 — Decomponha em fatias possuídas<a class="hlink" href="#passo-2-decomponha-em-fatias-possuídas" aria-hidden="true">#</a></h2>
-<p>~30 agentes não compartilhavam um backlog — o trabalho foi fatiado para que cada agente fosse dono de um subsistema (modelo de documento, motor de layout, protocolo de colaboração, …). Estruture como o organograma do Guia 4, exceto que cada "funcionário" é uma sessão de código apontada para uma fronteira de módulo:</p>
+<p>Os agentes não compartilhavam um backlog — o trabalho foi fatiado para que cada agente fosse dono de um subsistema (modelo de documento, motor de layout, protocolo de colaboração, …). Estruture como o organograma do Guia 4, exceto que cada "funcionário" é uma sessão de código apontada para uma fronteira de módulo:</p>
 <pre><code class="language-text">You own the &lt;module&gt;. Its contract is &lt;interface/reference behavior&gt;.
 Your PRs are accepted when the reference checks pass — not when the
 code looks done.
@@ -134,7 +134,7 @@ code looks done.
 </ol>
 <h2 id="fontes">Fontes<a class="hlink" href="#fontes" aria-hidden="true">#</a></h2>
 <ul>
-<li><a href="https://x.com/gabepereyra/status/2122756324173992166">Post direto de Gabe Pereyra</a> — relato do Phil da Harvey: ~30 agentes, 1M+ LOC, verificação por referência ao Word, simulações de advogados</li>
+<li><a href="https://x.com/gabepereyra/status/2122756324173992166">Post direto de Gabe Pereyra</a> — relato do Phil da Harvey: time de agentes, 1M+ LOC, verificação por referência ao Word, simulações de advogados</li>
 <li><a href="https://devin.ai/blog/introducing-devin-bots">Introducing Devin Bots</a></li>
 <li>Relacionado: <a href="bots-203-multi-bot-org.html">Guia 4 — Organização multi-Bot</a> (mesma hierarquia, propósito diferente: operação vs. construção)</li>
 </ul>

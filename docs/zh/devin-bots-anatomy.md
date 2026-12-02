@@ -36,7 +36,6 @@ PRs land (or escalate) → memory updates → repeat
 | 指标 | 部署 | 来源 |
 | --- | --- | --- |
 | 1,134 个合并 PR / 344,651 行 Kotlin / 2,841 个截图测试 | Android Bot，44 天 | 发布博客 |
-| 88% PR 自主合并 | Android Bot | 发布博客 |
 | 3 周 159 个 PR，卡顿 −70% | Layout Bot | 发布博客 |
 | ~50 → 1,900 PR/周，工作室营收 ×6 | SuperJennyStack | Jenny Xu |
 | 3 周 100 万+ 行 Rust+TS，零人类工程师 | Harvey Phil | Gabe Pereyra |
@@ -54,7 +53,6 @@ PRs land (or escalate) → memory updates → repeat
 ## 已知边界
 
 - Bot 在"完成"可被检查的地方最强（测试、截图、回放流量、参照实现）。开放式判断类工作仍会走 Needs-you 上浮。
-- 自主合并率（88%）的前提是仓库的 CI + 评审门已经按自动合并配置好——不是默认值。
 - 记忆是可编辑的：运营者可以也确实直接在 Bot 的聊天里纠正它累积的认知。
 
 ## 来源

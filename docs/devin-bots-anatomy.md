@@ -36,9 +36,8 @@ Key difference from a one-shot session: the Bot persists. The Android Bot ran **
 | Metric | Deployment | Source |
 | --- | --- | --- |
 | 1,134 merged PRs / 344,651 lines Kotlin / 2,841 screenshot tests | Android Bot, 44 days | launch post |
-| 88% of PRs self-merged | Android Bot | launch post |
 | 159 PRs in 3 weeks, jank −70% | Layout Bot | launch post |
-| ~50 → 1,900 PRs/week, studio revenue ×6 | SuperJennyStack | Jenny Xu |
+| ~50 → 1,900 PRs/week, weekly releases | SuperJennyStack | launch post |
 | 1M+ lines Rust+TS in 3 weeks, zero human engineers | Harvey Phil | Gabe Pereyra |
 | 4.5× more PRs merged per message (beta-wide) | 1,000+ beta testers | Fortune |
 | 2,000+ PRs/week merged at Cognition; 40× merge throughput; 1,000+ PRs from one autonomous goal | Cognition internal | Fortune |
@@ -54,7 +53,6 @@ Key difference from a one-shot session: the Bot persists. The Android Bot ran **
 ## Known boundaries
 
 - Bots are strongest where "done" is checkable (tests, screenshots, replayed traffic, reference implementations). Open-ended judgment work still routes through Needs-you.
-- Self-merge rates (88%) reflect repos where CI + review gates were already configured for autonomous merges — not a default.
 - Memory is editable: operators can and do correct a bot's accumulated beliefs directly in its chat.
 - **Fleet observability doesn't scale by itself.** The independent [100 Days of Devin](https://www.raijuna.com/blog/devin-100-day-challenge-day-1) log reports session tracking is the first operational wall at ~15 bots ("which one produced this PR?"), and environment setup alone consumed ~18% of weekly quota.
 - **Shared Bots are scoped, not org-wide.** Under the Nov 20 Access & Sharing rollout, shared Bots and service users see only the repos, secrets, playbooks and skills explicitly granted to them — a Bot that can message you may still be unable to read the repo it needs ([access & security docs](https://docs.devin.ai/work-with-devin/bots/access-and-security)).

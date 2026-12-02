@@ -6,6 +6,55 @@
   <description>New entries indexed in the built-with-devin registry.</description>
   <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>Indexed: Android Bot</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:Android Bot</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Cognition — Devin's Android app, end to end</description>
+  </item>
+  <item>
+    <title>Indexed: Super Jenny</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:Super Jenny</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Jenny Xu (community) — An entire mobile game studio</description>
+  </item>
+  <item>
+    <title>Indexed: Onboarding QA Bot</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:Onboarding QA Bot</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Cognition (Walden Yan) — QA of onboarding flows</description>
+  </item>
+  <item>
+    <title>Indexed: "Phil"</title>
+    <link>https://till3005.github.io/built-with-devin/#deployments</link>
+    <guid isPermaLink="false">bot:"Phil"</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Harvey — Collaborative Word-compatible editor engine</description>
+  </item>
+  <item>
+    <title>Indexed: SupaSEO</title>
+    <link>https://till3005.github.io/built-with-devin/#products</link>
+    <guid isPermaLink="false">product:SupaSEO</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Noah Zixin Zhang's local SEO and AI-citation tracker. Zhang reports that Devin Bots built it in 48 hours.</description>
+  </item>
+  <item>
+    <title>Indexed: Endava</title>
+    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
+    <guid isPermaLink="false">enterprise:Endava</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Enterprise-wide provision</description>
+  </item>
+  <item>
+    <title>Indexed: Zeb</title>
+    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
+    <guid isPermaLink="false">enterprise:Zeb</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description>NetSuite→Databricks delivery partner</description>
+  </item>
+  <item>
     <title>Indexed: CI Doctor</title>
     <link>https://till3005.github.io/built-with-devin/#deep</link>
     <guid isPermaLink="false">template:CI Doctor</guid>
@@ -46,13 +95,6 @@
     <guid isPermaLink="false">bot:GTM Engineering fleet</guid>
     <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     <description>Cognition (Will Hunter) — Revenue workstreams: people/company data, signals, Salesforce, the GTM app, security</description>
-  </item>
-  <item>
-    <title>Indexed: Android Bot</title>
-    <link>https://till3005.github.io/built-with-devin/#deployments</link>
-    <guid isPermaLink="false">bot:Android Bot</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Cognition — Devin's Android app, end to end</description>
   </item>
   <item>
     <title>Indexed: Exa agent island</title>
@@ -97,13 +139,6 @@
     <description>The Poke from your texts doing real engineering — fixes the bug, opens the PR, chases the review (the acquired startup, now a template)</description>
   </item>
   <item>
-    <title>Indexed: SupaSEO</title>
-    <link>https://till3005.github.io/built-with-devin/#products</link>
-    <guid isPermaLink="false">product:SupaSEO</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Noah Zixin Zhang's local SEO + AI-citation tracker (Google Maps/organic ranks plus whether ChatGPT/Perplexity cite you; BYOK scans, one-time $99 license): the app was built end-to-end by an 8-Bot fleet in ~48 hours — a Chief-of-Staff Bot routing work through a product-lead Bot to specialist Bots, ~951 commits, while the human handled only the landing page (launch post, giveaway/setup post).</description>
-  </item>
-  <item>
     <title>Indexed: AngelList</title>
     <link>https://till3005.github.io/built-with-devin/#enterprise</link>
     <guid isPermaLink="false">enterprise:AngelList</guid>
@@ -144,41 +179,6 @@
     <guid isPermaLink="false">product:CosmosOS + NEXI</guid>
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     <description>A year-11 student's shipped trio from a month on Max: CosmosOS, his own Linux distribution built by Devin between classes; NEXI, a family of local models; and a multi-agent IDE (full account).</description>
-  </item>
-  <item>
-    <title>Indexed: Finch</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Finch</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Slack→Linear intake → log/trace investigation → browser test → same-day PR</description>
-  </item>
-  <item>
-    <title>Indexed: Eight Sleep</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Eight Sleep</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Devin across the company incl. non-engineers</description>
-  </item>
-  <item>
-    <title>Indexed: Melius</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Melius</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Primary cloud-session interface; morning automation sweeps PRs stale &gt;7d, fixes tests, tags a human</description>
-  </item>
-  <item>
-    <title>Indexed: Hamming</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Hamming</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>"Devinable" task framework — bounded tasks + clear specs + objective evals; codebase optimized for agents (functional &gt; OOP, eval-driven)</description>
-  </item>
-  <item>
-    <title>Indexed: Litera</title>
-    <link>https://till3005.github.io/built-with-devin/#enterprise</link>
-    <guid isPermaLink="false">enterprise:Litera</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <description>QE Evolution — specialized Devin agents embedded in scrum teams; "AI composers" role</description>
   </item>
 </channel>
 </rss>

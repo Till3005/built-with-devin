@@ -51,7 +51,7 @@
 <h1>ガイド 5 — 参照基盤スウォーム</h1>
 <p><strong>目標：</strong> エージェントの群れに大規模で<em>検証可能な</em>システムを書かせる——正しさを雰囲気ではなく信頼できる参照に対して継続的にチェックする。
 <strong>レベル：</strong> 上級
-<strong>出典となる導入事例：</strong> Harvey の <strong>「Phil」</strong>——Gabe Pereyra の一次記事では、約 30 のエージェントが Rust + TypeScript で Word 互換の共同編集エンジンを記述：<strong>3 週間で 100 万行超、人間のエンジニア 0 人</strong>。実際の Microsoft Word の挙動とシミュレートされた弁護士の交渉に対して継続検証。人間はメモリ + 決定ログを通じて操縦し、コードは一切読まなかった。
+<strong>出典となる導入事例：</strong> Harvey の <strong>「Phil」</strong>——Gabe Pereyra の一次記事では、all-agent チームが Rust + TypeScript で Word 互換の共同編集エンジンを記述：<strong>3 週間で 100 万行超、人間のエンジニア 0 人</strong>。実際の Microsoft Word の挙動とシミュレートされた弁護士の交渉に対して継続検証。人間はメモリ + 決定ログを通じて操縦し、コードは一切読まなかった。
 <strong>出典：</strong> Gabe Pereyra のローンチ記事（<a href="https://x.com/gabepereyra/status/2122756324173992166">直接ポスト</a>）· <a href="https://devin.ai/blog/introducing-devin-bots">ローンチ記事</a></p>
 <h2 id="パターン">パターン<a class="hlink" href="#パターン" aria-hidden="true">#</a></h2>
 <p>出力が正しいか誰も判定できないとき、スウォームは失敗する。Phil が機能したのは、すべての行が<strong>真実の参照</strong>——本物の Microsoft Word——に対して検査できたから。エージェントチームの仕事は<em>発明</em>ではなく<em>一致</em>——客観的で継続的に検査可能な目標。</p>
@@ -98,7 +98,7 @@
 </ul>
 <p>比較を CI かスウォームが常時走らせるスクリプトに組み込む——「出力が参照と一致するか」は安価で自動でなければならない。さもないとエージェントはチェックとチェックの間に漂流する。</p>
 <h2 id="ステップ-2-所有されるスライスに分解する">ステップ 2 — 所有されるスライスに分解する<a class="hlink" href="#ステップ-2-所有されるスライスに分解する" aria-hidden="true">#</a></h2>
-<p>約 30 のエージェントは一つのバックログを共有しなかった——各エージェントがサブシステム（文書モデル、レイアウトエンジン、共同編集プロトコル…）を所有するよう作業が切り分けられた。ガイド 4 の組織図と同じ構造だが、すべての「従業員」がモジュール境界を向いたコーディングセッション：</p>
+<p>これらのエージェントは一つのバックログを共有しなかった——各エージェントがサブシステム（文書モデル、レイアウトエンジン、共同編集プロトコル…）を所有するよう作業が切り分けられた。ガイド 4 の組織図と同じ構造だが、すべての「従業員」がモジュール境界を向いたコーディングセッション：</p>
 <pre><code class="language-text">You own the &lt;module&gt;. Its contract is &lt;interface/reference behavior&gt;.
 Your PRs are accepted when the reference checks pass — not when the
 code looks done.

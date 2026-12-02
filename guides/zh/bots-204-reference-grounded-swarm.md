@@ -2,7 +2,7 @@
 
 **目标：** 指挥一个 agent swarm 写出大型且*可验证*的系统——正确性持续对照可信基准检验，而不是对照感觉。
 **级别：** 高级
-**出处部署：** Harvey 的 **"Phil"**——据 Gabe Pereyra 的第一手实录，~30 个 agent 写出协作式、Word 兼容的编辑器引擎（Rust + TypeScript）：**3 周 100 万+ 行，零人类工程师**。持续对照真实 Microsoft Word 行为和模拟律师谈判验证。人类通过记忆 + 决策日志掌舵，从不读代码。
+**出处部署：** Harvey 的 **"Phil"**——据 Gabe Pereyra 的第一手实录，一支全 agent 团队写出协作式、Word 兼容的编辑器引擎（Rust + TypeScript）：**3 周 100 万+ 行，零人类工程师**。持续对照真实 Microsoft Word 行为和模拟律师谈判验证。人类通过记忆 + 决策日志掌舵，从不读代码。
 **来源：** Gabe Pereyra 的发布实录（[直接帖子](https://x.com/gabepereyra/status/2122756324173992166)）· [launch post](https://devin.ai/blog/introducing-devin-bots)
 
 ## 模式
@@ -14,7 +14,7 @@ swarm 失败的原因是没人能判断输出对不对。Phil 成功是因为每
             ▲ compare
             │
 ┌───────────┴────────────┐
-│  swarm of ~30 agents   │──► 1M+ LOC (Rust + TypeScript)
+│  层级化 agent 团队        │──► 1M+ LOC (Rust + TypeScript)
 └────────────────────────┘
             ▲ steer
             │
@@ -43,7 +43,7 @@ swarm 失败的原因是没人能判断输出对不对。Phil 成功是因为每
 
 ## 第 2 步 — 拆成各有归属的切片
 
-~30 个 agent 不共享同一个 backlog——工作按子系统切分，每个 agent 拥有一个（文档模型、排版引擎、协作协议……）。结构同第 4 篇的组织架构，只是每个"员工"都是对准模块边界的编码会话：
+这些 agent 不共享同一个 backlog——工作按子系统切分，每个 agent 拥有一个（文档模型、排版引擎、协作协议……）。结构同第 4 篇的组织架构，只是每个"员工"都是对准模块边界的编码会话：
 
 ```text
 You own the <module>. Its contract is <interface/reference behavior>.

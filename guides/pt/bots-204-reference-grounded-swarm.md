@@ -2,7 +2,7 @@
 
 **Objetivo:** dirigir um enxame de agentes para escrever um sistema grande e *verificável* — onde a correção é checada continuamente contra uma referência confiável, não contra impressões.
 **Nível:** avançado
-**Implantação de origem:** o **"Phil"** da Harvey — segundo o relato direto de Gabe Pereyra, ~30 agentes escreveram um motor de editor colaborativo compatível com Word em Rust + TypeScript: **1M+ linhas em 3 semanas, zero engenheiros humanos**. Verificado continuamente contra o comportamento real do Microsoft Word e negociações de advogados simuladas. Humanos direcionaram via memória + logs de decisão, nunca lendo código.
+**Implantação de origem:** o **"Phil"** da Harvey — segundo o relato direto de Gabe Pereyra, um time totalmente de agentes escreveu um motor de editor colaborativo compatível com Word em Rust + TypeScript: **1M+ linhas em 3 semanas, zero engenheiros humanos**. Verificado continuamente contra o comportamento real do Microsoft Word e negociações de advogados simuladas. Humanos direcionaram via memória + logs de decisão, nunca lendo código.
 **Fontes:** relato de lançamento de Gabe Pereyra ([post direto](https://x.com/gabepereyra/status/2122756324173992166)) · [post de lançamento](https://devin.ai/blog/introducing-devin-bots)
 
 ## O padrão
@@ -14,7 +14,7 @@ Um enxame falha quando ninguém consegue dizer se a saída está certa. O Phil f
             ▲ compara
             │
 ┌───────────┴────────────┐
-│  enxame de ~30 agentes │──► 1M+ LOC (Rust + TypeScript)
+│ time hierárquico de agentes │──► 1M+ LOC (Rust + TypeScript)
 └────────────────────────┘
             ▲ direciona
             │
@@ -43,7 +43,7 @@ Coloque a comparação no CI ou num script que o enxame roda constantemente — 
 
 ## Passo 2 — Decomponha em fatias possuídas
 
-~30 agentes não compartilhavam um backlog — o trabalho foi fatiado para que cada agente fosse dono de um subsistema (modelo de documento, motor de layout, protocolo de colaboração, …). Estruture como o organograma do Guia 4, exceto que cada "funcionário" é uma sessão de código apontada para uma fronteira de módulo:
+Os agentes não compartilhavam um backlog — o trabalho foi fatiado para que cada agente fosse dono de um subsistema (modelo de documento, motor de layout, protocolo de colaboração, …). Estruture como o organograma do Guia 4, exceto que cada "funcionário" é uma sessão de código apontada para uma fronteira de módulo:
 
 ```text
 You own the <module>. Its contract is <interface/reference behavior>.
@@ -86,6 +86,6 @@ A Harvey adicionou uma segunda camada: **negociações de advogados simuladas** 
 
 ## Fontes
 
-- [Post direto de Gabe Pereyra](https://x.com/gabepereyra/status/2122756324173992166) — relato do Phil da Harvey: ~30 agentes, 1M+ LOC, verificação por referência ao Word, simulações de advogados
+- [Post direto de Gabe Pereyra](https://x.com/gabepereyra/status/2122756324173992166) — relato do Phil da Harvey: time de agentes, 1M+ LOC, verificação por referência ao Word, simulações de advogados
 - [Introducing Devin Bots](https://devin.ai/blog/introducing-devin-bots)
 - Relacionado: [Guia 4 — Organização multi-Bot](bots-203-multi-bot-org.md) (mesma hierarquia, propósito diferente: operação vs. construção)
