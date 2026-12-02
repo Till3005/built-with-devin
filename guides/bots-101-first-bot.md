@@ -128,6 +128,40 @@ Two things the launch posts skip that the docs spell out:
 
 Only the creator and roles with Manage Bots see Archive/Delete. On Enterprise plans, `Use Bots` / `Manage Bots` / `Manage Bots across the enterprise` are separate permissions in custom roles.
 
+## Provision connections before the first real run
+
+Use the Bot's **Connections** page, not your personal session setup:
+
+1. Click **Add connection** and choose only the MCP server or plugin the outcome needs.
+2. Decide whose identity the Bot acts as. Your sign-in means the Bot acts as you; for any shared or production Bot, prefer a service account or an account that belongs to the Bot.
+3. Keep one sign-in per connection. If another member's working sign-in is already attached, do not replace it unless ownership is intentional.
+4. Treat personal plugins as dependencies on the member who installed them. For production Bots, move required workflows into an organization-owned plugin or document the owner and replacement path.
+5. When the Bot asks for a missing connection in chat, approve only the named job need. Do not use **Connect all your plugins and MCPs** for a production Bot unless you intentionally want every existing personal sign-in copied into its reach.
+6. Smoke-test each surface: one read-only MCP action, one write action inside scope, and one action that should fail because it is outside scope.
+7. For Slack, install/use the Bot's own Slack app and test an @-mention in the intended channel. For iMessage, send one bounded instruction from your phone and verify the answer lands in the same thread. Neither surface should broaden what the Bot can access.
+
+The acceptance artifact is a connection map with owner, identity, scope, expiration/rotation path, revoke path, and smoke-test result for every row.
+
+
+## Pre-share governance drill — access, secrets, and templates
+
+Run this before the first teammate uses the Bot, and repeat monthly for production Bots. The drill produces three artifacts; if one is missing, the Bot is not ready to share.
+
+| Artifact | Exact action | Acceptance check |
+| --- | --- | --- |
+| Access review | Open **Settings → Access** and list every repo, sign-in, plugin, secret, and inter-Bot grant | Every row has a job reason or is revoked; `use`, `configure`, and `share` are separate human lists |
+| Connection/secret map | For each connection and secret, write owner, purpose, scope, expiry/rotation path, and revoke path | No shared secret exists “because the Bot might need it”; Bot-specific services use Bot-specific secrets |
+| Template package | If sharing a template, paste the prompt into a clean editor and remove customer names, internal URLs, repo names that reveal tenancy, credentials, personal preferences, and private metrics | A reviewer outside the team can read the template without learning anything confidential |
+
+Template governance rules are strict because public template links embed the whole signed template in the URL:
+
+1. Prefer the organization Template library when the method is internal.
+2. Use a public link only when the prompt is safe to publish forever; it cannot be edited or revoked.
+3. Treat the template as a snapshot. Record its source Bot and date in your ops notes; improvements to the source Bot do not propagate.
+4. Test by creating one throwaway Bot from the template and asking it what it owns, what access is missing, and what it should not do.
+5. Delete the throwaway Bot after the test; never test a template against production credentials.
+
+
 ## Verify it
 
 - [ ] Bot created and named; outcome prompt sent in chat
@@ -154,4 +188,5 @@ Only the creator and roles with Manage Bots see Archive/Delete. On Enterprise pl
 - [Introducing Devin Bots](https://devin.ai/blog/introducing-devin-bots) — launch post, the Android Bot prompt
 - [AI Native Operators — Devin Bots: give an agent a job to own](https://ainativeoperators.ai/blog/devin-bots-guide) — community field guide; the bounded-first-assignment pattern and access/usage caveats above
 - Back: [Guide 18 — Talking to Devin](talking-to-devin.md) (the doctrine under the outcome prompt) · Next: [Guide 2 — Product-owner Bot](bots-201-product-owner.md) · Also: [Guide 19 — The session loop](the-session-loop.md) (research → delegate → review → learn)
+- [Bot connections and secrets](https://docs.devin.ai/work-with-devin/bots/connections) + [Bot access and security](https://docs.devin.ai/work-with-devin/bots/access-and-security) — connection identity, sign-ins, plugins, grants, and revocation
 - [Devin Memory and Dreaming](https://docs.devin.ai/product-guides/memory) — personal vs Bot memory, daily Dreaming, admin controls

@@ -128,6 +128,40 @@ Bot 标记事项时打开 **Needs you**（聊天顶部）：
 
 只有创建者和带 Manage Bots 权限的角色能看到 Archive/Delete。企业版里 `Use Bots` / `Manage Bots` / `Manage Bots across the enterprise` 是自定义角色里的独立权限。
 
+## 第一次真实运行前配置 connections
+
+使用 Bot 自己的 **Connections** 页面，不要依赖你的个人 session 配置：
+
+1. 点击 **Add connection**，只选择结果所需的 MCP server 或 plugin。
+2. 决定 Bot 以谁的身份行动。你的 sign-in 意味着 Bot 以你的身份行动；共享或生产 Bot 优先使用 service account 或属于 Bot 自己的账号。
+3. 每个 connection 只保留一个 sign-in。如果已绑定其他成员仍可用的 sign-in，只有明确要转移所有权时才替换。
+4. 把 personal plugins 看作对安装成员的依赖。生产 Bot 所需流程应迁到组织拥有的 plugin，或写清 owner 和替代路径。
+5. Bot 在 chat 里请求缺失 connection 时，只批准该项工作明确需要的权限。生产 Bot 不要随便用 **Connect all your plugins and MCPs**，除非你有意把所有现有个人 sign-in 都纳入它的可达范围。
+6. 对每个 surface 做冒烟测试：一个只读 MCP 操作、一个范围内的写操作、一个因超出范围而应该失败的操作。
+7. Slack 要安装/使用 Bot 自己的 Slack app，并在目标 channel 测试一次 @-mention。iMessage 要从手机发一条有边界的小指令，确认回复落在同一 thread。两个入口都不应该扩大 Bot 的访问范围。
+
+验收 artifact 是一张 connection 地图：每一行都有 owner、身份、范围、过期/轮换路径、撤销路径和冒烟测试结果。
+
+
+## 共享前治理演练——权限、secrets 与模板
+
+在第一个队友使用 Bot 前执行一次；生产 Bot 每月重复。演练必须产出三个 artifact，缺一个就不能共享。
+
+| 产物 | 具体动作 | 验收标准 |
+| --- | --- | --- |
+| 权限审查 | 打开 **Settings → Access**，列出所有 repo、sign-in、plugin、secret 和 inter-Bot grant | 每行都有工作理由，否则撤销；`use`、`configure`、`share` 是三份独立人员名单 |
+| connection/secret 地图 | 为每个 connection 和 secret 写下 owner、用途、范围、过期/轮换路径、撤销路径 | 不存在“以防万一”的共享 secret；Bot 专属服务使用 Bot-specific secrets |
+| 模板包 | 如果共享模板，把 prompt 粘到干净编辑器，删除客户名、内部 URL、会暴露租户信息的 repo 名、凭证、个人偏好和私有指标 | 团队外 reviewer 读完模板不会学到任何机密 |
+
+模板治理规则必须严格，因为公开模板链接会把完整签名模板嵌入 URL：
+
+1. 内部方法优先使用组织 Template library。
+2. 只有 prompt 可以永久公开时才用公开链接；它不能编辑也不能撤销。
+3. 把模板当作快照。在运维记录里写下 source Bot 和日期；源 Bot 后续改进不会自动传播。
+4. 测试方法：用模板创建一个一次性 Bot，问它拥有什么、缺什么权限、不应该做什么。
+5. 测试后删除一次性 Bot；绝不要用生产凭证测试模板。
+
+
 ## Verify it
 
 - [ ] Bot 已创建并命名；outcome prompt 已在聊天里发出
@@ -154,4 +188,5 @@ Bot 标记事项时打开 **Needs you**（聊天顶部）：
 - [Introducing Devin Bots](https://devin.ai/blog/introducing-devin-bots) —— 发布帖，Android Bot 的原话 prompt
 - [AI Native Operators — Devin Bots: give an agent a job to own](https://ainativeoperators.ai/blog/devin-bots-guide) —— 社区实战指南；上面的有界首个任务和权限/用量提醒出自此
 - 上一篇：[指南 18 — 跟 Devin 说话](talking-to-devin.md)（outcome prompt 底下的基本法）· 下一篇：[第 2 篇 — 产品所有制 Bot](bots-201-product-owner.md) · 另见：[指南 19 — 会话全环](the-session-loop.md)（研究 → 委托 → 审查 → 复盘）
+- [Bot connections and secrets](https://docs.devin.ai/work-with-devin/bots/connections) + [Bot access and security](https://docs.devin.ai/work-with-devin/bots/access-and-security) — connection identity, sign-ins, plugins, grants, and revocation
 - [Devin Memory and Dreaming](https://docs.devin.ai/product-guides/memory) — 个人 memory vs Bot memory、每日 Dreaming、管理员控制

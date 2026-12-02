@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/bots-101-first-bot.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/bots-101-first-bot.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guide 1 — Your first Bot", "description": "create a Devin Bot that owns an outcome, and learn the six mechanics every later guide builds on.", "inLanguage": "en", "url": "https://till3005.github.io/built-with-devin/guides/bots-101-first-bot.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-29"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guide 1 — Your first Bot", "description": "create a Devin Bot that owns an outcome, and learn the six mechanics every later guide builds on.", "inLanguage": "en", "url": "https://till3005.github.io/built-with-devin/guides/bots-101-first-bot.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guides</a> · <a data-lang-link="ja" href="ja/bots-101-first-bot.html">日本語</a> · <a data-lang-link="pt" href="pt/bots-101-first-bot.html">Português</a> · <a data-lang-link="zh" href="zh/bots-101-first-bot.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">Start here</span><span class="meta-chip">Updated 2026-11-29</span></div>
-<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#what-a-bot-is">What a Bot is</a></li><li class="d2"><a href="#step-1-create-it">Step 1 — Create it</a></li><li class="d2"><a href="#step-2-assign-the-outcome">Step 2 — Assign the outcome</a></li><li class="d3"><a href="#a-bounded-first-assignment">A bounded first assignment</a></li><li class="d2"><a href="#step-3-work-with-it">Step 3 — Work with it</a></li><li class="d2"><a href="#step-4-steer-through-memory-not-micromanagement">Step 4 — Steer through memory, not micromanagement</a></li><li class="d2"><a href="#before-you-share-it-access-and-usage">Before you share it — access and usage</a></li><li class="d2"><a href="#step-5-put-it-where-you-work">Step 5 — Put it where you work</a></li><li class="d2"><a href="#step-6-schedules-and-modes">Step 6 — Schedules and modes</a></li><li class="d2"><a href="#lifecycle">Lifecycle</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">Start here</span><span class="meta-chip">Updated 2026-12-03</span></div>
+<details class="toc" open><summary>On this page</summary><ol><li class="d2"><a href="#what-a-bot-is">What a Bot is</a></li><li class="d2"><a href="#step-1-create-it">Step 1 — Create it</a></li><li class="d2"><a href="#step-2-assign-the-outcome">Step 2 — Assign the outcome</a></li><li class="d3"><a href="#a-bounded-first-assignment">A bounded first assignment</a></li><li class="d2"><a href="#step-3-work-with-it">Step 3 — Work with it</a></li><li class="d2"><a href="#step-4-steer-through-memory-not-micromanagement">Step 4 — Steer through memory, not micromanagement</a></li><li class="d2"><a href="#before-you-share-it-access-and-usage">Before you share it — access and usage</a></li><li class="d2"><a href="#step-5-put-it-where-you-work">Step 5 — Put it where you work</a></li><li class="d2"><a href="#step-6-schedules-and-modes">Step 6 — Schedules and modes</a></li><li class="d2"><a href="#lifecycle">Lifecycle</a></li><li class="d2"><a href="#provision-connections-before-the-first-real-run">Provision connections before the first real run</a></li><li class="d2"><a href="#pre-share-governance-drill-access-secrets-and-templates">Pre-share governance drill — access, secrets, and templates</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#pitfalls">Pitfalls</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
 <h1>Guide 1 — Your first Bot</h1>
 <p><strong>Goal:</strong> create a Devin Bot that owns an outcome, and learn the six mechanics every later guide builds on.
 <strong>Level:</strong> start here · <strong>Time:</strong> ~15 minutes
@@ -231,6 +231,54 @@ and any decision you need from me.
 </tbody>
 </table>
 <p>Only the creator and roles with Manage Bots see Archive/Delete. On Enterprise plans, <code>Use Bots</code> / <code>Manage Bots</code> / <code>Manage Bots across the enterprise</code> are separate permissions in custom roles.</p>
+<h2 id="provision-connections-before-the-first-real-run">Provision connections before the first real run<a class="hlink" href="#provision-connections-before-the-first-real-run" aria-hidden="true">#</a></h2>
+<p>Use the Bot's <strong>Connections</strong> page, not your personal session setup:</p>
+<ol>
+<li>Click <strong>Add connection</strong> and choose only the MCP server or plugin the outcome needs.</li>
+<li>Decide whose identity the Bot acts as. Your sign-in means the Bot acts as you; for any shared or production Bot, prefer a service account or an account that belongs to the Bot.</li>
+<li>Keep one sign-in per connection. If another member's working sign-in is already attached, do not replace it unless ownership is intentional.</li>
+<li>Treat personal plugins as dependencies on the member who installed them. For production Bots, move required workflows into an organization-owned plugin or document the owner and replacement path.</li>
+<li>When the Bot asks for a missing connection in chat, approve only the named job need. Do not use <strong>Connect all your plugins and MCPs</strong> for a production Bot unless you intentionally want every existing personal sign-in copied into its reach.</li>
+<li>Smoke-test each surface: one read-only MCP action, one write action inside scope, and one action that should fail because it is outside scope.</li>
+<li>For Slack, install/use the Bot's own Slack app and test an @-mention in the intended channel. For iMessage, send one bounded instruction from your phone and verify the answer lands in the same thread. Neither surface should broaden what the Bot can access.</li>
+</ol>
+<p>The acceptance artifact is a connection map with owner, identity, scope, expiration/rotation path, revoke path, and smoke-test result for every row.</p>
+<h2 id="pre-share-governance-drill-access-secrets-and-templates">Pre-share governance drill — access, secrets, and templates<a class="hlink" href="#pre-share-governance-drill-access-secrets-and-templates" aria-hidden="true">#</a></h2>
+<p>Run this before the first teammate uses the Bot, and repeat monthly for production Bots. The drill produces three artifacts; if one is missing, the Bot is not ready to share.</p>
+<table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>Exact action</th>
+<th>Acceptance check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Access review</td>
+<td>Open <strong>Settings → Access</strong> and list every repo, sign-in, plugin, secret, and inter-Bot grant</td>
+<td>Every row has a job reason or is revoked; <code>use</code>, <code>configure</code>, and <code>share</code> are separate human lists</td>
+</tr>
+<tr>
+<td>Connection/secret map</td>
+<td>For each connection and secret, write owner, purpose, scope, expiry/rotation path, and revoke path</td>
+<td>No shared secret exists “because the Bot might need it”; Bot-specific services use Bot-specific secrets</td>
+</tr>
+<tr>
+<td>Template package</td>
+<td>If sharing a template, paste the prompt into a clean editor and remove customer names, internal URLs, repo names that reveal tenancy, credentials, personal preferences, and private metrics</td>
+<td>A reviewer outside the team can read the template without learning anything confidential</td>
+</tr>
+</tbody>
+</table>
+<p>Template governance rules are strict because public template links embed the whole signed template in the URL:</p>
+<ol>
+<li>Prefer the organization Template library when the method is internal.</li>
+<li>Use a public link only when the prompt is safe to publish forever; it cannot be edited or revoked.</li>
+<li>Treat the template as a snapshot. Record its source Bot and date in your ops notes; improvements to the source Bot do not propagate.</li>
+<li>Test by creating one throwaway Bot from the template and asking it what it owns, what access is missing, and what it should not do.</li>
+<li>Delete the throwaway Bot after the test; never test a template against production credentials.</li>
+</ol>
 <h2 id="verify-it">Verify it<a class="hlink" href="#verify-it" aria-hidden="true">#</a></h2>
 <ul>
 <li><label><input type="checkbox"> Bot created and named; outcome prompt sent in chat</label></li>
@@ -257,6 +305,7 @@ and any decision you need from me.
 <li><a href="https://devin.ai/blog/introducing-devin-bots">Introducing Devin Bots</a> — launch post, the Android Bot prompt</li>
 <li><a href="https://ainativeoperators.ai/blog/devin-bots-guide">AI Native Operators — Devin Bots: give an agent a job to own</a> — community field guide; the bounded-first-assignment pattern and access/usage caveats above</li>
 <li>Back: <a href="talking-to-devin.html">Guide 18 — Talking to Devin</a> (the doctrine under the outcome prompt) · Next: <a href="bots-201-product-owner.html">Guide 2 — Product-owner Bot</a> · Also: <a href="the-session-loop.html">Guide 19 — The session loop</a> (research → delegate → review → learn)</li>
+<li><a href="https://docs.devin.ai/work-with-devin/bots/connections">Bot connections and secrets</a> + <a href="https://docs.devin.ai/work-with-devin/bots/access-and-security">Bot access and security</a> — connection identity, sign-ins, plugins, grants, and revocation</li>
 <li><a href="https://docs.devin.ai/product-guides/memory">Devin Memory and Dreaming</a> — personal vs Bot memory, daily Dreaming, admin controls</li>
 </ul>
 <section class="related"><h3>Same stage — Stage 0 · Foundations</h3><p><a href="talking-to-devin.html">Guide 18 — Talking to Devin: the prompting doctrine</a> · <a href="the-session-loop.html">Guide 19 — The session loop: research, delegate, review, and what it costs</a> · <a href="devin-desktop.html">Guide 17 — Devin Desktop</a> · <a href="devin-cli.html">Guide 12 — Devin CLI &amp; extensibility</a> · <a href="official-cookbook.html">Guide 13 — The official use-case cookbook</a></p></section>

@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/bots-101-first-bot.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/bots-101-first-bot.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "指南 1 — 你的第一个 Bot", "description": "创建一个拥有结果的 Devin Bot，并学会后面每篇指南都要用的六个机制。", "inLanguage": "zh", "url": "https://till3005.github.io/built-with-devin/guides/zh/bots-101-first-bot.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-29"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "指南 1 — 你的第一个 Bot", "description": "创建一个拥有结果的 Devin Bot，并学会后面每篇指南都要用的六个机制。", "inLanguage": "zh", "url": "https://till3005.github.io/built-with-devin/guides/zh/bots-101-first-bot.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← 指南</a> · <a data-lang-link="en" href="../bots-101-first-bot.html">English</a> · <a data-lang-link="ja" href="../ja/bots-101-first-bot.html">日本語</a> · <a data-lang-link="pt" href="../pt/bots-101-first-bot.html">Português</a></p>
-<div class="guide-meta"><span class="meta-chip">从这里开始</span><span class="meta-chip">更新于 2026-11-29</span></div>
-<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#bot-是什么">Bot 是什么</a></li><li class="d2"><a href="#第-1-步-创建">第 1 步 — 创建</a></li><li class="d2"><a href="#第-2-步-指派结果">第 2 步 — 指派结果</a></li><li class="d3"><a href="#有界的第一个任务">有界的第一个任务</a></li><li class="d2"><a href="#第-3-步-与它协作">第 3 步 — 与它协作</a></li><li class="d2"><a href="#第-4-步-用记忆掌舵-别微操">第 4 步 — 用记忆掌舵，别微操</a></li><li class="d2"><a href="#共享之前-权限与用量">共享之前——权限与用量</a></li><li class="d2"><a href="#第-5-步-放到你工作的地方">第 5 步 — 放到你工作的地方</a></li><li class="d2"><a href="#第-6-步-排程与模式">第 6 步 — 排程与模式</a></li><li class="d2"><a href="#生命周期">生命周期</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#坑">坑</a></li><li class="d2"><a href="#自检">自检</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">从这里开始</span><span class="meta-chip">更新于 2026-12-03</span></div>
+<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#bot-是什么">Bot 是什么</a></li><li class="d2"><a href="#第-1-步-创建">第 1 步 — 创建</a></li><li class="d2"><a href="#第-2-步-指派结果">第 2 步 — 指派结果</a></li><li class="d3"><a href="#有界的第一个任务">有界的第一个任务</a></li><li class="d2"><a href="#第-3-步-与它协作">第 3 步 — 与它协作</a></li><li class="d2"><a href="#第-4-步-用记忆掌舵-别微操">第 4 步 — 用记忆掌舵，别微操</a></li><li class="d2"><a href="#共享之前-权限与用量">共享之前——权限与用量</a></li><li class="d2"><a href="#第-5-步-放到你工作的地方">第 5 步 — 放到你工作的地方</a></li><li class="d2"><a href="#第-6-步-排程与模式">第 6 步 — 排程与模式</a></li><li class="d2"><a href="#生命周期">生命周期</a></li><li class="d2"><a href="#第一次真实运行前配置-connections">第一次真实运行前配置 connections</a></li><li class="d2"><a href="#共享前治理演练-权限-secrets-与模板">共享前治理演练——权限、secrets 与模板</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#坑">坑</a></li><li class="d2"><a href="#自检">自检</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
 <h1>指南 1 — 你的第一个 Bot</h1>
 <p><strong>目标：</strong> 创建一个拥有结果的 Devin Bot，并学会后面每篇指南都要用的六个机制。
 <strong>级别：</strong> 从这里开始 · <strong>用时：</strong> ~15 分钟
@@ -231,6 +231,54 @@ and any decision you need from me.
 </tbody>
 </table>
 <p>只有创建者和带 Manage Bots 权限的角色能看到 Archive/Delete。企业版里 <code>Use Bots</code> / <code>Manage Bots</code> / <code>Manage Bots across the enterprise</code> 是自定义角色里的独立权限。</p>
+<h2 id="第一次真实运行前配置-connections">第一次真实运行前配置 connections<a class="hlink" href="#第一次真实运行前配置-connections" aria-hidden="true">#</a></h2>
+<p>使用 Bot 自己的 <strong>Connections</strong> 页面，不要依赖你的个人 session 配置：</p>
+<ol>
+<li>点击 <strong>Add connection</strong>，只选择结果所需的 MCP server 或 plugin。</li>
+<li>决定 Bot 以谁的身份行动。你的 sign-in 意味着 Bot 以你的身份行动；共享或生产 Bot 优先使用 service account 或属于 Bot 自己的账号。</li>
+<li>每个 connection 只保留一个 sign-in。如果已绑定其他成员仍可用的 sign-in，只有明确要转移所有权时才替换。</li>
+<li>把 personal plugins 看作对安装成员的依赖。生产 Bot 所需流程应迁到组织拥有的 plugin，或写清 owner 和替代路径。</li>
+<li>Bot 在 chat 里请求缺失 connection 时，只批准该项工作明确需要的权限。生产 Bot 不要随便用 <strong>Connect all your plugins and MCPs</strong>，除非你有意把所有现有个人 sign-in 都纳入它的可达范围。</li>
+<li>对每个 surface 做冒烟测试：一个只读 MCP 操作、一个范围内的写操作、一个因超出范围而应该失败的操作。</li>
+<li>Slack 要安装/使用 Bot 自己的 Slack app，并在目标 channel 测试一次 @-mention。iMessage 要从手机发一条有边界的小指令，确认回复落在同一 thread。两个入口都不应该扩大 Bot 的访问范围。</li>
+</ol>
+<p>验收 artifact 是一张 connection 地图：每一行都有 owner、身份、范围、过期/轮换路径、撤销路径和冒烟测试结果。</p>
+<h2 id="共享前治理演练-权限-secrets-与模板">共享前治理演练——权限、secrets 与模板<a class="hlink" href="#共享前治理演练-权限-secrets-与模板" aria-hidden="true">#</a></h2>
+<p>在第一个队友使用 Bot 前执行一次；生产 Bot 每月重复。演练必须产出三个 artifact，缺一个就不能共享。</p>
+<table>
+<thead>
+<tr>
+<th>产物</th>
+<th>具体动作</th>
+<th>验收标准</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>权限审查</td>
+<td>打开 <strong>Settings → Access</strong>，列出所有 repo、sign-in、plugin、secret 和 inter-Bot grant</td>
+<td>每行都有工作理由，否则撤销；<code>use</code>、<code>configure</code>、<code>share</code> 是三份独立人员名单</td>
+</tr>
+<tr>
+<td>connection/secret 地图</td>
+<td>为每个 connection 和 secret 写下 owner、用途、范围、过期/轮换路径、撤销路径</td>
+<td>不存在“以防万一”的共享 secret；Bot 专属服务使用 Bot-specific secrets</td>
+</tr>
+<tr>
+<td>模板包</td>
+<td>如果共享模板，把 prompt 粘到干净编辑器，删除客户名、内部 URL、会暴露租户信息的 repo 名、凭证、个人偏好和私有指标</td>
+<td>团队外 reviewer 读完模板不会学到任何机密</td>
+</tr>
+</tbody>
+</table>
+<p>模板治理规则必须严格，因为公开模板链接会把完整签名模板嵌入 URL：</p>
+<ol>
+<li>内部方法优先使用组织 Template library。</li>
+<li>只有 prompt 可以永久公开时才用公开链接；它不能编辑也不能撤销。</li>
+<li>把模板当作快照。在运维记录里写下 source Bot 和日期；源 Bot 后续改进不会自动传播。</li>
+<li>测试方法：用模板创建一个一次性 Bot，问它拥有什么、缺什么权限、不应该做什么。</li>
+<li>测试后删除一次性 Bot；绝不要用生产凭证测试模板。</li>
+</ol>
 <h2 id="verify-it">Verify it<a class="hlink" href="#verify-it" aria-hidden="true">#</a></h2>
 <ul>
 <li><label><input type="checkbox"> Bot 已创建并命名；outcome prompt 已在聊天里发出</label></li>
@@ -257,6 +305,7 @@ and any decision you need from me.
 <li><a href="https://devin.ai/blog/introducing-devin-bots">Introducing Devin Bots</a> —— 发布帖，Android Bot 的原话 prompt</li>
 <li><a href="https://ainativeoperators.ai/blog/devin-bots-guide">AI Native Operators — Devin Bots: give an agent a job to own</a> —— 社区实战指南；上面的有界首个任务和权限/用量提醒出自此</li>
 <li>上一篇：<a href="talking-to-devin.html">指南 18 — 跟 Devin 说话</a>（outcome prompt 底下的基本法）· 下一篇：<a href="bots-201-product-owner.html">第 2 篇 — 产品所有制 Bot</a> · 另见：<a href="the-session-loop.html">指南 19 — 会话全环</a>（研究 → 委托 → 审查 → 复盘）</li>
+<li><a href="https://docs.devin.ai/work-with-devin/bots/connections">Bot connections and secrets</a> + <a href="https://docs.devin.ai/work-with-devin/bots/access-and-security">Bot access and security</a> — connection identity, sign-ins, plugins, grants, and revocation</li>
 <li><a href="https://docs.devin.ai/product-guides/memory">Devin Memory and Dreaming</a> — 个人 memory vs Bot memory、每日 Dreaming、管理员控制</li>
 </ul>
 <section class="related"><h3>同阶段 — 零阶 · 起步</h3><p><a href="talking-to-devin.html">指南 18 — 跟 Devin 说话：提示词基本法</a> · <a href="the-session-loop.html">指南 19 — 会话全环：研究、委托、审查，以及成本</a> · <a href="devin-desktop.html">指南 17 — Devin Desktop</a> · <a href="devin-cli.html">指南 12 — Devin CLI 与可扩展性</a> · <a href="official-cookbook.html">指南 13 — 官方用例食谱</a></p></section>
