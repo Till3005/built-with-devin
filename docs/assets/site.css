@@ -63,7 +63,7 @@ body>nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--bg)}
 @media(max-width:900px){.navlinks{display:none}}
 main{padding-top:52px}
 section[id]{scroll-margin-top:72px}
-@media(max-width:860px){section[id]{scroll-margin-top:136px}}
+@media(max-width:900px){section[id]{scroll-margin-top:136px}}
 
 /* hero — devin.ai: pt-140, max-w-568 column, h2-scale h1, 16px secondary lede, pill CTAs */
 .hero{padding:100px 0 60px}
@@ -200,7 +200,7 @@ footer{border-top:1px solid var(--line);margin-top:48px}
 @media(max-width:860px){.lang-switch{display:none}.lang-sel{display:inline-block}}
 
 /* mobile nav — two rows: full brand on top, controls below */
-@media(max-width:860px){
+@media(max-width:900px){
 .nav-inner{flex-wrap:wrap;row-gap:8px;padding:10px 24px}
 nav .brand-text{font-size:13px}
 nav .brand-mark{height:15px}
