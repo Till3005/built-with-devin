@@ -58,6 +58,7 @@ zh: {
 'g15.t':'写 outcome prompt','g15.d':'所有权的语法——22 个官方模板归纳成公式。',
 'g16.t':'活评测集','g16.d':'自我增长的 eval 套件——Devin 在完整副本里回放生产失败。Rox，覆盖率 72%。',
 'g17.t':'Skills 与 plugins','g17.d':'playbook 之后的那层——SKILL.md 契约、发现路径、plugin 打包。',
+'dd1.t':'Devin Bot 解剖','dd2.t':'Devin 的经济账','dd3.t':'复现 Devin Bots','dd4.t':'build-with-devin——集成教程','rn.foundation':'基础','rt.auto':'自动化','rt.org':'组织','rt.ui':'界面','rt.stack':'知识栈','rt.app':'应用','rt.move':'迁移','rt.cli':'CLI','rt.book':'食谱','rt.field':'实战','rt.write':'写作','rt.eval':'评估','rt.skill':'技能',
 
 'foot.brand':'非官方社区项目——与 Cognition AI 无关、未获其背书或赞助。"Devin" 是 Cognition AI 的商标。品牌素材取自官方套件 <a href="https://devin.ai/brand">devin.ai/brand</a>——"ready for whatever you\'re making."',
 'foot.c1':'登记库','foot.c2':'资源','foot.c3':'社区',
@@ -127,6 +128,7 @@ ja: {
 'g15.t':'outcome prompt を書く','g15.d':'所有権の文法——22 の公式テンプレートを公式化。',
 'g16.t':'Living evals','g16.d':'自己増殖する eval スイート——Devin が完全コピーで本番障害を再生。Rox、カバレッジ 72%。',
 'g17.t':'Skills と plugins','g17.d':'playbook の次の層——SKILL.md 契約、発見パス、plugin パッケージング。',
+'dd1.t':'Devin Bot の解剖','dd2.t':'Devin の経済学','dd3.t':'Devin Bots を再現する','dd4.t':'build-with-devin——統合カリキュラム','rn.foundation':'基礎','rt.auto':'自動化','rt.org':'組織','rt.ui':'UI','rt.stack':'知識スタック','rt.app':'アプリ','rt.move':'移行','rt.cli':'CLI','rt.book':'レシピ','rt.field':'実践','rt.write':'ライティング','rt.eval':'評価','rt.skill':'スキル',
 
 'foot.brand':'非公式コミュニティプロジェクト——Cognition AI とは無関係、推奨・後援なし。「Devin」は Cognition AI の商標。ブランド素材は公式キット <a href="https://devin.ai/brand">devin.ai/brand</a> より——"ready for whatever you\'re making."',
 'foot.c1':'レジストリ','foot.c2':'リソース','foot.c3':'コミュニティ',
@@ -196,6 +198,7 @@ pt: {
 'g15.t':'Escrevendo outcome prompts','g15.d':'A gramática da propriedade — 22 templates oficiais reduzidos a fórmulas.',
 'g16.t':'Living evals','g16.d':'Suite de evals autocrescente — Devin reproduz falhas de produção numa cópia completa. Rox, 72% de cobertura.',
 'g17.t':'Skills e plugins','g17.d':'A camada pós-playbook — contrato SKILL.md, caminhos de descoberta, empacotamento em plugins.',
+'dd1.t':'Anatomia de um Devin Bot','dd2.t':'A economia do Devin','dd3.t':'Reproduzindo Devin Bots','dd4.t':'build-with-devin — o currículo integrado','rn.foundation':'Fundamentos','rt.auto':'Automação','rt.org':'Org','rt.ui':'UI','rt.stack':'Conhecimento','rt.app':'App','rt.move':'Migração','rt.cli':'CLI','rt.book':'Receitas','rt.field':'Campo','rt.write':'Escrita','rt.eval':'Eval','rt.skill':'Skill',
 
 'foot.brand':'Projeto comunitário não oficial — sem afiliação, endosso ou patrocínio da Cognition AI. "Devin" é marca da Cognition AI. Assets de marca via o kit oficial em <a href="https://devin.ai/brand">devin.ai/brand</a> — "ready for whatever you\'re making."',
 'foot.c1':'Registro','foot.c2':'Recursos','foot.c3':'Comunidade',
