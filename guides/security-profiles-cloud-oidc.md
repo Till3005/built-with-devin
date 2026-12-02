@@ -205,6 +205,21 @@ Prefer narrow claims and narrow roles:
 
 Cloud audit logs become more useful with OIDC because actions can be attributed to a specific Devin session and requesting user rather than to a shared static key.
 
+## Security operations drill — evidence before widening
+
+Run this drill before making a profile mandatory or giving a Bot/automation broader access. Produce five artifacts:
+
+| Artifact | Exact action | Acceptance check |
+| --- | --- | --- |
+| Network inventory | List every hostname/CIDR the job needs and why | Each entry maps to a job step; unknown destinations stay blocked |
+| Secret inventory | List org, Bot, automation, and personal secrets the job can reach | Each secret has owner, scope, rotation path, and revoke path |
+| Identity attribution test | Run one cloud/API action through OIDC or the intended identity | Audit logs attribute it to the expected session/user/service identity, not a shared key |
+| Negative-control test | Attempt one blocked network, MCP, git, and Devin MCP write action | Each fails in the expected layer with an understandable error |
+| Rollback note | Write how to revert the profile binding, revoke grants, disable automation, and rotate exposed secrets | A second operator can execute it without asking the author |
+
+Operating cadence: review high-privilege profiles weekly during rollout, production Bot grants monthly, and mandatory enterprise floors quarterly or after any incident. A security review that ends without a changed allowlist, revoked grant, rotated secret, or documented exception is incomplete.
+
+
 ## Verify it
 
 Devin-side checks:

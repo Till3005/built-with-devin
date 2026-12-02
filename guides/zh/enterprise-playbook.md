@@ -73,6 +73,22 @@
 - **永远试点。** 公开结果共享一个特征：一个*毕了业*的可量化试点。事先定好毕业标准（PR 占比、事故覆盖、节省工时）。
 - **没有知识层。** 每个大部署都把规范编码在某处——fine-tune、playbook、bot 指令。没有它，质量随会话漂移。
 
+## 管理员运营节奏——rollout 控制面
+
+企业 rollout 需要运营节奏，不是一次性开通。扩大席位前指定一名 admin owner，并产出这张节奏表：
+
+| 节奏 | 具体动作 | 产物 / 验收标准 |
+| --- | --- | --- |
+| pilot 期间每天 | 查看失败 session、被阻止权限、未回答的 Needs-you | 一张摩擦清单；每项都有 owner，或明确接受 |
+| 每周 | 按团队/session size 审查 ACU 用量、用户限额、重复环境失败 | 得到一个成本动作：拆任务、调限额、修 blueprint，或记录例外 |
+| 每周 | 审查活跃 repo 的 blueprint drift 和 secret posture | 不存在过期 initialize、缺失必需 secret、未记录的宽泛 secret |
+| 每月 | 审查 rollout analytics：活跃用户、PR 占比、review 覆盖、毕业指标 | 每个 pilot surface 都有一个 scale/stop/fix 决策 |
+| 每月 | 审计 playbooks、knowledge、templates、shared Bots | 删除误导 knowledge；把可复用 prompt 改进转成 Skills/templates |
+| 每季度 | 审查企业安全 floor、mandatory profiles、admin roles、事故例外 | 每个例外都有 owner、到期时间和回滚路径 |
+
+只有 owner 不靠手工查询就能回答四个问题，rollout 才算处于 admin 控制下：什么用量在上升、哪个 surface 正在毕业、当前有哪些安全例外、哪个重复失败正在通过 setup 而不是 prompt 修复。
+
+
 ## 验证
 
 - [ ] 你的 rollout 文档写清楚了一个管线阶段、一个指标、一条毕业标准——在第一个会话之前

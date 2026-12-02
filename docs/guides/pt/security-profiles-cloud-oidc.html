@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh" href="https://till3005.github.io/built-with-devin/guides/zh/security-profiles-cloud-oidc.html">
 <link rel="alternate" hreflang="x-default" href="https://till3005.github.io/built-with-devin/guides/security-profiles-cloud-oidc.html">
 <link rel="alternate" type="application/rss+xml" title="built-with-devin feed" href="../../feed.xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guia 21 — Security Profiles e Cloud OIDC", "description": "dar à Devin acesso de menor privilégio em duas camadas: Security Profiles reutilizáveis que limitam o que sessões podem alcançar e operar, e Cloud OIDC que subs", "inLanguage": "pt", "url": "https://till3005.github.io/built-with-devin/guides/pt/security-profiles-cloud-oidc.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-11-26"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Guia 21 — Security Profiles e Cloud OIDC", "description": "dar à Devin acesso de menor privilégio em duas camadas: Security Profiles reutilizáveis que limitam o que sessões podem alcançar e operar, e Cloud OIDC que subs", "inLanguage": "pt", "url": "https://till3005.github.io/built-with-devin/guides/pt/security-profiles-cloud-oidc.html", "isPartOf": {"@type": "Course", "name": "build-with-devin", "url": "https://till3005.github.io/built-with-devin/guides/"}, "dateModified": "2026-12-03"}</script>
 <link rel="icon" href="../../assets/brand/Devin_Symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/guides.css">
@@ -46,8 +46,8 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← Guias</a> · <a data-lang-link="en" href="../security-profiles-cloud-oidc.html">English</a> · <a data-lang-link="ja" href="../ja/security-profiles-cloud-oidc.html">日本語</a> · <a data-lang-link="zh" href="../zh/security-profiles-cloud-oidc.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">Avançado/admin</span><span class="meta-chip">Atualizado 2026-11-26</span></div>
-<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#modelo-mental-de-duas-camadas">Modelo mental de duas camadas</a></li><li class="d2"><a href="#o-que-um-security-profile-pode-restringir">O que um Security Profile pode restringir</a></li><li class="d2"><a href="#onde-profiles-são-vinculados">Onde profiles são vinculados</a></li><li class="d2"><a href="#recommended-vs-mandatory">Recommended vs mandatory</a></li><li class="d2"><a href="#o-que-cloud-oidc-muda">O que Cloud OIDC muda</a></li><li class="d2"><a href="#desenhe-o-modelo-de-acesso-primeiro">Desenhe o modelo de acesso primeiro</a></li><li class="d2"><a href="#construa-um-primeiro-security-profile">Construa um primeiro Security Profile</a></li><li class="d3"><a href="#testes-positivos-e-negativos">Testes positivos e negativos</a></li><li class="d2"><a href="#automations-e-snapshot-builds">Automations e snapshot builds</a></li><li class="d2"><a href="#aviso-sobre-outposts">Aviso sobre Outposts</a></li><li class="d2"><a href="#configure-cloud-oidc">Configure Cloud OIDC</a></li><li class="d2"><a href="#escreva-trust-policies-de-menor-privilégio">Escreva trust policies de menor privilégio</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#exercícios">Exercícios</a></li><li class="d2"><a href="#capstone">Capstone</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#fontes">Fontes</a></li><li class="d2"><a href="#changelog">Changelog</a></li></ol></details>
+<div class="guide-meta"><span class="meta-chip">Avançado/admin</span><span class="meta-chip">Atualizado 2026-12-03</span></div>
+<details class="toc" open><summary>Nesta página</summary><ol><li class="d2"><a href="#modelo-mental-de-duas-camadas">Modelo mental de duas camadas</a></li><li class="d2"><a href="#o-que-um-security-profile-pode-restringir">O que um Security Profile pode restringir</a></li><li class="d2"><a href="#onde-profiles-são-vinculados">Onde profiles são vinculados</a></li><li class="d2"><a href="#recommended-vs-mandatory">Recommended vs mandatory</a></li><li class="d2"><a href="#o-que-cloud-oidc-muda">O que Cloud OIDC muda</a></li><li class="d2"><a href="#desenhe-o-modelo-de-acesso-primeiro">Desenhe o modelo de acesso primeiro</a></li><li class="d2"><a href="#construa-um-primeiro-security-profile">Construa um primeiro Security Profile</a></li><li class="d3"><a href="#testes-positivos-e-negativos">Testes positivos e negativos</a></li><li class="d2"><a href="#automations-e-snapshot-builds">Automations e snapshot builds</a></li><li class="d2"><a href="#aviso-sobre-outposts">Aviso sobre Outposts</a></li><li class="d2"><a href="#configure-cloud-oidc">Configure Cloud OIDC</a></li><li class="d2"><a href="#escreva-trust-policies-de-menor-privilégio">Escreva trust policies de menor privilégio</a></li><li class="d2"><a href="#exercício-de-operações-de-segurança-evidência-antes-de-ampliar">Exercício de operações de segurança — evidência antes de ampliar</a></li><li class="d2"><a href="#verify-it">Verify it</a></li><li class="d2"><a href="#armadilhas">Armadilhas</a></li><li class="d2"><a href="#exercícios">Exercícios</a></li><li class="d2"><a href="#capstone">Capstone</a></li><li class="d2"><a href="#knowledge-check">Knowledge check</a></li><li class="d2"><a href="#fontes">Fontes</a></li><li class="d2"><a href="#changelog">Changelog</a></li></ol></details>
 <h1>Guia 21 — Security Profiles e Cloud OIDC</h1>
 <p><strong>Objetivo:</strong> dar à Devin acesso de menor privilégio em duas camadas: Security Profiles reutilizáveis que limitam o que sessões podem alcançar e operar, e Cloud OIDC que substitui credenciais cloud de longa duração por workload identity de curta duração.
 <strong>Nível:</strong> avançado / administrador · <strong>Tempo:</strong> cerca de 45–90 minutos para um primeiro profile governado; a configuração cloud depende do provedor
@@ -300,6 +300,45 @@
 <li>Separe roles read-only e write-capable em vez de ampliar uma única role.</li>
 </ul>
 <p>Cloud audit logs ficam mais úteis com OIDC porque ações podem ser atribuídas a uma sessão Devin e usuário solicitante específicos, em vez de uma key estática compartilhada.</p>
+<h2 id="exercício-de-operações-de-segurança-evidência-antes-de-ampliar">Exercício de operações de segurança — evidência antes de ampliar<a class="hlink" href="#exercício-de-operações-de-segurança-evidência-antes-de-ampliar" aria-hidden="true">#</a></h2>
+<p>Execute antes de tornar um profile mandatory ou ampliar acesso de Bot/automation. Produza cinco artefatos:</p>
+<table>
+<thead>
+<tr>
+<th>Artefato</th>
+<th>Ação exata</th>
+<th>Critério de aceite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inventário de rede</td>
+<td>Liste cada hostname/CIDR necessário e por quê</td>
+<td>Cada entrada mapeia para um passo do trabalho; destinos desconhecidos continuam bloqueados</td>
+</tr>
+<tr>
+<td>Inventário de secrets</td>
+<td>Liste secrets org/Bot/automation/pessoais alcançáveis</td>
+<td>Cada secret tem owner, escopo, rotação e revogação</td>
+</tr>
+<tr>
+<td>Teste de atribuição de identidade</td>
+<td>Execute uma ação cloud/API via OIDC ou identidade pretendida</td>
+<td>Audit logs atribuem à identidade esperada, não a uma chave compartilhada</td>
+</tr>
+<tr>
+<td>Teste de controle negativo</td>
+<td>Tente uma ação bloqueada de network, MCP, git e escrita Devin MCP</td>
+<td>Cada uma falha na camada esperada com erro compreensível</td>
+</tr>
+<tr>
+<td>Nota de rollback</td>
+<td>Escreva como reverter binding, revogar grants, desativar automation e rotacionar secrets expostas</td>
+<td>Um segundo operator executa sem perguntar ao autor</td>
+</tr>
+</tbody>
+</table>
+<p>Cadência operacional: profiles privilegiados semanalmente durante rollout, grants de Bots de produção mensalmente, e pisos enterprise mandatory trimestralmente ou após incidente. Uma revisão de segurança sem mudança de allowlist, grant revogado, secret rotacionada ou exceção documentada está incompleta.</p>
 <h2 id="verify-it">Verify it<a class="hlink" href="#verify-it" aria-hidden="true">#</a></h2>
 <p>Checks no lado Devin:</p>
 <ul>

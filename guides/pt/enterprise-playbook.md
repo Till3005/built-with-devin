@@ -73,6 +73,22 @@ Seis formas de implantação, destiladas das empresas que publicaram resultados.
 - **Piloto eterno.** Todo resultado publicado compartilha um traço: um piloto medido que *se formou*. Defina o critério de formatura antes (fatia de PRs, incidentes cobertos, horas poupadas).
 - **Sem camada de knowledge.** Toda implantação grande codifica convenções em algum lugar — fine-tunes, playbooks, instructions de Bot. Sem isso, a qualidade varia por sessão.
 
+## Cadência operacional de admin — o plano de controle do rollout
+
+Rollout enterprise precisa de ritmo operacional, não apenas habilitação inicial. Antes de expandir seats, nomeie um admin owner e produza esta tabela:
+
+| Cadência | Ação exata | Artefato / critério de aceite |
+| --- | --- | --- |
+| Diário no piloto | Ler sessões falhas, permissões bloqueadas e Needs-you sem resposta | Uma lista de fricção; cada item tem owner ou aceite intencional |
+| Semanal | Revisar ACU por time/tamanho de sessão, limites de usuário e falhas repetidas de ambiente | Uma ação de custo: dividir tarefa, ajustar limite, corrigir blueprint ou documentar exceção |
+| Semanal | Revisar drift de blueprint e postura de secrets nos repos ativos | Nenhum initialize obsoleto, secret obrigatória ausente ou secret ampla indocumentada |
+| Mensal | Revisar analytics de rollout: usuários ativos, PR share, cobertura de review, métrica de graduação | Uma decisão scale/stop/fix por superfície piloto |
+| Mensal | Auditar playbooks, knowledge, templates e Bots compartilhados | Knowledge enganosa removida; melhorias de prompt reutilizáveis viram Skills/templates |
+| Trimestral | Revisar pisos de segurança enterprise, profiles mandatory, admin roles e exceções de incidente | Toda exceção tem owner, expiração e rollback |
+
+O rollout só está sob controle de admin quando o owner responde quatro perguntas sem consulta manual: qual uso está crescendo, qual superfície está graduando, qual exceção de segurança existe e qual falha recorrente está sendo corrigida no setup em vez de prompts.
+
+
 ## Checklist de verificação
 
 - [ ] Seu doc de rollout nomeia um estágio de pipeline, uma métrica e um critério de formatura — antes da primeira sessão

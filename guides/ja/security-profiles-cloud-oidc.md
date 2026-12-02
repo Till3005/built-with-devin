@@ -205,6 +205,21 @@ devin-oidc token --audience my-api --subject-keys "org_id"
 
 OIDC により、cloud audit logs は shared static key ではなく特定の Devin session/requesting user に帰属させられるため、監査性が向上します。
 
+## セキュリティ運用演習——拡大前に evidence を出す
+
+profile を mandatory にする前、または Bot/automation の権限を広げる前に実行します。5 つの artifact を作ります。
+
+| Artifact | 実行すること | 合格条件 |
+| --- | --- | --- |
+| network inventory | 必要な hostname/CIDR と理由をすべて列挙 | 各 entry が job step に対応。未知の destination は blocked のまま |
+| secret inventory | job が到達しうる org/Bot/automation/personal secrets を列挙 | 各 secret に owner、scope、rotation path、revoke path がある |
+| identity attribution test | OIDC または意図した identity で cloud/API action を 1 回実行 | audit log が共有 key ではなく期待する session/user/service identity に帰属する |
+| negative-control test | blocked な network、MCP、git、Devin MCP write を 1 件ずつ試す | それぞれ期待した layer で分かりやすく失敗する |
+| rollback note | profile binding の戻し方、grant revoke、automation 停止、secret rotation を書く | 作者以外の operator が質問なしで実行できる |
+
+運用 cadence：rollout 中は高権限 profile を毎週、production Bot grants を毎月、mandatory enterprise floor を四半期または incident 後にレビューします。allowlist 変更、grant revoke、secret rotation、文書化された例外のどれも生じない security review は未完です。
+
+
 ## Verify it
 
 Devin 側チェック：

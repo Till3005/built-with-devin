@@ -73,6 +73,22 @@ Six deployment shapes, distilled from the companies that published results. Most
 - **Pilot forever.** Published results all share one trait: a measured pilot that *graduated*. Set the graduation criterion upfront (PR share, incidents covered, hours saved).
 - **No knowledge layer.** Every big deployment encodes conventions somewhere — fine-tunes, playbooks, Bot instructions. Without it, quality varies by session.
 
+## Admin operating cadence — the rollout control plane
+
+Enterprise rollout needs an operating rhythm, not a one-time enablement. Assign one admin owner and produce this cadence table before expanding seats:
+
+| Cadence | Exact action | Artifact / acceptance check |
+| --- | --- | --- |
+| Daily during pilot | Read failed sessions, blocked permissions, and unanswered Needs-you items | One friction list; every item has owner or is intentionally accepted |
+| Weekly | Review ACU usage by team/session size, user limits, and repeated environment failures | One cost action: split task, adjust limit, fix blueprint, or document exception |
+| Weekly | Review blueprint drift and secret posture for active repos | No stale initialize step, missing required secret, or undocumented broad secret |
+| Monthly | Review rollout analytics: active users, PR share, review coverage, graduation metric | One scale/stop/fix decision per pilot surface |
+| Monthly | Audit playbooks, knowledge, templates, and shared Bots | Misleading knowledge removed; reusable prompt improvements converted to Skills/templates |
+| Quarterly | Review enterprise security floors, mandatory profiles, admin roles, and incident exceptions | Every exception has owner, expiry, and rollback path |
+
+The rollout is not admin-controlled until the owner can answer four questions without manual querying: what usage is increasing, which surface is graduating, which security exception exists, and which recurring failure is being fixed in setup rather than in prompts.
+
+
 ## Verify it
 
 - [ ] Your rollout doc names one pipeline stage, one metric, and a graduation criterion — before the first session

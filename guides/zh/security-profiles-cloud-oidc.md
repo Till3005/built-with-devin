@@ -203,6 +203,21 @@ devin-oidc token --audience my-api --subject-keys "org_id"
 
 使用 OIDC 后，云审计日志更有价值，因为操作可以归因到具体 Devin session 和 requesting user，而不是共享静态 key。
 
+## 安全运营演练——扩大权限前先拿证据
+
+在把 profile 设为 mandatory，或给 Bot/automation 更大权限前运行。必须产出五个 artifact：
+
+| 产物 | 具体动作 | 验收标准 |
+| --- | --- | --- |
+| 网络清单 | 列出任务需要的每个 hostname/CIDR 及原因 | 每项都能映射到具体工作步骤；未知目的地保持 blocked |
+| secret 清单 | 列出任务可触达的 org、Bot、automation、personal secrets | 每个 secret 都有 owner、scope、轮换路径、撤销路径 |
+| 身份归因测试 | 通过 OIDC 或目标身份执行一次 cloud/API 操作 | 审计日志能归因到预期 session/user/service identity，而不是共享 key |
+| 反向控制测试 | 各尝试一个被阻止的 network、MCP、git、Devin MCP 写操作 | 每项都在预期层级失败，并给出可理解错误 |
+| 回滚说明 | 写清如何恢复 profile binding、撤销 grants、停用 automation、轮换泄露 secrets | 第二个 operator 不问作者也能执行 |
+
+运营节奏：rollout 期间每周审高权限 profiles；生产 Bot grants 每月审；mandatory enterprise floors 每季度或事故后审。一次安全评审如果没有导致 allowlist 修改、grant 撤销、secret 轮换或书面例外，就是不完整的。
+
+
 ## Verify it
 
 Devin 侧检查：

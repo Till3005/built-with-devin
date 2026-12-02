@@ -73,6 +73,22 @@
 - **永遠のパイロット。** 公開された結果の共通点：*卒業した*計測付きパイロット。卒業基準（PR 比率、カバーしたインシデント、節約時間）を事前に決める。
 - **ナレッジ層なし。** すべての大規模導入がどこかに規約をエンコードしている——ファインチューン、プレイブック、Bot instructions。それがなければ品質はセッションごとにばらつく。
 
+## 管理者オペレーティングケイデンス——rollout コントロールプレーン
+
+enterprise rollout は一度きりの enablement ではなく、運用リズムが必要です。seat を広げる前に admin owner を 1 人決め、この cadence 表を作ります。
+
+| Cadence | 実行すること | Artifact / 合格条件 |
+| --- | --- | --- |
+| pilot 中は毎日 | failed sessions、blocked permissions、未回答の Needs-you を読む | friction list 1 件。各項目に owner があるか、意図的に受容済み |
+| 毎週 | team/session size 別の ACU usage、user limits、繰り返し環境失敗をレビュー | コスト action を 1 件決める。task 分割、limit 調整、blueprint 修正、例外記録 |
+| 毎週 | active repos の blueprint drift と secret posture をレビュー | stale initialize、不足している必須 secret、 undocumented broad secret がない |
+| 毎月 | rollout analytics をレビュー。active users、PR share、review coverage、graduation metric | pilot surface ごとに scale/stop/fix の決定が 1 件 |
+| 毎月 | playbooks、knowledge、templates、shared Bots を監査 | misleading knowledge を削除。再利用 prompt 改善を Skills/templates に変換 |
+| 四半期 | enterprise security floor、mandatory profiles、admin roles、incident exceptions をレビュー | すべての例外に owner、expiry、rollback path がある |
+
+owner が手作業の照会なしで 4 つの質問に答えられて初めて、rollout は admin 管理下にあります。どの usage が増えているか、どの surface が graduate するか、どの security exception が存在するか、どの繰り返し失敗を prompt ではなく setup で直しているかです。
+
+
 ## 検証チェックリスト
 
 - [ ] 導入文書が最初のセッションより前に、パイプライン段階 1 つ・指標 1 つ・卒業基準を指名している

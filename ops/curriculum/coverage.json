@@ -310,9 +310,9 @@
       "guides": [
         "guides/enterprise-playbook.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P0",
-      "notes": "Enterprise patterns exist, but there is no admin operations guide."
+      "notes": "Enterprise playbook now includes an admin operating cadence covering usage, cost, blueprint drift, secrets, analytics, knowledge, and security exceptions."
     },
     {
       "id": "security-operations",
@@ -328,9 +328,9 @@
       "guides": [
         "guides/security-profiles-cloud-oidc.md"
       ],
-      "status": "partial",
+      "status": "covered",
       "priority": "P0",
-      "notes": "Guide 21 covers security profiles and Cloud OIDC session envelopes. Audit trails, network controls, and secure-rollout patterns still lack a dedicated guide; the official role track is still coming soon."
+      "notes": "Guide 21 now includes network/secret inventories, identity attribution, negative controls, rollback evidence, and review cadence."
     },
     {
       "id": "non-engineer-track",
