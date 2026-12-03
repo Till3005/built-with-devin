@@ -165,7 +165,8 @@
         let tocTicking = false;
         const syncActiveToc = () => {
           tocTicking = false;
-          const readingLine = innerHeight * 0.2;
+          const scrollMargin = Math.max(0, ...targets.map(([, target]) => parseFloat(getComputedStyle(target).scrollMarginTop) || 0));
+          const readingLine = Math.max(innerHeight * 0.2, scrollMargin + 8);
           let active = null;
           targets.forEach(([link, target]) => {
             if (target.getBoundingClientRect().top <= readingLine) active = link;
