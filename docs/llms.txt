@@ -1,0 +1,47 @@
+# Built with Devin
+
+> Unofficial, source-backed registry and curriculum for real work built with Devin. Prefer the machine-readable endpoints below before crawling HTML.
+
+## Machine-readable data
+
+- [Registry JSON](https://till3005.github.io/built-with-devin/registry.json): verified deployments, products, enterprise cases, templates, and source links
+- [Curriculum JSON](https://till3005.github.io/built-with-devin/curriculum.json): ordered guide catalog with outcomes, levels, source links, and four-language URLs
+- [RSS feed](https://till3005.github.io/built-with-devin/feed.xml): newly indexed registry entries
+- [Sitemap](https://till3005.github.io/built-with-devin/sitemap.xml): canonical public pages
+
+## Canonical sources
+
+- [Registry source](https://github.com/Till3005/built-with-devin/blob/main/README.md): human-readable source of truth for registry entries
+- [Curriculum source](https://github.com/Till3005/built-with-devin/blob/main/CURRICULUM.md): curriculum structure and learning-path source of truth
+- [Contribution rules](https://github.com/Till3005/built-with-devin/blob/main/CONTRIBUTING.md): evidence and maintenance requirements
+
+## Guides
+
+- [18 · Talking to Devin](https://till3005.github.io/built-with-devin/guides/talking-to-devin.html): Briefs Devin can't misread — say-how, checkable success, the 80% rule (Stage 0 · Foundations; Start here)
+- [19 · The session loop](https://till3005.github.io/built-with-devin/guides/the-session-loop.html): Understand → delegate → review → learn: DeepWiki, Ask Devin, Devin Review, Session Insights + the ACU meter (Stage 0 · Foundations; Start here)
+- [17 · Devin Desktop](https://till3005.github.io/built-with-devin/guides/devin-desktop.html): The agent-native editor: Command Center, durable local sessions, Bots — one window (Stage 0 · Foundations; Start here)
+- [12 · Devin CLI & extensibility](https://till3005.github.io/built-with-devin/guides/devin-cli.html): The local agent: daemon sessions, cloud handoff, skills, hooks (Stage 0 · Foundations; Intermediate)
+- [1 · Your first Bot](https://till3005.github.io/built-with-devin/guides/bots-101-first-bot.html): A Bot that owns an outcome — chat, sessions, Needs-you, memory, surfaces (Stage 0 · Foundations; Start here)
+- [13 · Official use-case cookbook](https://till3005.github.io/built-with-devin/guides/official-cookbook.html): 40+ documented recipes — hygiene loops, incidents, quality (Stage 0 · Foundations; Start here)
+- [— · Bot outcome prompts, dissected](https://till3005.github.io/built-with-devin/guides/bot-outcome-prompts.html): Outcome prompts that assign ownership, not tasks — the real ones, reverse-engineered (Stage 1 · Operate; Reference)
+- [6 · Event-driven automations](https://till3005.github.io/built-with-devin/guides/automations-101-event-driven.html): Sessions that fire on Slack, GitHub, Linear, cron, webhooks (Stage 1 · Operate; Start here)
+- [9 · Playbooks & knowledge](https://till3005.github.io/built-with-devin/guides/playbooks-and-knowledge.html): Encoding org conventions so every session inherits them (Stage 1 · Operate; Intermediate)
+- [16 · Skills & plugins](https://till3005.github.io/built-with-devin/guides/skills-and-plugins.html): The post-playbook layer — SKILL.md contract, discovery, packaging as plugins (Stage 1 · Operate; Intermediate)
+- [10 · Devin Apps](https://till3005.github.io/built-with-devin/guides/devin-apps.html): Live internal tools and dashboards served from Devin's machine (Stage 1 · Operate; Start here)
+- [8 · Design & visual work](https://till3005.github.io/built-with-devin/guides/design-with-devin.html): Art-directing production UI through Devin chat (Stage 1 · Operate; Intermediate)
+- [2 · Product-owner Bot](https://till3005.github.io/built-with-devin/guides/bots-201-product-owner.html): A Bot that product-manages a whole app surface (Stage 2 · Scale; Intermediate)
+- [3 · Scheduled-sentinel Bot](https://till3005.github.io/built-with-devin/guides/bots-202-scheduled-sentinel.html): A cron Bot that watches a check and fixes regressions (Stage 2 · Scale; Intermediate)
+- [4 · Multi-Bot organization](https://till3005.github.io/built-with-devin/guides/bots-203-multi-bot-org.html): A Bot hierarchy with grants and roll-up reporting (Stage 2 · Scale; Advanced)
+- [5 · Reference-grounded swarm](https://till3005.github.io/built-with-devin/guides/bots-204-reference-grounded-swarm.html): A directed swarm writing a verified system (Stage 2 · Scale; Advanced)
+- [11 · Migrations at scale](https://till3005.github.io/built-with-devin/guides/migrations-at-scale.html): A migration as hundreds of small verified PRs (Stage 2 · Scale; Intermediate)
+- [15 · Living evals from production traces](https://till3005.github.io/built-with-devin/guides/living-evals.html): A self-growing eval suite replaying production failures (Stage 2 · Scale; Advanced)
+- [7 · Enterprise rollout patterns](https://till3005.github.io/built-with-devin/guides/enterprise-playbook.html): The six deployment shapes behind the biggest customer results (Stage 2 · Scale; Intermediate)
+- [20 · Dynamic Workflows](https://till3005.github.io/built-with-devin/guides/dynamic-workflows.html): Deterministic multi-agent orchestration with structured handoffs and resumable runs (Stage 2 · Scale; Advanced)
+- [21 · Security Profiles & Cloud OIDC](https://till3005.github.io/built-with-devin/guides/security-profiles-cloud-oidc.html): Least-privilege session envelopes plus keyless cloud authentication (Stage 2 · Scale; Advanced/admin)
+- [22 · Automating Devin through the API](https://till3005.github.io/built-with-devin/guides/api-automation.html): Sessions, knowledge, and scheduled automations driven from code via service users + v3 REST (Stage 2 · Scale; Intermediate)
+- [14 · Community field reports](https://till3005.github.io/built-with-devin/guides/community-field-reports.html): What real teams learned — wins, failures, and named deployments with numbers (Stage 3 · Field wisdom; Start here)
+
+## Notes
+
+- Community project; not affiliated with Cognition AI.
+- Every quantitative claim should be checked against the linked source before reuse.
