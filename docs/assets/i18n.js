@@ -198,7 +198,7 @@ pt: {
 'g15.t':'Escrevendo outcome prompts','g15.d':'A gramática da propriedade — 22 templates oficiais reduzidos a fórmulas.',
 'g16.t':'Living evals','g16.d':'Suite de evals autocrescente — Devin reproduz falhas de produção numa cópia completa. Rox, 72% de cobertura.',
 'g17.t':'Skills e plugins','g17.d':'A camada pós-playbook — contrato SKILL.md, caminhos de descoberta, empacotamento em plugins.',
-'dd1.t':'Anatomia de um Devin Bot','dd2.t':'A economia do Devin','dd3.t':'Reproduzindo Devin Bots','dd4.t':'build-with-devin — o currículo integrado','rn.foundation':'Fundamentos','rt.auto':'Automação','rt.org':'Org','rt.ui':'UI','rt.stack':'Conhecimento','rt.app':'App','rt.move':'Migração','rt.cli':'CLI','rt.book':'Receitas','rt.field':'Campo','rt.write':'Escrita','rt.eval':'Eval','rt.skill':'Skill',
+'dd1.t':'Anatomia de um Devin Bot','dd2.t':'A economia do Devin','dd3.t':'Reproduzindo Devin Bots','dd4.t':'build-with-devin — o currículo integrado','rn.foundation':'Fundamentos','rt.auto':'Automação','rt.org':'Organização','rt.ui':'Interface','rt.stack':'Conhecimento','rt.app':'Aplicativo','rt.move':'Migração','rt.cli':'CLI','rt.book':'Receitas','rt.field':'Campo','rt.write':'Escrita','rt.eval':'Avaliação','rt.skill':'Habilidade',
 
 'foot.brand':'Projeto comunitário não oficial — sem afiliação, endosso ou patrocínio da Cognition AI. "Devin" é marca da Cognition AI. Assets de marca via o kit oficial em <a href="https://devin.ai/brand">devin.ai/brand</a> — "ready for whatever you\'re making."',
 'foot.c1':'Registro','foot.c2':'Recursos','foot.c3':'Comunidade',
