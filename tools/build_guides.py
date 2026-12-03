@@ -73,11 +73,14 @@ PAGE = """<!DOCTYPE html>
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="{crumb}">← {guides_label}</a>{alt}</p>
-{meta}
-{toc}
+  <div class="guide-layout">
+    <div class="guide-main">
 {body}
 {related}
 {pager}
+    </div>
+{toc}
+  </div>
 </article>
 <footer><div class="wrap foot-base"><span data-i18n="foot.note">{foot_note}</span><span><a href="{rel}index.html">built-with-devin</a> · <a href="https://github.com/Till3005/built-with-devin/blob/main/CURRICULUM.md">build-with-devin curriculum</a></span></div></footer>
 </main>
@@ -169,7 +172,8 @@ def toc_html(items, lang: str) -> str:
         for d, s, t in items if d <= 3)
     if not lis:
         return ""
-    return f'<details class="toc" open><summary>{TOC_LABEL[lang]}</summary><ol>{lis}</ol></details>'
+    return (f'<aside class="toc-rail" aria-label="{TOC_LABEL[lang]}">'
+            f'<details class="toc"><summary>{TOC_LABEL[lang]}<span class="toc-count">{len(items)}</span></summary><ol>{lis}</ol></details></aside>')
 
 
 def last_updated(md_path: Path) -> str:
@@ -311,6 +315,8 @@ def render(md_path: Path, out_path: Path, rel: str, lang: str, alt: str, mdsrc: 
     if upd:
         chips.append(f'<span class="meta-chip">{UPDATED_LABEL[lang]} {upd}</span>')
     meta = f'<div class="guide-meta">{"".join(chips)}</div>' if chips else ""
+    if meta:
+        body = re.sub(r'(<h1>.*?</h1>)', lambda m: m.group(1) + "\n" + meta, body, count=1, flags=re.S)
     desc = re.sub(r"[*_`\[\]()#]", "", re.search(r"^\*\*(Goal|目标|目標|Objetivo)[:：]\*\*\s*(.+)$", text, re.M).group(2))[:160] if re.search(r"^\*\*(Goal|目标|目標|Objetivo)[:：]", text, re.M) else title
     out_path.parent.mkdir(parents=True, exist_ok=True)
     page = out_path.relative_to(OUT).as_posix()

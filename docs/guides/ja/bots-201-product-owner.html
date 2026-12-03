@@ -46,9 +46,10 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← ガイド</a> · <a data-lang-link="en" href="../bots-201-product-owner.html">English</a> · <a data-lang-link="pt" href="../pt/bots-201-product-owner.html">Português</a> · <a data-lang-link="zh" href="../zh/bots-201-product-owner.html">中文</a></p>
-<div class="guide-meta"><span class="meta-chip">中級</span><span class="meta-chip">更新 2026-11-26</span></div>
-<details class="toc" open><summary>このページの目次</summary><ol><li class="d2"><a href="#パターン">パターン</a></li><li class="d2"><a href="#前提条件">前提条件</a></li><li class="d2"><a href="#ステップ-1-成果プロンプト">ステップ 1 — 成果プロンプト</a></li><li class="d2"><a href="#ステップ-2-フェーズ-1-実装ではなく-障害除去">ステップ 2 — フェーズ 1：実装ではなく、障害除去</a></li><li class="d2"><a href="#ステップ-3-稼働ループ">ステップ 3 — 稼働ループ</a></li><li class="d2"><a href="#ステップ-4-役職者としてのあなたの仕事">ステップ 4 — 役職者としてのあなたの仕事</a></li><li class="d2"><a href="#定常状態">定常状態</a></li><li class="d2"><a href="#検証チェックリスト">検証チェックリスト</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#理解度チェック">理解度チェック</a></li><li class="d2"><a href="#出典">出典</a></li></ol></details>
+  <div class="guide-layout">
+    <div class="guide-main">
 <h1>ガイド 2 — プロダクトオーナー Bot</h1>
+<div class="guide-meta"><span class="meta-chip">中級</span><span class="meta-chip">更新 2026-11-26</span></div>
 <p><strong>目標：</strong> アプリの一つの領域（サーフェス）全体をプロダクト管理する Bot——自分でチケットを起票し、実装し、マージし、毎日レポートする。
 <strong>レベル：</strong> 中級 · <strong>導入後の人間の負荷：</strong> マージ 6 PR あたり約 1 メッセージ
 <strong>出典となる導入事例：</strong> Cognition の <strong>Android Bot</strong>——Devin Android アプリを Google Play オープンベータまで <strong>44 日</strong>で出荷：マージ PR 1,134 件、Kotlin 344,651 行、スクリーンショットテスト 2,841 件、チケット 1,217 件。担当者の送信メッセージは<strong>合計 183 件</strong>（22 日間の無発言期間あり）。現在は Android 開発を継続的に所有し、iOS の新機能投入に合わせて更新している。
@@ -144,6 +145,9 @@ what needs a human. Include a screen recording of visible changes.
 </ul>
 <section class="related"><h3>同じステージ — ステージ2 · スケール</h3><p><a href="bots-202-scheduled-sentinel.html">ガイド 3 — 定期監視 Bot</a> · <a href="bots-203-multi-bot-org.html">ガイド 4 — マルチ Bot 組織</a> · <a href="bots-204-reference-grounded-swarm.html">ガイド 5 — 参照基盤スウォーム</a> · <a href="migrations-at-scale.html">ガイド 11 — スケールする移行</a> · <a href="living-evals.html">ガイド 15 — 本番トレースから育つリビング eval</a> · <a href="enterprise-playbook.html">ガイド 7 — エンタープライズ導入パターン</a> · <a href="dynamic-workflows.html">ガイド 20 — Dynamic Workflows</a> · <a href="security-profiles-cloud-oidc.html">ガイド 21 — Security Profiles と Cloud OIDC</a> · <a href="api-automation.html">ガイド 22 — API で Devin を自動化する</a></p></section>
 <nav class="guide-pager"><a class="pg-prev" href="design-with-devin.html"><span class="pg-dir">← 前へ</span><span class="pg-t">ガイド 8 — デザインとビジュアルワーク</span></a><a class="pg-next" href="bots-202-scheduled-sentinel.html"><span class="pg-dir">次へ →</span><span class="pg-t">ガイド 3 — 定期監視 Bot</span></a></nav>
+    </div>
+<aside class="toc-rail" aria-label="このページの目次"><details class="toc"><summary>このページの目次<span class="toc-count">11</span></summary><ol><li class="d2"><a href="#パターン">パターン</a></li><li class="d2"><a href="#前提条件">前提条件</a></li><li class="d2"><a href="#ステップ-1-成果プロンプト">ステップ 1 — 成果プロンプト</a></li><li class="d2"><a href="#ステップ-2-フェーズ-1-実装ではなく-障害除去">ステップ 2 — フェーズ 1：実装ではなく、障害除去</a></li><li class="d2"><a href="#ステップ-3-稼働ループ">ステップ 3 — 稼働ループ</a></li><li class="d2"><a href="#ステップ-4-役職者としてのあなたの仕事">ステップ 4 — 役職者としてのあなたの仕事</a></li><li class="d2"><a href="#定常状態">定常状態</a></li><li class="d2"><a href="#検証チェックリスト">検証チェックリスト</a></li><li class="d2"><a href="#落とし穴">落とし穴</a></li><li class="d2"><a href="#理解度チェック">理解度チェック</a></li><li class="d2"><a href="#出典">出典</a></li></ol></details></aside>
+  </div>
 </article>
 <footer><div class="wrap foot-base"><span data-i18n="foot.note">非公式コミュニティプロジェクト——Cognition AI とは無関係。</span><span><a href="../../index.html">built-with-devin</a> · <a href="https://github.com/Till3005/built-with-devin/blob/main/CURRICULUM.md">build-with-devin curriculum</a></span></div></footer>
 </main>

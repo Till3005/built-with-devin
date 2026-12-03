@@ -46,9 +46,10 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← 指南</a> · <a data-lang-link="en" href="../enterprise-playbook.html">English</a> · <a data-lang-link="ja" href="../ja/enterprise-playbook.html">日本語</a> · <a data-lang-link="pt" href="../pt/enterprise-playbook.html">Português</a></p>
-<div class="guide-meta"><span class="meta-chip">进阶</span><span class="meta-chip">更新于 2026-12-03</span></div>
-<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#形态-1-遗留迁移引擎-nubank-comarch">形态 1 — 遗留迁移引擎（Nubank、Comarch）</a></li><li class="d2"><a href="#形态-2-主作者仓库-ebanx-gumroad-finch">形态 2 — 主作者仓库（EBANX、Gumroad、Finch）</a></li><li class="d2"><a href="#形态-3-常驻一线响应-modal-reducto-angellist">形态 3 — 常驻一线响应（Modal、Reducto、AngelList）</a></li><li class="d2"><a href="#形态-4-维护舰队-airbyte-melius">形态 4 — 维护舰队（Airbyte、Melius）</a></li><li class="d2"><a href="#形态-5-全员席位-wayfair-the-access-group-citi">形态 5 — 全员席位（Wayfair、The Access Group、Citi）</a></li><li class="d2"><a href="#形态-6-流程闸门-hamming-litera-eight-sleep">形态 6 — 流程闸门（Hamming、Litera、Eight Sleep）</a></li><li class="d2"><a href="#案例隐含的反面教材">案例隐含的反面教材</a></li><li class="d2"><a href="#管理员运营节奏-rollout-控制面">管理员运营节奏——rollout 控制面</a></li><li class="d2"><a href="#验证">验证</a></li><li class="d2"><a href="#常见陷阱">常见陷阱</a></li><li class="d2"><a href="#自检">自检</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details>
+  <div class="guide-layout">
+    <div class="guide-main">
 <h1>指南 7 — 企业级铺开模式</h1>
+<div class="guide-meta"><span class="meta-chip">进阶</span><span class="meta-chip">更新于 2026-12-03</span></div>
 <p><strong>目标：</strong> 用已经产出公开数字的部署形态，把 Devin 铺到组织规模——不是试验，是已验证的打法。
 <strong>级别：</strong> 中级（写给工程负责人）
 <strong>来源：</strong> 已公开客户案例，<a href="https://devin.ai/customers">devin.ai/customers</a></p>
@@ -257,6 +258,9 @@
 </ul>
 <section class="related"><h3>同阶段 — 二阶 · 规模化</h3><p><a href="bots-201-product-owner.html">指南 2 — 产品所有制 Bot</a> · <a href="bots-202-scheduled-sentinel.html">指南 3 — 定时哨兵 Bot</a> · <a href="bots-203-multi-bot-org.html">指南 4 — 多 Bot 组织</a> · <a href="bots-204-reference-grounded-swarm.html">指南 5 — 参考基准锚定的 swarm</a> · <a href="migrations-at-scale.html">指南 11 — 规模化迁移</a> · <a href="living-evals.html">指南 15 — 生产 trace 驱动的&quot;活&quot;评测集</a> · <a href="dynamic-workflows.html">指南 20 — Dynamic Workflows</a> · <a href="security-profiles-cloud-oidc.html">指南 21 — Security Profiles 与 Cloud OIDC</a> · <a href="api-automation.html">指南 22 — 用 API 自动化 Devin</a></p></section>
 <nav class="guide-pager"><a class="pg-prev" href="living-evals.html"><span class="pg-dir">← 上一篇</span><span class="pg-t">指南 15 — 生产 trace 驱动的&quot;活&quot;评测集</span></a><a class="pg-next" href="dynamic-workflows.html"><span class="pg-dir">下一篇 →</span><span class="pg-t">指南 20 — Dynamic Workflows</span></a></nav>
+    </div>
+<aside class="toc-rail" aria-label="本页目录"><details class="toc"><summary>本页目录<span class="toc-count">12</span></summary><ol><li class="d2"><a href="#形态-1-遗留迁移引擎-nubank-comarch">形态 1 — 遗留迁移引擎（Nubank、Comarch）</a></li><li class="d2"><a href="#形态-2-主作者仓库-ebanx-gumroad-finch">形态 2 — 主作者仓库（EBANX、Gumroad、Finch）</a></li><li class="d2"><a href="#形态-3-常驻一线响应-modal-reducto-angellist">形态 3 — 常驻一线响应（Modal、Reducto、AngelList）</a></li><li class="d2"><a href="#形态-4-维护舰队-airbyte-melius">形态 4 — 维护舰队（Airbyte、Melius）</a></li><li class="d2"><a href="#形态-5-全员席位-wayfair-the-access-group-citi">形态 5 — 全员席位（Wayfair、The Access Group、Citi）</a></li><li class="d2"><a href="#形态-6-流程闸门-hamming-litera-eight-sleep">形态 6 — 流程闸门（Hamming、Litera、Eight Sleep）</a></li><li class="d2"><a href="#案例隐含的反面教材">案例隐含的反面教材</a></li><li class="d2"><a href="#管理员运营节奏-rollout-控制面">管理员运营节奏——rollout 控制面</a></li><li class="d2"><a href="#验证">验证</a></li><li class="d2"><a href="#常见陷阱">常见陷阱</a></li><li class="d2"><a href="#自检">自检</a></li><li class="d2"><a href="#sources">Sources</a></li></ol></details></aside>
+  </div>
 </article>
 <footer><div class="wrap foot-base"><span data-i18n="foot.note">非官方社区项目——与 Cognition AI 无关。</span><span><a href="../../index.html">built-with-devin</a> · <a href="https://github.com/Till3005/built-with-devin/blob/main/CURRICULUM.md">build-with-devin curriculum</a></span></div></footer>
 </main>

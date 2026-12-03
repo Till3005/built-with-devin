@@ -46,9 +46,10 @@
 <main>
 <article class="guide wrap" id="guide">
   <p class="guide-crumb"><a href="index.html">← 指南</a> · <a data-lang-link="en" href="../the-session-loop.html">English</a> · <a data-lang-link="ja" href="../ja/the-session-loop.html">日本語</a> · <a data-lang-link="pt" href="../pt/the-session-loop.html">Português</a></p>
-<div class="guide-meta"><span class="meta-chip">从这里开始</span><span class="meta-chip">更新于 2026-12-03</span></div>
-<details class="toc" open><summary>本页目录</summary><ol><li class="d2"><a href="#大多数人只做了一半的环">大多数人只做了一半的环</a></li><li class="d2"><a href="#理解-在烧第一个-acu-之前用-deepwiki-和-ask-devin">理解：在烧第一个 ACU 之前用 DeepWiki 和 Ask Devin</a></li><li class="d2"><a href="#委托-你已经会的那一步">委托——你已经会的那一步</a></li><li class="d2"><a href="#选择委托入口">选择委托入口</a></li><li class="d2"><a href="#审查-每个-pr-上的第二个-agent">审查：每个 PR 上的第二个 agent</a></li><li class="d2"><a href="#复盘-session-insights-和-acu-计费器">复盘：Session Insights 和 ACU 计费器</a></li><li class="d2"><a href="#让下一个-session-更便宜-官方最佳实践闭环">让下一个 session 更便宜——官方最佳实践闭环</a></li><li class="d2"><a href="#效率控制-模型选择与并行化">效率控制——模型选择与并行化</a></li><li class="d2"><a href="#实操演练-一个任务-四个产物">实操演练——一个任务，四个产物</a></li><li class="d2"><a href="#验收清单">验收清单</a></li><li class="d2"><a href="#常见坑">常见坑</a></li><li class="d2"><a href="#自测">自测</a></li><li class="d2"><a href="#来源">来源</a></li></ol></details>
+  <div class="guide-layout">
+    <div class="guide-main">
 <h1>指南 19 — 会话全环：研究、委托、审查，以及成本</h1>
+<div class="guide-meta"><span class="meta-chip">从这里开始</span><span class="meta-chip">更新于 2026-12-03</span></div>
 <p><strong>目标：</strong> 跑通 Devin 全环——写简报前先用索引理解代码库，委托一个有边界的会话，让独立审查过一遍 PR，再读 Session Insights 让下一环更便宜。
 <strong>级别：</strong> 入门（与<a href="talking-to-devin.html">指南 18</a> 配套）
 <strong>来源：</strong> <a href="https://learndevin.com">Devin University — Cloud 101/103</a> · <a href="https://docs.devin.ai/work-with-devin/deepwiki">DeepWiki 文档</a> · <a href="https://docs.devin.ai/work-with-devin/ask-devin">Ask Devin 文档</a> · <a href="https://docs.devin.ai/work-with-devin/devin-review">Devin Review 文档</a> · <a href="https://docs.devin.ai/product-guides/session-insights">Session Insights 文档</a></p>
@@ -204,6 +205,9 @@
 </ul>
 <section class="related"><h3>同阶段 — 零阶 · 起步</h3><p><a href="talking-to-devin.html">指南 18 — 跟 Devin 说话：提示词基本法</a> · <a href="devin-desktop.html">指南 17 — Devin Desktop</a> · <a href="devin-cli.html">指南 12 — Devin CLI 与可扩展性</a> · <a href="bots-101-first-bot.html">指南 1 — 你的第一个 Bot</a> · <a href="official-cookbook.html">指南 13 — 官方用例食谱</a></p></section>
 <nav class="guide-pager"><a class="pg-prev" href="talking-to-devin.html"><span class="pg-dir">← 上一篇</span><span class="pg-t">指南 18 — 跟 Devin 说话：提示词基本法</span></a><a class="pg-next" href="devin-desktop.html"><span class="pg-dir">下一篇 →</span><span class="pg-t">指南 17 — Devin Desktop</span></a></nav>
+    </div>
+<aside class="toc-rail" aria-label="本页目录"><details class="toc"><summary>本页目录<span class="toc-count">13</span></summary><ol><li class="d2"><a href="#大多数人只做了一半的环">大多数人只做了一半的环</a></li><li class="d2"><a href="#理解-在烧第一个-acu-之前用-deepwiki-和-ask-devin">理解：在烧第一个 ACU 之前用 DeepWiki 和 Ask Devin</a></li><li class="d2"><a href="#委托-你已经会的那一步">委托——你已经会的那一步</a></li><li class="d2"><a href="#选择委托入口">选择委托入口</a></li><li class="d2"><a href="#审查-每个-pr-上的第二个-agent">审查：每个 PR 上的第二个 agent</a></li><li class="d2"><a href="#复盘-session-insights-和-acu-计费器">复盘：Session Insights 和 ACU 计费器</a></li><li class="d2"><a href="#让下一个-session-更便宜-官方最佳实践闭环">让下一个 session 更便宜——官方最佳实践闭环</a></li><li class="d2"><a href="#效率控制-模型选择与并行化">效率控制——模型选择与并行化</a></li><li class="d2"><a href="#实操演练-一个任务-四个产物">实操演练——一个任务，四个产物</a></li><li class="d2"><a href="#验收清单">验收清单</a></li><li class="d2"><a href="#常见坑">常见坑</a></li><li class="d2"><a href="#自测">自测</a></li><li class="d2"><a href="#来源">来源</a></li></ol></details></aside>
+  </div>
 </article>
 <footer><div class="wrap foot-base"><span data-i18n="foot.note">非官方社区项目——与 Cognition AI 无关。</span><span><a href="../../index.html">built-with-devin</a> · <a href="https://github.com/Till3005/built-with-devin/blob/main/CURRICULUM.md">build-with-devin curriculum</a></span></div></footer>
 </main>
