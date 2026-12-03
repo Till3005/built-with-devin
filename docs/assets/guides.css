@@ -151,11 +151,11 @@
 .check-progress{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:3px 8px;font:400 11px var(--mono);color:var(--mut);margin:0 0 8px}
 .guide li:has(> input[type=checkbox]){display:flex;align-items:flex-start;gap:9px;margin-left:-22px;padding:6px 0;border-bottom:1px solid var(--line2)}
 .guide li:has(> input[type=checkbox]) input{margin:3px 0 0;width:16px;height:16px;flex:0 0 auto}
-.lessonbar{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;width:min(720px,calc(100% - 24px));opacity:0;pointer-events:none;transform:translate(-50%,calc(100% + 24px));transition:transform .24s var(--ease-out),opacity .18s var(--ease-out)}
+.lessonbar{position:fixed;left:max(12px,calc((100vw - 1080px) / 2 + 24px));bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;max-width:min(560px,calc(100vw - 24px));opacity:0;pointer-events:none;transform:translateY(calc(100% + 24px));transition:transform .24s var(--ease-out),opacity .18s var(--ease-out)}
 .lessonbar::before{content:"";position:absolute;inset:0;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--bg) 88%,transparent);box-shadow:0 14px 44px rgb(0 0 0/.14);backdrop-filter:blur(14px)}
-.lessonbar.is-visible{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.lessonbar.is-visible{opacity:1;pointer-events:auto;transform:translateY(0)}
 .lessonbar-inner{position:relative;margin:auto;padding:9px 10px 9px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px}
-.lessonbar span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:400 12px var(--mono);color:var(--mut)}
+.lessonbar span{min-width:0;max-width:34ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:400 12px var(--mono);color:var(--mut)}
 .lessonbar a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;background:var(--fg);color:var(--bg);font:500 13px var(--sans);text-decoration:none}
 body.has-lessonbar main{padding-bottom:84px}
 

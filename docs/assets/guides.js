@@ -141,7 +141,7 @@
         const syncLessonbar = () => {
           ticking = false;
           const rect = guide.getBoundingClientRect();
-          const readThrough = (scrollY + innerHeight - rect.top) / Math.max(1, rect.height);
+          const readThrough = (innerHeight - rect.top) / Math.max(1, rect.height);
           bar.classList.toggle("is-visible", readThrough > 0.62);
         };
         const requestSync = () => {
