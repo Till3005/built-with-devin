@@ -67,6 +67,7 @@ python3 tools/audit_curriculum.py
 python3 tools/audit_site_sources.py
 python3 tools/build_guides.py
 python3 tools/export_registry.py
+python3 tools/export_agent_surface.py
 python3 tools/check_links.py
 python3 -m unittest discover -s tools
 ```

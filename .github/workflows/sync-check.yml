@@ -16,12 +16,13 @@ jobs:
       - run: python3 tools/verify_bot_fleet.py
       - run: python3 tools/build_guides.py
       - run: python3 tools/export_registry.py
+      - run: python3 tools/export_agent_surface.py
       - name: generated artifacts are committed
         run: |
-          status=$(git status --porcelain -- docs/registry.json docs/feed.xml docs/sitemap.xml docs/guides)
+          status=$(git status --porcelain -- docs/registry.json docs/feed.xml docs/sitemap.xml docs/curriculum.json docs/llms.txt docs/guides)
           if [ -n "$status" ]; then
             echo "$status"
-            git diff -- docs/registry.json docs/feed.xml docs/sitemap.xml docs/guides
+            git diff -- docs/registry.json docs/feed.xml docs/sitemap.xml docs/curriculum.json docs/llms.txt docs/guides
             exit 1
           fi
       - run: python3 tools/check_links.py
