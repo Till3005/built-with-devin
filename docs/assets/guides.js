@@ -108,31 +108,80 @@
         update();
       }
 
+      const tocDetails = guide.querySelector(".toc");
+      const tocRail = guide.querySelector(".toc-rail");
+      const guideMain = guide.querySelector(".guide-main");
+      const guideLayout = guide.querySelector(".guide-layout");
+      const wideToc = matchMedia("(min-width: 1000px)");
+      const syncTocMode = () => {
+        if (tocDetails) tocDetails.open = wideToc.matches;
+        if (!tocRail || !guideMain || !guideLayout) return;
+        if (wideToc.matches) {
+          if (tocRail.parentElement !== guideLayout) guideLayout.appendChild(tocRail);
+        } else {
+          const firstH2 = guideMain.querySelector("h2");
+          if (firstH2 && tocRail.parentElement !== guideMain) guideMain.insertBefore(tocRail, firstH2);
+        }
+      };
+      syncTocMode();
+      wideToc.addEventListener("change", syncTocMode);
+
       const next = guide.querySelector(".guide-pager .pg-next");
       if (next) {
         const bar = document.createElement("aside");
         bar.className = "lessonbar";
         const title = next.querySelector(".pg-t")?.textContent || next.textContent;
         const label = next.querySelector(".pg-dir")?.textContent || "Next";
-        bar.innerHTML = `<div class="lessonbar-inner"><span>${label.replace(/→/g, "").trim()} · ${title}</span><a href="${next.getAttribute("href")}">Continue</a></div>`;
+        const continueLabel = { en: "Continue", zh: "继续", ja: "続ける", pt: "Continuar" }[document.documentElement.lang] || "Continue";
+        bar.innerHTML = `<div class="lessonbar-inner"><span>${label.replace(/→/g, "").trim()} · ${title}</span><a href="${next.getAttribute("href")}">${continueLabel}</a></div>`;
         document.body.appendChild(bar);
         document.body.classList.add("has-lessonbar");
+
+        let ticking = false;
+        const syncLessonbar = () => {
+          ticking = false;
+          const rect = guide.getBoundingClientRect();
+          const readThrough = (scrollY + innerHeight - rect.top) / Math.max(1, rect.height);
+          bar.classList.toggle("is-visible", readThrough > 0.62);
+        };
+        const requestSync = () => {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(syncLessonbar);
+        };
+        addEventListener("scroll", requestSync, { passive: true });
+        addEventListener("resize", requestSync);
+        syncLessonbar();
       }
 
       const tocLinks = [...guide.querySelectorAll(".toc a")];
-      if (tocLinks.length && "IntersectionObserver" in window) {
+      if (tocLinks.length) {
         const targets = tocLinks
           .map(link => [link, document.getElementById(decodeURIComponent(link.hash.slice(1)))])
           .filter(([, target]) => target);
-        const observer = new IntersectionObserver(entries => {
-          entries.forEach(entry => {
-            if (!entry.isIntersecting) return;
-            tocLinks.forEach(link => link.classList.remove("active"));
-            const active = targets.find(([, target]) => target === entry.target)?.[0];
-            active?.classList.add("active");
+        let tocTicking = false;
+        const syncActiveToc = () => {
+          tocTicking = false;
+          const readingLine = innerHeight * 0.2;
+          let active = null;
+          targets.forEach(([link, target]) => {
+            if (target.getBoundingClientRect().top <= readingLine) active = link;
           });
-        }, { rootMargin: "-18% 0px -72% 0px" });
-        targets.forEach(([, target]) => observer.observe(target));
+          tocLinks.forEach(link => {
+            const on = link === active;
+            link.classList.toggle("active", on);
+            if (on) link.setAttribute("aria-current", "location");
+            else link.removeAttribute("aria-current");
+          });
+        };
+        const requestTocSync = () => {
+          if (tocTicking) return;
+          tocTicking = true;
+          requestAnimationFrame(syncActiveToc);
+        };
+        addEventListener("scroll", requestTocSync, { passive: true });
+        addEventListener("resize", requestTocSync);
+        syncActiveToc();
       }
     }
   });
