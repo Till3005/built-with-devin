@@ -142,7 +142,10 @@
           ticking = false;
           const rect = guide.getBoundingClientRect();
           const readThrough = (innerHeight - rect.top) / Math.max(1, rect.height);
-          bar.classList.toggle("is-visible", readThrough > 0.62);
+          const visible = readThrough > 0.62;
+          bar.classList.toggle("is-visible", visible);
+          bar.inert = !visible;
+          bar.setAttribute("aria-hidden", String(!visible));
         };
         const requestSync = () => {
           if (ticking) return;
