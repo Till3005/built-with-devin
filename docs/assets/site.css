@@ -72,7 +72,8 @@ body>nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--bg)}
 @media(max-width:1175px){.navlinks{display:none}}
 main{padding-top:52px}
 [id]{scroll-margin-top:96px}
-@media(max-width:998px){[id]{scroll-margin-top:156px}}
+@media(max-width:998px){[id]{scroll-margin-top:156px}
+body.home main{padding-top:96px}}
 
 /* hero — devin.ai: pt-140, max-w-568 column, h2-scale h1, 16px secondary lede, pill CTAs */
 .hero{padding:100px 0 60px}
